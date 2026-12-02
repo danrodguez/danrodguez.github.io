@@ -1,5 +1,14 @@
 // Time zones for kotlinx-datetime (birth charts need the real offsets), then the app.
-import * as JSJoda from '@js-joda/core';
-globalThis.JSJoda = JSJoda;
-await import('./js-joda-timezone.min.js');
-await import('./signo.mjs');
+// If the browser can't run it (Compose needs WebAssembly GC: Safari 18.2+, Chrome 119+, Firefox 120+), say so.
+try {
+  const JSJoda = await import('@js-joda/core');
+  globalThis.JSJoda = JSJoda;
+  await import('./js-joda-timezone.min.js');
+  await import('./signo.mjs');
+} catch (error) {
+  console.error(error);
+  document.getElementById('splash')?.remove();
+  const old = document.getElementById('old');
+  old.style.display = 'flex';
+  document.getElementById('why').textContent = String(error && error.message || error).slice(0, 200);
+}

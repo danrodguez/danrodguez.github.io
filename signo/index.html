@@ -20,18 +20,14 @@
   #splash img { width: 96px; height: 96px; border-radius: 22px; }
   #splash .dot { width: 8px; height: 8px; border-radius: 50%; background: #F2C66D; animation: pulse 1s infinite alternate; }
   @keyframes pulse { from { opacity: .25 } to { opacity: 1 } }
-  #old { display: none; color: #fff; text-align: center; padding: 32px; font: 16px system-ui, sans-serif; }
+  #old { display: none; position: fixed; inset: 0; align-items: center; justify-content: center; flex-direction: column; color: #fff; text-align: center; padding: 32px; font: 16px system-ui, sans-serif; }
+  #old small { opacity: .5; margin-top: 16px; font-size: 12px; }
 </style>
 </head>
 <body>
 <div id="splash"><img src="icon-192.png" alt=""><div>Signo</div><div class="dot"></div></div>
-<div id="old">Tu navegador no puede abrir Signo. Actualízalo o descarga la app en Google Play.</div>
+<div id="old"><div>Tu navegador no puede abrir Signo. Actualízalo o descarga la app en Google Play.</div><small id="why"></small></div>
 <script>
-  // Compose for Web needs WebAssembly GC (Chrome 119+, Safari 18.2+, Firefox 120+).
-  if (!WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,0,0,1,4,1,95,0,0]))) {
-    document.getElementById('splash').remove();
-    document.getElementById('old').style.display = 'block';
-  }
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
 </script>
 <script type="importmap">{ "imports": { "@js-joda/core": "./js-joda.esm.js" } }</script>
