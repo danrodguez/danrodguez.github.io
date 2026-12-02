@@ -7,6 +7,7 @@ try {
   await import('./signo.mjs');
 } catch (error) {
   console.error(error);
+  window.signoShowError?.((error && error.stack) || error);
   document.getElementById('splash')?.remove();
   const old = document.getElementById('old');
   old.style.display = 'flex';
