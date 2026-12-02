@@ -7,6 +7,10 @@ try {
   console.log('boot: tz ok');
   await import('./signo.mjs');
   console.log('boot: app module ok');
+  if (location.search.indexOf('debug') >= 0) {
+    const skiko = await import('./skiko.mjs');
+    console.log('boot: skiko patched ' + String(skiko.skia_memGetChar).includes('finally'));
+  }
 } catch (error) {
   console.error(error);
   document.getElementById('splash')?.remove();
