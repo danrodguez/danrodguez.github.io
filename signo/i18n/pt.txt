@@ -1382,3 +1382,7 @@
 1452	Papel
 1453	Previsão mensal e anual, dias favoráveis do mês inteiro, 3 perguntas por dia, mais estilos e sem anúncios.
 1454	Sua conta ainda não tem dados salvos. Preencha os seus e eles ficarão salvos nela.
+1470	Seja Premium no app
+1471	Não é possível comprar na web. Baixe o Signo no seu celular para ser Premium.
+1472	Baixar no Google Play
+1473	Automático

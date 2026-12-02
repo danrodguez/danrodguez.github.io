@@ -29,23 +29,6 @@
 <div id="old"><div>Tu navegador no puede abrir Signo. Actualízalo o descarga la app en Google Play.</div><small id="why"></small></div>
 <script>
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
-  // Any failure while the app runs is shown at the bottom (tap to hide), so it can be reported.
-  (function () {
-    function show(text) {
-      var bar = document.getElementById('err');
-      if (!bar) {
-        bar = document.createElement('div');
-        bar.id = 'err';
-        bar.onclick = function () { bar.remove(); };
-        bar.style.cssText = 'position:fixed;left:8px;right:8px;bottom:8px;z-index:9;max-height:40%;overflow:auto;background:#7a1f2b;color:#fff;font:12px/1.4 ui-monospace,monospace;padding:10px;border-radius:10px;white-space:pre-wrap';
-        document.documentElement.appendChild(bar);
-      }
-      bar.textContent += String(text).slice(0, 600) + '\n';
-    }
-    window.addEventListener('error', function (e) { show((e.error && e.error.stack) || e.message); });
-    window.addEventListener('unhandledrejection', function (e) { show((e.reason && e.reason.stack) || e.reason); });
-    window.signoShowError = show;
-  })();
 </script>
 <script type="importmap">{ "imports": { "@js-joda/core": "./js-joda.esm.js" } }</script>
 <script type="module" src="boot.mjs"></script>

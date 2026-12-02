@@ -1382,3 +1382,7 @@
 1452	Kertas
 1453	Ramalan bulanan dan tahunan, hari baik sebulan penuh, 3 pertanyaan per hari, lebih banyak gaya, tanpa iklan.
 1454	Akunmu belum punya data tersimpan. Isi datamu dan akan disimpan di akun itu.
+1470	Dapatkan Premium di aplikasi
+1471	Pembelian tidak tersedia di web. Unduh Signo di ponselmu untuk mendapatkan Premium.
+1472	Unduh di Google Play
+1473	Otomatis

@@ -1,5 +1,5 @@
 // Signo web: after the first visit the app opens offline from this cache; new versions arrive on the next visit.
-const CACHE = 'signo-v2';
+const CACHE = 'signo-v3';
 
 self.addEventListener('install', (event) => self.skipWaiting());
 self.addEventListener('activate', (event) => event.waitUntil(

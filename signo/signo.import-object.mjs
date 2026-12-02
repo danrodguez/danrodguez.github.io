@@ -697,6 +697,10 @@ const js_code = {
     'com.danielrp.signo.platform.regionName' : (code, lang) => { try { return new Intl.DisplayNames([lang], { type: 'region' }).of(code) || code; } catch (e) { return code; } },
     'com.danielrp.signo.platform.removeDiacritics' : (text) => text.normalize('NFD').replace(/[\u0300-\u036f]/g, ''),
     'com.danielrp.signo.platform.currency' : (amount, code, lang) => new Intl.NumberFormat(lang, { style: 'currency', currency: code }).format(amount),
+    'com.danielrp.signo.ui.components.onPopState' : (callback) => { window.addEventListener('popstate', function () { callback(); }) },
+    'com.danielrp.signo.ui.components.pushHistoryEntry' : () => { history.pushState({ signo: true }, '') },
+    'com.danielrp.signo.ui.components.historyBack' : () => { history.back() },
+    'com.danielrp.signo.ui.components.afterFrame' : (callback) => { setTimeout(function () { callback(); }, 50) },
     'com.danielrp.signo.ui.components.navigatorRegion' : () => { var l = navigator.language || ''; var p = l.split('-'); return p.length > 1 ? p[p.length - 1].toUpperCase() : ''; },
     'com.danielrp.signo.web.fetchJs' : (path) => fetch(path),
     'com.danielrp.signo.web.responseOk' : (response) => response.ok,
@@ -706,6 +710,20 @@ const js_code = {
     'com.danielrp.signo.web.byteAt' : (bytes, index) => bytes[index],
     'com.danielrp.signo.web.hideSplash' : () => { { var s = document.getElementById('splash'); if (s) s.remove(); } },
     'com.danielrp.signo.web.shareTextJs' : (text) => { if (navigator.share) { navigator.share({ text: text }).catch(function () {}); return true; } if (navigator.clipboard) navigator.clipboard.writeText(text); return false; },
+    'com.danielrp.signo.web.shareImageJs' : (base64, text) => { {
+            var bytes = Uint8Array.from(atob(base64), function (c) { return c.charCodeAt(0); });
+            var file = new File([bytes], 'signo.png', { type: 'image/png' });
+            if (navigator.canShare && navigator.canShare({ files: [file] })) {
+                navigator.share({ files: [file], text: text }).catch(function () {});
+            } else {
+                var a = document.createElement('a');
+                a.href = URL.createObjectURL(file); a.download = 'signo.png';
+                document.body.appendChild(a); a.click(); a.remove();
+            }
+        } },
+    'com.danielrp.signo.web.savedLanguage' : () => { try { return localStorage.getItem('signo.lang') || ''; } catch (e) { return ''; } },
+    'com.danielrp.signo.web.saveLanguage' : (code) => { { try { if (code) localStorage.setItem('signo.lang', code); else localStorage.removeItem('signo.lang'); } catch (e) {} } },
+    'com.danielrp.signo.web.reloadPage' : () => { location.reload() },
     'com.danielrp.signo.web.openUrlJs' : (url) => { window.open(url, '_blank', 'noopener') },
     'com.danielrp.signo.web.downloadJs' : (href, name) => { { var a = document.createElement('a'); a.href = href; a.download = name; document.body.appendChild(a); a.click(); a.remove(); } },
     'com.danielrp.signo.web.encode' : (text) => encodeURIComponent(text)

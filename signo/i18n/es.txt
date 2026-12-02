@@ -1382,3 +1382,7 @@
 1452	Papel
 1453	Previsión mensual y anual, días favorables de todo el mes, 3 preguntas al día, más estilos y sin anuncios.
 1454	Tu cuenta aún no tiene datos guardados. Rellena los tuyos y se guardarán en ella.
+1470	Hazte Premium en la app
+1471	En la web no se puede comprar. Descarga Signo en tu móvil para hacerte Premium.
+1472	Descargar en Google Play
+1473	Automático

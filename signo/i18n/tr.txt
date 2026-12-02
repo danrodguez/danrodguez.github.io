@@ -1382,3 +1382,7 @@
 1452	Kâğıt
 1453	Aylık ve yıllık tahmin, tüm ayın uğurlu günleri, günde 3 soru, daha fazla stil ve reklamsız.
 1454	Hesabında henüz kayıtlı bilgi yok. Bilgilerini gir, hesabına kaydedilsin.
+1470	Premium'u uygulamada al
+1471	Web'de satın alma yapılamaz. Premium için Signo'yu telefonuna indir.
+1472	Google Play'den indir
+1473	Otomatik

@@ -1382,3 +1382,7 @@
 1452	Carta
 1453	Previsione mensile e annuale, giorni favorevoli di tutto il mese, 3 domande al giorno, più stili e senza pubblicità.
 1454	Il tuo account non ha ancora dati salvati. Inserisci i tuoi e verranno salvati.
+1470	Passa a Premium nell'app
+1471	Sul web non si può acquistare. Scarica Signo sul telefono per passare a Premium.
+1472	Scarica su Google Play
+1473	Automatico
