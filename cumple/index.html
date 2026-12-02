@@ -52,18 +52,30 @@
       } catch (e) { return 'webgl2 error ' + e; }
     })();
     var t0 = Date.now();
+    // Which canvas and graphics context the app asks for, and whether frames keep coming.
+    var seen = [], frames = 0;
+    var origGet = HTMLCanvasElement.prototype.getContext;
+    HTMLCanvasElement.prototype.getContext = function (type, attrs) {
+      var ctx = origGet.apply(this, arguments);
+      if (seen.indexOf(this) < 0) {
+        seen.push(this);
+        this.addEventListener('webglcontextlost', function () { add('event', ['webglcontextlost']); });
+        add('ctx', [type, JSON.stringify(attrs || {}), ctx ? 'ok' : 'NULL']);
+      }
+      return ctx;
+    };
+    var origRaf = window.requestAnimationFrame;
+    window.requestAnimationFrame = function (cb) { frames++; return origRaf.call(window, cb); };
     var box = document.createElement('pre');
     box.style.cssText = 'position:fixed;left:0;right:0;top:0;z-index:99;max-height:60%;overflow:auto;margin:0;background:rgba(0,0,0,.85);color:#7CFC9A;font:11px/1.35 ui-monospace,monospace;padding:8px;white-space:pre-wrap;pointer-events:none';
     function draw() {
-      var root = document.body && document.body.shadowRoot;
-      var list = Array.prototype.slice.call(document.querySelectorAll('canvas')).concat(root ? Array.prototype.slice.call(root.querySelectorAll('canvas')) : []);
-      var canvases = list.map(function (c) {
+      var canvases = seen.map(function (c) {
         return c.width + 'x' + c.height + ' css ' + c.clientWidth + 'x' + c.clientHeight;
       }).join(' | ');
       box.textContent = [
         't=' + ((Date.now() - t0) / 1000).toFixed(1) + 's  ' + navigator.userAgent,
         'screen ' + innerWidth + 'x' + innerHeight + ' dpr ' + devicePixelRatio + '  ' + gl,
-        'wasm gc: ' + (typeof WebAssembly === 'object') + '  canvases: ' + (canvases || 'none') + '  splash: ' + !!document.getElementById('splash'),
+        'wasm gc: ' + (typeof WebAssembly === 'object') + '  canvases: ' + (canvases || 'none') + '  splash: ' + !!document.getElementById('splash') + '  frames: ' + frames,
       ].concat(log).join('\n');
       if (!box.parentNode && document.documentElement) document.documentElement.appendChild(box);
     }

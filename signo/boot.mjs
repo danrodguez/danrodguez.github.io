@@ -4,7 +4,9 @@ try {
   const JSJoda = await import('@js-joda/core');
   globalThis.JSJoda = JSJoda;
   await import('./js-joda-timezone.min.js');
+  console.log('boot: tz ok');
   await import('./signo.mjs');
+  console.log('boot: app module ok');
 } catch (error) {
   console.error(error);
   document.getElementById('splash')?.remove();
