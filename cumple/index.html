@@ -29,6 +29,48 @@
 <div id="splash"><img src="icon-192.png" alt=""><div>Cumple</div><div class="dot"></div></div>
 <div id="old"><div>Tu navegador no puede abrir Cumple. Actualízalo o usa la app en tu móvil.</div><small id="why"></small></div>
 <script>
+  // Diagnostics, only with ?debug in the address: what the browser supports and what failed, on screen.
+  if (location.search.indexOf('debug') >= 0) (function () {
+    var log = [];
+    function add(kind, args) {
+      log.push(kind + ': ' + Array.prototype.map.call(args, function (a) {
+        return a && a.stack ? a.stack : (typeof a === 'object' ? (function () { try { return JSON.stringify(a); } catch (e) { return String(a); } })() : String(a));
+      }).join(' ').slice(0, 400));
+      if (log.length > 40) log.shift();
+    }
+    ['log', 'warn', 'error'].forEach(function (k) {
+      var orig = console[k];
+      console[k] = function () { add(k, arguments); orig.apply(console, arguments); };
+    });
+    window.addEventListener('error', function (e) { add('onerror', [(e.error && e.error.stack) || e.message]); });
+    window.addEventListener('unhandledrejection', function (e) { add('rejection', [(e.reason && e.reason.stack) || e.reason]); });
+    var gl = (function () {
+      try {
+        var c = document.createElement('canvas').getContext('webgl2');
+        if (!c) return 'NO webgl2';
+        return 'webgl2 ok, maxTex=' + c.getParameter(c.MAX_TEXTURE_SIZE) + ', renderer=' + c.getParameter(c.RENDERER);
+      } catch (e) { return 'webgl2 error ' + e; }
+    })();
+    var t0 = Date.now();
+    var box = document.createElement('pre');
+    box.style.cssText = 'position:fixed;left:0;right:0;top:0;z-index:99;max-height:60%;overflow:auto;margin:0;background:rgba(0,0,0,.85);color:#7CFC9A;font:11px/1.35 ui-monospace,monospace;padding:8px;white-space:pre-wrap;pointer-events:none';
+    function draw() {
+      var root = document.body && document.body.shadowRoot;
+      var list = Array.prototype.slice.call(document.querySelectorAll('canvas')).concat(root ? Array.prototype.slice.call(root.querySelectorAll('canvas')) : []);
+      var canvases = list.map(function (c) {
+        return c.width + 'x' + c.height + ' css ' + c.clientWidth + 'x' + c.clientHeight;
+      }).join(' | ');
+      box.textContent = [
+        't=' + ((Date.now() - t0) / 1000).toFixed(1) + 's  ' + navigator.userAgent,
+        'screen ' + innerWidth + 'x' + innerHeight + ' dpr ' + devicePixelRatio + '  ' + gl,
+        'wasm gc: ' + (typeof WebAssembly === 'object') + '  canvases: ' + (canvases || 'none') + '  splash: ' + !!document.getElementById('splash'),
+      ].concat(log).join('\n');
+      if (!box.parentNode && document.documentElement) document.documentElement.appendChild(box);
+    }
+    setInterval(draw, 500);
+  })();
+</script>
+<script>
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
 </script>
 <script type="importmap">{ "imports": { "@js-joda/core": "./js-joda.esm.js" } }</script>
