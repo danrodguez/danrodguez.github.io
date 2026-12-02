@@ -702,6 +702,25 @@ const js_code = {
     'com.danielrp.signo.ui.components.historyBack' : () => { history.back() },
     'com.danielrp.signo.ui.components.afterFrame' : (callback) => { setTimeout(function () { callback(); }, 50) },
     'com.danielrp.signo.ui.components.navigatorRegion' : () => { var l = navigator.language || ''; var p = l.split('-'); return p.length > 1 ? p[p.length - 1].toUpperCase() : ''; },
+    'com.danielrp.signo.web.appUrl' : () => location.origin + location.pathname,
+    'com.danielrp.signo.web.randomToken' : () => Array.from(crypto.getRandomValues(new Uint8Array(16)), function (b) { return b.toString(16).padStart(2, '0'); }).join(''),
+    'com.danielrp.signo.web.saveState' : (state) => { sessionStorage.setItem('signo.oauth', state) },
+    'com.danielrp.signo.web.goToGoogle' : (clientId, redirect, state, nonce) => { {
+            var p = new URLSearchParams({
+                client_id: clientId, redirect_uri: redirect, response_type: 'id_token', scope: 'openid email profile',
+                state: state, nonce: nonce, prompt: 'select_account'
+            });
+            location.assign('https://accounts.google.com/o/oauth2/v2/auth?' + p.toString());
+        } },
+    'com.danielrp.signo.web.redirectToken' : () => {
+        var hash = new URLSearchParams(location.hash.slice(1));
+        if (!hash.has('id_token') && !hash.has('error')) return '';
+        var expected = sessionStorage.getItem('signo.oauth');
+        sessionStorage.removeItem('signo.oauth');
+        history.replaceState(null, '', location.pathname + location.search);
+        var token = hash.get('id_token');
+        return token && expected && hash.get('state') === expected ? token : '';
+    },
     'com.danielrp.signo.web.fetchJs' : (path) => fetch(path),
     'com.danielrp.signo.web.responseOk' : (response) => response.ok,
     'com.danielrp.signo.web.responseText' : (response) => response.text(),
