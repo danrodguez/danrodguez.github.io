@@ -1,0 +1,1384 @@
+# tr translations of es.txt: id<TAB>text
+1	İlk adımlar
+2	Uygulamayı 3 gün üst üste aç
+3	Bir hafta
+4	Uygulamayı 7 gün üst üste aç
+5	Yıldızlarla bir ay
+6	Uygulamayı 30 gün üst üste aç
+7	Sevgili günlük
+8	İlk notunu yaz
+9	Ay sürekliliği
+10	Günlüğe 7 gün yaz
+11	Tam döngü
+12	Ay'ın 4 evresinin hepsinde yaz
+13	Tarihçi
+14	Günlüğe 30 gün yaz
+15	İyi bir eşlik
+16	Uyum'a birini kaydet
+17	Senin kabilen
+18	3 kişi kaydet
+19	Tam harita
+20	Doğum saatini ve yerini ekle
+21	Enerjim kapıları açıyor.
+22	Cesaret ediyor ve içimdeki güce güveniyorum.
+23	İzin istemeden parlıyorum.
+24	Coşkum bulaşıcı.
+25	Bugün cesaretle hareket etmeyi seçiyorum.
+26	İçimdeki ateş bana yol gösteriyor.
+27	Kalbimle yön veriyorum.
+28	Her zorluk beni daha güçlü kılıyor.
+29	İstediğimi adım adım inşa ediyorum.
+30	Huzuru ve istikrarı hak ediyorum.
+31	İstikrarım meyvesini veriyor.
+32	Kendi ritmime güveniyorum.
+33	Kendime, sahip olduklarıma özen gösterdiğim gibi özen gösteriyorum.
+34	Ayaklarım yerde, gözüm ufukta.
+35	Bugün ektiğim çiçek açacak.
+36	Sabrım benim gücüm.
+37	Fikirlerim değerli.
+38	Kendimi açık ve hafif bir şekilde ifade ediyorum.
+39	Yeni bir şey öğrenmeye açığım.
+40	Doğru insanlarla bağ kuruyorum.
+41	Merakım beni uzaklara götürüyor.
+42	Kontrol edemediğimi bırakıyorum.
+43	Zihnim sakin ve uyanık.
+44	İnşa eden sözcükleri seçiyorum.
+45	Duyarlılığım bir armağan.
+46	Sezgilerime güveniyorum.
+47	Yargılamadan hissetmeye izin veriyorum.
+48	Hayatın getirdikleriyle akıyorum.
+49	Sevgiyi kolayca veriyor ve alıyorum.
+50	Sakinliğim de bir güç.
+51	Kalbimin neye ihtiyacı olduğunu dinliyorum.
+52	Beni önemseyen insanlarla çevriliyim.
+53	{0} burcunda Yeni Ay
+54	Kendi burcunda Yeni Ay: kişisel niyetler belirlemek için yılın en iyi anı.
+55	Tohum ekme zamanı: bu döngüde neye başlamak istediğini yaz.
+56	{0} burcunda Dolunay
+57	Kendi burcunda Dolunay: duygular yükseliyor. Başardıklarını kutla.
+58	Doruk noktası: bir şey gün yüzüne çıkıyor. Bırakmak ve şükretmek için iyi bir an.
+59	{0} sezonu başlıyor
+60	Senin sezonun! Güneş burcuna dönüyor: enerjin ve karizman zirvede.
+61	Güneş {0} burcuna giriyor: ortam daha {1} bir hal alıyor.
+62	{0}, {1} burcunda geri harekette
+63	{0} yeniden ileri hareket ediyor
+64	Retro dönem bitiyor: takılı kalan şeyler yeniden harekete geçiyor.
+65	Fare
+66	Zeki, uyumlu ve fırsatları sezmede usta.
+67	Öküz
+68	Sabırlı, çalışkan ve güvenilir; yavaş ilerler ama asla durmaz.
+69	Kaplan
+70	Cesur, tutkulu ve görmezden gelinmesi zor bir karizmaya sahip.
+71	Tavşan
+72	Nazik, zarif ve diplomatik; huzur ve güzellik arar.
+73	Ejderha
+74	Enerjik, hırslı ve şanslı; öne çıkmak için doğmuş.
+75	Yılan
+76	Bilge, sezgisel ve ketum; harekete geçmeden önce düşünür.
+77	At
+78	Özgür, neşeli ve enerji dolu; bağlı hissetmekten nefret eder.
+79	Keçi
+80	Yaratıcı, duyarlı ve nazik; uyumlu bir ortama ihtiyaç duyar.
+81	Maymun
+82	Eğlenceli, zeki ve meraklı; sorunları zekâsıyla çözer.
+83	Horoz
+84	Çalışkan, samimi ve dikkatli; her ayrıntıyı önemser.
+85	Köpek
+86	Sadık, dürüst ve koruyucu; ömürlük bir dost.
+87	Domuz
+88	Cömert, içten ve keyifli; hayattan zevk almayı bilir.
+89	Ağaç
+90	Ateş
+91	Toprak
+92	Metal
+93	Su
+94	Yıldızlararası bağ
+95	Harika bir kimya
+96	Potansiyel var
+97	Öğreten bir zorluk
+98	Aynı özü, ama aynı kusurları da paylaştığınız için sözsüz anlaşıyorsunuz. 
+99	Anahtar, rekabet etmemek ve birbirinize alan tanımak.
+100	İkiniz de {0} grubundan olduğunuz için aynı duygusal dili konuşuyorsunuz. 
+101	Her şey kolayca akıyor, ama rutine düşmemeye dikkat edin.
+102	Hava Ateşi canlandırır: fikirler ve eylem birbirini besler. 
+103	Planlarla dolu, dinamik ve eğlenceli bir çift.
+104	Su Toprağı besler: istikrar ve şefkat dengede. 
+105	Zamanla büyüyen bir ilişki.
+106	Ateş ve Su buhar yapar: yoğun tutku, ama çatışmalar da. 
+107	Birbirinizin duygusal ritmine saygı duymayı öğrenirseniz işe yarar.
+108	Ateş koşmak ister, Toprak adım adım gitmek. 
+109	Atılganlığı ve istikrarı birleştirirseniz birlikte çok şey başarabilirsiniz.
+110	Havanın aklı ve Suyun kalbi her zaman anlaşamaz. 
+111	İletişim ve sabır şart.
+112	Hava fikir getirir, Toprak onları gerçeğe dönüştürür. 
+113	Diğerinin farklı gördüğü şeye değer verirseniz birbirinizi tamamlarsınız.
+114	Şanslı gün
+115	Aşk ve bağlar
+116	İyi oluş
+117	Sakin ol
+118	{0} burcundaki Ay Güneşini destekliyor: inisiyatif almak için iyi bir gün.
+119	{0} burcundaki Ay buluşmaları ve sohbetleri destekliyor.
+120	Duygusal uyum: dinlenmek ve kendine bakmak için ideal.
+121	{0} burcundaki Ay ile Güneşin arasında gerginlik: aceleci kararlardan kaçın.
+122	Hafta
+123	Ay
+124	Yıl
+125	Burç yorumu nedir?
+126	Burcunun nereden geldiği ve ne anlama geldiği.
+127	Burç yorumu, Güneş'in, Ay'ın ve gezegenlerin konumuna göre kişiliği ve hayatın anlarını yorumlamanın bir yoludur.
+128	Herkesin bildiği Güneş burcun, doğduğun gün Güneş'in içinden geçtiği burçtur. Güneş bir yılda 12 burcu dolaşır ve her birinde yaklaşık bir ay kalır.
+129	Günlük burç yorumu, yıldızların bugün burcuna göre nasıl hareket ettiğine bakar ve bunu aşk, iş ve iyi oluş için eğilimlere dönüştürür.
+130	Dört element
+131	Ateş, Toprak, Hava ve Su: her burcun mizacı.
+132	Ateş (Koç, Aslan, Yay): enerji, inisiyatif ve coşku. Önce yapar, sonra düşünürler.
+133	Toprak (Boğa, Başak, Oğlak): pratiklik, istikrar ve gerçekçilik. Uzun vade için inşa ederler.
+134	Hava (İkizler, Terazi, Kova): fikirler, iletişim ve sosyal hayat. Uyarana ve sohbete ihtiyaç duyarlar.
+135	Su (Yengeç, Akrep, Balık): duygu, sezgi ve empati. Derinden hissederler.
+136	Her burcun bir niteliği de vardır: öncü burçlar başlatır (Koç, Yengeç, Terazi, Oğlak), sabit burçlar sürdürür (Boğa, Aslan, Akrep, Kova) ve değişken burçlar uyum sağlar (İkizler, Başak, Yay, Balık).
+137	Güneş, Ay ve Yükselen
+138	Haritanın en önemli üç parçası.
+139	Güneş özündür: derinde kim olduğun, iraden ve seni parlatan şey.
+140	Ay duygusal dünyandır: nasıl hissettiğin, iyi olmak için neye ihtiyaç duyduğun ve bir şey sana dokunduğunda nasıl tepki verdiğin. Hızlı hareket eder ve iki üç günde bir burç değiştirir; bu yüzden doğum saatin onu netleştirir.
+141	Yükselen, doğduğun tam anda ufukta yükselen burçtur. Bıraktığın ilk izlenimi ve dünyaya nasıl yaklaştığını anlatır. Yaklaşık iki saatte bir değişir; bu yüzden tam doğum saatine ve yerine ihtiyaç vardır.
+142	Signo bu konumları gerçek astronomik formüllerle hesaplar ve profesyonel standart olan Swiss Ephemeris ile doğrular.
+143	Retro gezegenler
+144	Merkür retrosu ne demek.
+145	Bir gezegen, Dünya'dan bakıldığında gökyüzünde geriye gidiyormuş gibi görünüyorsa retrodadır. Bu optik bir etkidir; otoyolda bir arabayı geçtiğinde onun geri gidiyormuş gibi görünmesi gibi.
+146	Astrolojide retro dönem başlamaktan çok gözden geçirmeye davet eder. Merkür retrosu (yılda yaklaşık üç kez) yanlış anlaşılmalar, gecikmeler ve teknik sorunlarla ilişkilendirilir.
+147	Venüs retrosu aşkı ve parayı, Mars retrosu ise enerjiyi ve çatışmaları etkiler. Uygulamadaki tarihler gerçek efemeris verileriyle hesaplanır.
+148	Açılar
+149	Kavuşum, üçgen, kare… yıldızlar birbiriyle nasıl konuşur.
+150	Açı, gökyüzündeki iki nokta arasındaki derecedir. "Bugün gökyüzü" bölümünde Ay'ın Güneşin, Ayın ve Yükselenin ile yaptığı açıları görürsün.
+151	Kavuşum (0°): enerjiler birleşir ve yoğunlaşır. Altmışlık (60°): değerlendirilecek fırsatlar. Üçgen (120°): uyum ve akış.
+152	Kare (90°): seni harekete geçiren gerginlik. Karşıt (180°): denge isteyen iki güç.
+153	Ay'ın evreleri
+154	Yeni Ay, Dolunay ve aradaki her şey.
+155	Ay döngüsünü yaklaşık 29,5 günde tamamlar. Yeni Ay başlangıçları simgeler: niyet belirlemek için iyi bir an.
+156	Büyüyen evrede enerji artar ve ilerleme zamanıdır. Dolunay zirvedir: duygular yoğunlaşır ve sonuçlar ortaya çıkar.
+157	Küçülen evrede bırakma, toparlama ve bir sonraki döngüden önce dinlenme zamanıdır.
+158	Tarot
+159	22 Büyük Arkana ve bir açılımın nasıl okunacağı.
+160	Signo, hayatın büyük evrelerini ve derslerini temsil eden 22 Büyük Arkana'yı kullanır: Deli (0)'den Dünya (XXI)'ya kadar.
+161	Ters gelen kart kötü değildir: o enerjinin tıkalı olduğunu ya da daha fazla ilgi istediğini gösterir.
+162	Üç kartlık açılımda ilk kart seni buraya getiren geçmişten, ikincisi şimdiden, üçüncüsü ise bu yolda devam edersen nereye gittiğinden bahseder.
+163	Numeroloji
+164	Yaşam yolu sayın ve günün sayısı.
+165	Yaşam yolu sayın, doğum tarihindeki tüm rakamlar tek bir rakam kalana kadar toplanarak hesaplanır. 11, 22 ve 33 usta sayılardır ve indirgenmez.
+166	Günün sayısı, doğum tarihini bugünün tarihiyle birleştirir ve senin için günün enerjisini gösterir: başlamak için 1, değişim için 5, kapatmak için 9…
+167	Çin burçları
+168	Hayvanlar, elementler ve yılının neden tutmayabileceği.
+169	Çin burçları 12 yıllık bir döngüde her yıla bir hayvan atar; buna iki yılda bir değişen bir element (Ağaç, Ateş, Toprak, Metal veya Su) eklenir.
+170	Çin yılı 1 Ocak'ta değil, 21 Ocak ile 20 Şubat arasına denk gelen Çin Yeni Yılı'nda başlar. Ocak'ta ya da Şubat başında doğduysan hayvanın bir önceki yılınki olabilir.
+171	Uyum nasıl çalışır
+172	Yüzde nereden geliyor.
+173	Uyum, iki burcun zodyak çemberindeki uzaklığını ve elementlerini hesaba katar.
+174	Aynı elementten ya da birbirini tamamlayan elementlerden (Ateş ile Hava, Toprak ile Su) burçlar genelde kolay anlaşır. Kare ya da karşıt konumdakiler aynı ölçüde çeker ve çatışır.
+175	Hiçbir sayı bir ilişkiye karar vermez: farklılıklarınızı anlamanın eğlenceli bir yoludur.
+176	Astroloji bir bilim mi?
+177	Ne gerçek, ne yorum.
+178	Signo'da gördüğün Güneş, Ay ve gezegen konumları gerçektir ve astronomik hassasiyetle hesaplanır.
+179	Ancak astrolojik yorumun geleceği tahmin etme aracı olarak bilimsel bir dayanağı yoktur. Signo eğlence ve kişisel düşünme amaçlı bir uygulamadır.
+180	Kendini tanımak, ilham almak ya da arkadaşlarınla gülmek için kullan; ama sağlık, para ya da işle ilgili önemli kararları gerçek bilgilerle ve uzmanlarla ver.
+181	{Ruler} bugün sana bir parça netlik veriyor.
+182	{Ruler} enerjisi senin lehine çalışıyor.
+183	{Ruler} iyi konumdayken gün rüzgârı arkana alarak başlıyor.
+184	{Ruler} seni yavaşlamaya ve gözlemlemeye davet ediyor.
+185	Bugün {ruler} odağı gerçek önceliklerine çeviriyor.
+186	{Ruler} etkisi bir süredir ertelediğin bir şeyi harekete geçiriyor.
+187	{Ruler} dikkat etmeye değer küçük işaretlerle dolu bir gün getiriyor.
+188	{Ruler} itkisiyle özgüvenin daha güçlü ortaya çıkıyor.
+189	İnisiyatifin kapalı görünen bir kapıyı açacak.
+190	Coşkunu tek bir hedefe yönelt, hızla ilerlersin.
+191	Biri enerjinden etkilenecek; bunu liderlik için kullan.
+192	Beklenmedik bir zorluk içindeki en iyiyi ortaya çıkaracak.
+193	Bugün sabırla inşa ettiğin şey yakında meyve verecek.
+194	Paranı ya da alanını düzene sokmak sana huzur verecek.
+195	Pratik bir karar seni ileride dertlerden kurtaracak.
+196	Ritmine güven: istikrar en iyi müttefikin.
+197	Rastgele bir sohbet aradığın fikri verebilir.
+198	Planlarını paylaş: değerli tavsiyeler alacaksın.
+199	Zihnin keskin; yeni bir şey öğrenmek için iyi bir an.
+200	Bir mesaj ya da bir buluşma keyfini yerine getirecek.
+201	Sezgin haklı: cevap vermeden önce onu dinle.
+202	Sevgi dolu bir jest sandığından fazla etki bırakacak.
+203	Kendini yargılamadan hissetmeye izin ver.
+204	Yakınındaki birinin desteğine ihtiyacı var ve sen bunu vermeyi bileceksin.
+205	Günün tavsiyesi: daha az acele, daha çok niyet.
+206	Günün tavsiyesi: sana bir şey katmayana hayır de.
+207	Günün tavsiyesi: başka bir işe başlamadan önce bekleyen bir işi bitir.
+208	Günün tavsiyesi: kendine bağlantısız bir zaman ayır.
+209	Günün tavsiyesi: korkmadan yardım iste.
+210	Günün tavsiyesi: ne kadar küçük olursa olsun bir başarıyı kutla.
+211	Günün tavsiyesi: sözcüklerini özenle seç, bugün her zamankinden ağır basıyorlar.
+212	Günün tavsiyesi: biraz da olsa rutininin dışına çık.
+213	Sıcak ve yakın bir ortam: dürüst bir konuşma sizi yakınlaştıracak.
+214	Bekârsan, çevrendeki biri seni yeni bir gözle görüyor.
+215	Eski tartışmaları yeniden açma; bugün işe yaramaz.
+216	Basit bir ayrıntı büyük bir jestten daha değerli.
+217	Özgürlük istiyorsun; bunu nazikçe ve dram yapmadan söyle.
+218	Duygular yüksek: tepki vermeden önce dinle.
+219	Çift olarak plan yapmak ya da yeni insanlarla tanışmak için iyi bir gün.
+220	Geçmişten biri seninle iletişime geçebilir. Sakin karar ver.
+221	Önerin verilerle desteklersen iyi karşılanacak.
+222	Ayrıntıları kontrol et: küçük bir hata seni geciktirebilir.
+223	Birlikte çalışmak tek başına gitmekten daha uzağa götürür.
+224	Pazarlık etmek ya da hak ettiğini istemek için iyi bir an.
+225	İş yükü ağır; öncelik belirle ve görev dağıt.
+226	Bir fırsat beklenmedik bir yoldan geliyor.
+227	Anlık harcamalardan kaçın ve orta vadeli düşün.
+228	Yaratıcılığın öne çıkıyor: fikirlerini kendine saklama.
+229	Bedenin hareket etmek istiyor: bir yürüyüş sana çok iyi gelecek.
+230	Dinlenmeye öncelik ver; bu gece iyi uyumak her şeyi değiştirecek.
+231	Su iç ve beslenmene dikkat et, daha enerjik hissedeceksin.
+232	Birikmiş biraz stres var: derin nefes al ve yavaşla.
+233	Yüksek enerji: spor yapmak ya da bir alışkanlığa geri dönmek için ideal.
+234	Uyumadan önce bir süre ekranlardan uzaklaş.
+235	Küçük ağrılara büyümeden dikkat et.
+236	Açık havada biraz zaman geçirmek ruh halini dengeleyecek.
+237	İlk adımı atmak
+238	Sevdiğin birini aramak
+239	Alanını düzenlemek
+240	Yürüyüşe çıkmak
+241	Düşündüğünü söylemek
+242	Yeni bir şey öğrenmek
+243	Yardım istemek
+244	Erken yatmak
+245	Fikirlerini not etmek
+246	Küçük bir hediye vermek
+247	Lezzetli bir şey pişirmek
+248	Haftanı planlamak
+249	Anlık alışverişler
+250	Mesajla tartışmak
+251	Fazla söz vermek
+252	Kendini başkalarıyla kıyaslamak
+253	Her şeyi yarına ertelemek
+254	Aceleci kararlar
+255	Dedikodu
+256	Yatmadan önce telefona bakmak
+257	Duygularını içine atmak
+258	Her şeye evet demek
+259	Aşırılıklar
+260	Dinlemeden yargılamak
+261	Altın
+262	Gece mavisi
+263	Zümrüt yeşili
+264	Mercan kırmızısı
+265	İnci beyazı
+266	Mor
+267	Turkuaz
+268	Gümüş
+269	Turuncu
+270	Pembe kuvars
+271	Yeni Ay
+272	Büyüyen
+273	Dolunay
+274	Küçülen
+275	Kendini {0} döneminde daha iyi, {1} döneminde daha düşük hissediyorsun. En iyi günlerini önemli işler için kullan.
+276	Niyet belirleme ve yeniden başlama zamanı.
+277	Büyüyen hilal
+278	Kendine koyduğun hedefe doğru ilk adımları at.
+279	İlk dördün
+280	Karar verme ve engelleri enerjiyle aşma zamanı.
+281	Büyüyen şişkin ay
+282	Ayrıntıları düzelt: hazırladığın şey parlamak üzere.
+283	Duygular yoğunlaşıyor. Başardıklarını kutla.
+284	Küçülen şişkin ay
+285	Öğrendiklerini paylaş ve aldıklarına şükret.
+286	Son dördün
+287	Artık işine yaramayanı bırak ve alanını düzenle.
+288	Küçülen hilal
+289	Dinlen ve yeni bir döngüye hazırlan.
+290	Lider
+291	Bağımsızlık, inisiyatif ve kendi yolunu açma isteği. Zorluğun yardım istemeyi öğrenmek.
+292	Diplomat
+293	Duyarlılık, iş birliği ve insanları bir araya getirme yeteneği. Zorluğun kendini unutmamak.
+294	Yaratıcı
+295	İfade, neşe ve iletişim. Yaratırken parlıyorsun; zorluğun istikrar.
+296	İnşa eden
+297	Düzen, emek ve istikrar. Uzun vade için inşa ediyorsun; zorluğun esneklik.
+298	Maceracı
+299	Özgürlük, değişim ve merak. Harekete ihtiyacın var; zorluğun bağlanmak.
+300	Koruyucu
+301	Sevgi, sorumluluk ve sevdiklerine bakım. Zorluğun her şeyi tek başına taşımamak.
+302	Arayıcı
+303	Analiz, sezgi ve iç dünya. Gerçeği arıyorsun; zorluğun başkalarına güvenmek.
+304	Stratejist
+305	Hırs, kişisel güç ve iş vizyonu. Zorluğun başarı ile iyi oluşu dengelemek.
+306	İnsancıl
+307	Şefkat, cömertlik ve geniş bir bakış. Zorluğun sayfaları kırgınlık olmadan kapatmak.
+308	İlham veren
+309	Usta sayı: güçlü sezgi ve başkalarına ilham verme yeteneği. Zorluğun duyarlılığını yönetmek.
+310	Usta inşacı
+311	Usta sayı: büyük hayaller ve onları gerçeğe dönüştürecek pratik yetenek.
+312	Usta şifacı
+313	Usta sayı: adanmışlık, şefkat ve yol gösterme ve bakım verme çağrısı.
+314	Yeni bir şeye başlamak ve inisiyatif almak için bir gün.
+315	İş birliği yapmak, dinlemek ve ilişkilerine özen göstermek için bir gün.
+316	Kendini ifade etmek, sosyalleşmek ve yaratmak için bir gün.
+317	Düzenlemek, planlamak ve adım adım ilerlemek için bir gün.
+318	Değişimler ve sürprizlerle dolu bir gün: esnek ol.
+319	Aile, ev ve sevgi dolu jestler için bir gün.
+320	Düşünmek, çalışmak ya da zihnini dinlendirmek için bir gün.
+321	İş, para ve önemli kararlar için bir gün.
+322	Bekleyen işleri kapatmak ve bırakmak için bir gün.
+323	Günün {0}
+324	Hızlı ve yoğun hissediyorsun. Seni harekete geçireni boşaltmak için eyleme ihtiyacın var ve kendin karar verebildiğinde sakinleşiyorsun.
+325	Sakinlik ve güven arıyorsun. Rutin, güzel yemek ve fiziksel temas seni rahatlatır; ani değişiklikler dengeni bozar.
+326	Hissettiklerini konuşarak işliyorsun. Sohbete, uyarana ve yargılamadan dinleyen birine ihtiyacın var.
+327	Duygusal dünyan derin ve koruyucu. Evde ve sevdiklerinle güvende hissedersin, istenmeden başkalarına bakarsın.
+328	Görülmeye ve takdir edilmeye ihtiyacın var. Kendini sıcaklık ve cömertlikle ifade edersin; bir takdir jesti günün güzelleştirir.
+329	Düzenleyerek ve faydalı olarak sakinleşirsin. Bazen duygularını o kadar analiz edersin ki onları sadece hissetmeyi unutursun.
+330	Çevrende uyuma ihtiyacın var. Çatışma seni yorar; dengeyi güzellikte, arkadaşlıkta ve nezakette bulursun.
+331	Her şeyi müthiş bir yoğunlukla hisseder ve yedi kilit altında saklarsın. Kolay güvenmezsin, ama güvendiğinde sonsuza dek güvenirsin.
+332	Ruh halin özgürlükle ve planlarla beslenir. İyimserliğin ve keşfetme isteğin sayesinde çabuk toparlanırsın.
+333	Duygularını kontrol altında tutar, kırılganlık göstermekte zorlanırsın. Kontrolü elinde hissetmek sana huzur verir.
+334	Kendi tarzında hissetmek için alana ihtiyacın var. Duyguları akılla açıklar, dostluğa neredeyse her şeyden çok değer verirsin.
+335	Duygusal bir süngersin: başkalarının hissettiklerini emersin. Şarj olmak için yalnızlık, müzik ya da sanat anlarına ihtiyacın var.
+336	İlk andan itibaren enerjik ve kararlı görünürsün. Doğrudan, cesur ve bir şeylere başlamaya hevesli görünürsün.
+337	Sakin, güvenilir ve zarif görünürsün. İnsanlar seninle her şeyin yoluna gireceğini hisseder.
+338	Meraklı, sempatik ve hazırcevap görünürsün. Buzları kolayca kırar, her zaman konuşacak bir şey bulursun.
+339	Yakınlık ve güven uyandırırsın. Başta mesafeli görünebilirsin ama şefkat ve koruma hissi verirsin.
+340	Varlığın hissedilir: bir yere girdiğinde fark edilirsin. Özgüven, sıcaklık ve biraz da tiyatro yayarsın.
+341	Özenli, tedbirli ve yetkin görünürsün. Bir şeyin iyi yapılması gerektiğinde sana gelirler.
+342	Çekici ve diplomatik görünürsün. Uyumlu bir tarzın var ve başkalarını rahat hissettirirsin.
+343	Manyetizma ve yoğunluk yayarsın. Gizemli ve gözlemci görünürsün; ne düşündüğünü tahmin etmek zordur.
+344	İyimserlik ve kendiliğindenlik yayarsın. Açık, eğlenceli ve her zaman maceraya hazır görünürsün.
+345	Ciddi, olgun ve sorumlu görünürsün. Saygı uyandırırsın ve insanlar yargına güvenir.
+346	Özgün, bağımsız ve biraz farklı görünürsün. Bakış açın ilk andan itibaren şaşırtır.
+347	Tatlılık ve duyarlılık yayarsın. Hayalperest, empatik ve kolayca içini açılabilecek biri gibi görünürsün.
+348	Elmas
+349	Kırmızı
+350	Salı
+351	Baş
+352	İmparator
+353	Çabuk ve tutkuyla âşık olur; meydan okumalara ve onu frenlemeyen birine ihtiyaç duyar.
+354	Yeni projelere liderlik etmekte ve hızlı karar vermekte parlar.
+355	Zümrüt
+356	Yeşil
+357	Cuma
+358	Boyun ve boğaz
+359	Başrahip
+360	Sadık ve duyusal; istikrar, ince detaylar ve uzun soluklu bir ilişki arar.
+361	İstikrarlı ve güvenilir; finans, tasarım ve sabır gerektiren her işte öne çıkar.
+362	Akik
+363	Sarı
+364	Çarşamba
+365	Kollar ve akciğerler
+366	Âşıklar
+367	İyi bir sohbete vurulur; çeşitliliğe ve özgürlüğe ihtiyaç duyar.
+368	Doğuştan iletişimci: satış, yazı, sosyal medya ve fikirle ilgili her şey.
+369	İnci
+370	Pazartesi
+371	Göğüs ve mide
+372	Savaş Arabası
+373	Koruyucu ve şefkatli; duygusal bir yuva ve güven arar.
+374	Ekibine bakar; eğitim, sağlık ve insanlara bakım alanında öne çıkar.
+375	Yakut
+376	Pazar
+377	Kalp ve sırt
+378	Güç
+379	Cömert ve tutkulu; hayran olmak ve hayranlık görmek ister.
+380	Yaratıcı bir lider; görünür rollerde, sanatta ve yönetimde parlar.
+381	Safir
+382	Bej
+383	Bağırsaklar ve sindirim sistemi
+384	Ermiş
+385	Sevgiyi eylemle ve özenle gösterir; güvene ve sakinliğe ihtiyaç duyar.
+386	Analitik ve titiz; düzen, sağlık ve veri alanlarında öne çıkar.
+387	Opal
+388	Pembe
+389	Böbrekler ve bel
+390	Adalet
+391	Romantik ve diplomatik; denge, güzellik ve yakınlık arar.
+392	Güzellik anlayışı olan bir arabulucu; hukuk, tasarım ve halkla ilişkilerde öne çıkar.
+393	Topaz
+394	Lal
+395	Üreme organları
+396	Ölüm
+397	Yoğun ve sonuna kadar sadık; derin ve içten bir bağ ister.
+398	Stratejist ve araştırmacı; psikoloji, finans ve gizli kalan her şeyde öne çıkar.
+399	Mor
+400	Perşembe
+401	Kalçalar ve uyluklar
+402	Denge
+403	Eğlenceli ve özgür; paylaşılan maceralara ve kendine ait alana ihtiyaç duyar.
+404	Vizyoner; seyahat, eğitim, spor ve girişimcilikte öne çıkar.
+405	Gri
+406	Cumartesi
+407	Dizler ve kemikler
+408	Şeytan
+409	Mesafeli ama çok sadık; aşkı yavaş ve kalıcı olarak inşa eder.
+410	Hırslı ve disiplinli; yönetimde, iş dünyasında ve mühendislikte çok yol alır.
+411	Ametist
+412	Elektrik mavisi
+413	Ayak bilekleri ve dolaşım
+414	Yıldız
+415	Özgün ve dostane; aşk büyük bir arkadaşlıkla başlar.
+416	Yenilikçi; teknoloji, bilim ve toplumsal davalarda öne çıkar.
+417	Akuamarin
+418	Deniz yeşili
+419	Ayaklar
+420	Ay
+421	Hayalperest ve kendini adayan; empatiyle sever ve neredeyse büyülü bir bağ arar.
+422	Yaratıcı ve sezgisel; sanat, müzik, terapi ve başkalarına yardım alanlarında öne çıkar.
+423	Merkür
+424	İmzalamadan ya da göndermeden önce iki kez kontrol et. Yanlış anlaşılmalar, gecikmeler ve huysuz teknoloji: gözden geçirme zamanı, başlama değil.
+425	Venüs
+426	Aşk ve para gözden geçirilmek istiyor. Geçmişten insanlar dönebilir; anlık aşk kararları vermemek daha iyi.
+427	Mars
+428	Enerji içe dönüyor. Çatışmalarda sabırlı ol ve yenilerine başlamadan önce bekleyen projeleri ele al.
+429	kavuşum
+430	yoğunlaştırıyor
+431	altmışlık
+432	fırsatlar açıyor
+433	kare
+434	sınıyor
+435	üçgen
+436	uyumlandırıyor
+437	karşıt
+438	denge arıyor
+439	Güneşin
+440	Ayın
+441	Yükselenin
+442	Ay Güneşinle birleşiyor: duyguların ve iraden aynı hizada, yeni başlangıçlar günü.
+443	Ay ile Güneşin arasındaki altmışlık işleri kolaylaştırıyor: istediğini iste.
+444	Ay ile Güneşin arasındaki kare içsel bir gerginlik getiriyor. Anlık karar verme.
+445	Ay ile Güneşin arasındaki üçgen sana akıcı bir gün veriyor: kalpten yaptığın her şey iyi gidecek.
+446	Ay Güneşinin karşısında: hissettiğin ve istediğin farklı yönlere çekiyor. Orta yolu bul.
+447	Ay doğum konumuna dönüyor: duyguların yüzeyde. Kendini rahatlatacak bir şey yap.
+448	Nazik bir duygusal ortam: sevdiğin biriyle yeniden bağ kurmak için iyi bir gün.
+449	Duyguların her zamankinden daha hareketli. Cevap vermeden önce nefes al.
+450	Kendinle barışık hissediyorsun. Dinlenmek ve kendine bakmak için iyi bir an.
+451	İhtiyacın olan şey başkalarının senden istediğiyle çatışıyor. Nazikçe sınır koy.
+452	Ay Yükselenini geçiyor: bugün her şey görünür. Varlığın fark edilmeden kalmayacak.
+453	Kolayca iyi bir izlenim bırakıyorsun: iş görüşmeleri ya da buluşmalar için ideal.
+454	Kendini gözlenmiş ya da yargılanmış hissedebilirsin. Göründüğü kadar kötü değil.
+455	Rahatlıkla ve çekicilikle hareket ediyorsun. Başkaları seni sıcak karşılıyor.
+456	Odak ilişkilerinde: karşındakinin neye ihtiyacı olduğunu dinle.
+475	Deli
+476	Başlangıç · özgürlük · inanç sıçraması
+477	Yeni bir şey seni çağırıyor. Sonunu göremesen de yola güven.
+478	Bir an dur: acele seni tökezletebilir.
+479	Büyücü
+480	İrade · yetenek · eylem
+481	İhtiyacın olan her şeye sahipsin. Fikri eyleme dönüştürme zamanı.
+482	Enerjini çok fazla cepheye dağıtıp dağıtmadığına bak.
+483	Başrahibe
+484	Sezgi · gizem · sessizlik
+485	Cevap senin içinde. Daha çok dinle, daha az konuş.
+486	Bir önseziyi görmezden geliyorsun. Ona kulak ver.
+487	İmparatoriçe
+488	Bolluk · yaratıcılık · bakım
+489	Verimli bir dönem: şimdi beslediğin şey güçlü büyüyecek.
+490	Başkalarına bakarken kendine bakmayı unutma.
+491	Yapı · otorite · istikrar
+492	Düzen kur ve net sınırlar çiz. Disiplin seni korur.
+493	Katılığa dikkat: her şey zorla kontrol edilemez.
+494	Başrahip
+495	Gelenek · rehberlik · öğrenme
+496	Bir uzman tavsiyesi ya da bir gelenek sana anahtarı verecek.
+497	Artık sana uymayan kuralları sorgulamaya cesaret et.
+498	Aşk · seçim · uyum
+499	Önemli bir kalp kararı. Seni temsil edeni seç.
+500	Bir ilişkide şüphe ya da dengesizlik var. Dürüstçe konuş.
+501	Zafer · kararlılık · ilerleme
+502	Kararlılıkla ilerle: dümen sende.
+503	Farklı yönlere çeken güçler var. Tek bir hedefe odaklan.
+504	Cesaret · sabır · içsel ustalık
+505	Gücün sakinlikte. Yumuşaklık baskıdan daha çok şey başarır.
+506	Bugün güvensizlikler ağır geliyor. Şimdiye kadar aştığın her şeyi hatırla.
+507	İçe bakış · arayış · duraklama
+508	Gürültüden uzaklaş. Netlik yalnızlıkta gelir.
+509	Kendini fazla soyutlamak işe yaramaz. Güvendiğin birine ulaş.
+510	Kader Çarkı
+511	Döngüler · değişim · kader
+512	Şans senin lehine dönüyor. Dalgaya bin.
+513	Geçici bir aksilik. İnen şey yeniden çıkar.
+514	Denge · gerçek · neden ve sonuç
+515	Her şey yerine oturuyor. Dürüst davran.
+516	Bir şey adil değil. Yargılamadan önce gerçekleri kontrol et.
+517	Asılan Adam
+518	Duraklama · yeni bakış açısı · teslimiyet
+519	Duruma başka bir açıdan bak; beklemenin bir anlamı var.
+520	Bırakmadığın için takılı kaldın. Adımı at.
+521	Dönüşüm · son · yeniden doğuş
+522	Daha iyisi başlasın diye bir şey bitiyor. Korkmadan bırak.
+523	Kaçınılmaz bir değişime direniyorsun. Onu durdurmak yerine eşlik et.
+524	Denge · ölçülülük · iyileşme
+525	Orta yolu bul. Sabrın ödüllendirilecek.
+526	Aşırılık ya da acele enerjini dengesizleştiriyor. Merkezine dön.
+527	Arzu · bağımlılık · ayartma
+528	Seni neyin bağladığını fark et. Farkındalık özgürleşmenin ilk adımı.
+529	Bir zinciri kırıyorsun. Devam et.
+530	Kule
+531	Ani değişim · ifşa · özgürleşme
+532	Gerçeği göstermek için bir şey sarsılıyor. Yıkılan şey sağlam değildi.
+533	Bir krizden kaçındın, ama temelleri gözden geçirmeye değer.
+534	Umut · ilham · sakinlik
+535	Kendine olan inancın yeniden doğuyor. Büyük hayal kurma günü.
+536	Biraz güvenin eksik. Küçük jestler onu geri getirecek.
+537	Sezgi · rüyalar · belirsizlik
+538	Her şey göründüğü gibi değil. Sezgin sana yol göstersin.
+539	Kafa karışıklığı dağılmaya başlıyor. Yakında her şeyi net göreceksin.
+540	Güneş
+541	Neşe · başarı · canlılık
+542	Parlak bir gün: başarı, neşe ve olumlu enerji.
+543	Neşe orada, bugün görmek zor olsa da. Çık ve onu ara.
+544	Mahkeme
+545	Uyanış · yenilenme · çağrı
+546	Seni yenileyecek bir karar zamanı. Çağrına kulak ver.
+547	Kendini sert yargılıyorsun. Kendine ikinci bir şans ver.
+548	Dünya
+549	Tamamlanma · başarı · döngü sonu
+550	Bir dönemi başarıyla tamamlıyorsun. Başardıklarını kutla.
+551	Döngüyü kapatmaya son bir adım kaldı. Bekleyen işleri bitir.
+552	Bugün
+553	Geçmiş
+554	Şimdi
+555	Gelecek
+556	Evet
+557	Hayır
+558	Belki
+559	Kartlar sana yeşil ışık yakıyor. Güvenle ilerle.
+560	Şimdi doğru zaman değil. Bekle ya da başka bir yol ara.
+561	Cevap henüz yazılmadı: ne yapacağına bağlı.
+562	Hava
+563	Öncü
+564	Sabit
+565	Değişken
+566	Koç
+567	Cesur
+568	Doğrudan
+569	Coşkulu
+570	Sabırsız
+571	Dürtüsel
+572	Zodyağın öncüsü. Projelere bulaşıcı bir enerjiyle başlar ve harekete geçmek için izin beklemez.
+573	Boğa
+574	İstikrarlı
+575	Sadık
+576	Duyusal
+577	İnatçı
+578	Değişime dirençli
+579	Somut olandan keyif alır ve uzun vade için inşa eder. Bir kez bağlandı mı asla bırakmaz.
+580	İkizler
+581	Meraklı
+582	İletişimci
+583	Esprili
+584	Dağınık
+585	Huzursuz
+586	Hızlı zihin ve parlak sohbet. Canlı hissetmek için çeşitliliğe ve uyarana ihtiyaç duyar.
+587	Yengeç
+588	Ay
+589	Koruyucu
+590	Sezgisel
+591	Empatik
+592	Alıngan
+593	Değişken ruhlu
+594	Sevdiklerine kimse gibi bakmaz. Duygusal sezgisi en büyük pusulasıdır.
+595	Aslan
+596	Güneş
+597	Cömert
+598	Yaratıcı
+599	Karizmatik
+600	Gururlu
+601	Takdir bekleyen
+602	Kendi ışığıyla parlar ve başkalarını da parlamaya teşvik eder. Büyük bir kalp ve dram yeteneği.
+603	Başak
+604	Analitik
+605	Yardımsever
+606	Detaycı
+607	Kendine karşı talepkâr
+608	Eleştirel
+609	Kaostan düzen çıkarır. Pratik yollarla yardım eder ve hep daha iyisini arar.
+610	Terazi
+611	Diplomatik
+612	Adil
+613	Sosyal
+614	Kararsız
+615	Çatışmadan kaçan
+616	Her şeyde uyum ve güzellik arar. Güçlü bir stil anlayışına sahip doğal bir arabulucu.
+617	Akrep
+618	Plüton
+619	Yoğun
+620	Sezgili
+621	Mesafeli
+622	Kıskanç
+623	Her zaman işin özüne iner. Duygusal yoğunluğu dokunduğu her şeyi dönüştürür.
+624	Yay
+625	Jüpiter
+626	İyimser
+627	Maceracı
+628	Dürüst
+629	Tutarsız
+630	Lafını esirgemeyen
+631	Kâşif ve filozof. Geniş ufuklara ve büyümek için özgürlüğe ihtiyaç duyar.
+632	Oğlak
+633	Satürn
+634	Hırslı
+635	Disiplinli
+636	Sorumlu
+637	Katı
+638	Kötümser
+639	Dağa adım adım tırmanır. Sabırlı ve stratejik, hep uzun vadeli oynar.
+640	Kova
+641	Uranüs
+642	Özgün
+643	Bağımsız
+644	İnsancıl
+645	Mesafeli
+646	Öngörülemez
+647	Geleceği ve toplumu düşünür. Özür dilemeden kalıpları kırar.
+648	Balık
+649	Neptün
+650	Şefkatli
+651	Hayal gücü geniş
+652	Duyarlı
+653	Kaçamak
+654	Kolay etkilenen
+655	Hayalperest ve sanatçı. Dünyayı pek az kişinin anladığı bir duyarlılıkla hisseder.
+656	Güneş
+657	Ay
+658	d MMM
+659	Günlük burç yorumu
+660	Her gün için tahminin
+661	{0} Bugün: {1}
+662	{0} {1}, {2} olarak günün
+664	Reklamlar ve sınırlar yarın geri dönüyor. Tahminleri, uğurlu günleri ve günde 3 soruyu koru.
+665	Kontrol ediliyor…
+666	Bağlantı yok. Tekrar dene.
+667	Geçersiz kod.
+668	Premium {0} gün için etkinleştirildi!
+669	Keşfet
+670	Haritam
+671	Uyum
+672	Profil
+673	Reklam
+674	{0} gün üst üste!
+675	İstikrarın ödüllendiriliyor: bugün Signo Premium ücretsiz, her şey açık ve reklamsız. Bir sonraki için 7 gün sonra tekrar gel.
+677	Harika!
+678	Aşk hakkında ne bilmeliyim?
+679	İş değiştirmek için iyi bir zaman mı?
+680	Kendimi nasıl daha huzurlu hissedebilirim?
+681	Bu ay bana ne getiriyor?
+682	Yıldızlara sor
+683	Ne bilmek istiyorsun?
+684	Sorunu yaz: üç kart çekip burcunla birlikte yorumlayalım.
+685	Sorun…
+686	 (ters)
+688	Her hafta 1 ücretsiz soru hakkın var.
+689	Bugün 1 soru hakkın kaldı.
+690	Bugün {0} soru hakkın kaldı.
+691	Bugünkü {0} sorunu kullandın
+692	Bu haftanın sorusunu zaten kullandın
+693	Yarın tekrar gel: yıldızların da dinlenmesi gerek.
+694	Bir sonraki birkaç gün içinde gelir. Premium ile her gün {0} soru hakkın olur: görmek için dokun.
+695	Kartlar okunuyor…
+696	Cevap
+697	Tavsiye
+698	Bu cevabı bildir
+699	Soru: {0}\n\nCevap: {1}\n\nNeden: 
+700	Şu anda cevabı alamadık.
+701	Bağlantını kontrol edip tekrar dene. Hiçbir soru hakkı kullanılmadı.
+702	Haritamı hesapla
+703	İsteğe bağlı · Yükselenin için
+704	Doğum haritan
+705	Saat kaçta ve nerede doğdun?
+706	Doğum saatin ve yerinle Yükselenini ve tam haritanı hesaplıyoruz.
+707	Doğum saati
+708	Saat seç
+709	Doğum belgende yazar.
+710	Doğum yeri
+711	Şehrini ara
+712	Bu şehri bulamıyoruz. En yakın olanı seç: bölge Yükselenin için yeterli.
+713	Saatini ve şehrini seç
+714	Saat eksik
+715	Şehir eksik
+716	Saatimi bilmiyorum, onsuz devam et
+717	Yükselen
+718	Ekle
+719	Haritanı tamamla
+720	Yükselenini hesaplamak ve Ay'ının konumunu netleştirmek için doğum saatini ve yerini ekle.
+721	Yükselenin {0}
+722	Seni nasıl görüyorlar
+723	Ayın {0} burcunda
+724	Duygusal dünyan
+725	Güneşin {0} burcunda
+726	Özün
+727	Seninle ilgili daha fazlası
+728	Yaşam yolu sayısı · {0}
+729	Bugünkü sayın
+730	{1} {0}
+731	{0} Çin Yeni Yılı'ndan ({1} {2}) önce doğdun, bu yüzden Çin yılın {3}.
+732	Çin yılı {0}, {1} {2} tarihinde başladı.
+740	Harita yorumun · Premium
+741	Güneşin seni parlamaya iterken Ayın sığınak istiyor. Bu gerilim, öğrendiğinde en büyük gücün olur…
+742	Güneşinin, Ayının ve Yükselenin nasıl birleştiğine dair kişisel bir yorum: aşk, meslek ve en büyük zorluğun.
+746	Harita yorumun
+747	{0} hakkında her şey ›
+748	MMMM yyyy
+749	Uğurlu günler
+750	Ayın, gün gün
+751	Ay'ın haritan üzerindeki gerçek transitleriyle hesaplandı.
+752	{0}. gün
+753	Sakin gün
+754	Ay haritanla güçlü açılar yapmıyor: kendi ritminde ilerle.
+755	Tüm ayın
+756	Premium ile bu ayın ve sonraki ayların tam takvimini görürsün.
+758	d EEE
+759	Önümüzdeki 7 günün
+760	Sen
+761	Uyum
+762	Partner, arkadaşlar ya da aile: nasıl uyuştuğunuzu keşfet.
+763	uyum
+764	Diğer kişi
+765	♡ Tutku
+766	✆ İletişim
+767	⚓ Güven
+769	Çift raporu
+770	Çift raporunuz hazırlanıyor…
+771	Çift raporu · Premium
+772	Kimya, iletişim ve nerede çatıştığınız
+773	{0} ve {1} için, işe yaraması için ipuçlarıyla eksiksiz bir rapor.
+774	Aç ›
+775	{0} kaldırılsın mı?
+776	Kaldır
+777	İptal
+778	Burcu değiştir
+779	Değiştir
+780	En iyi
+781	Zorlu
+782	{0} kiminle anlaşır
+783	Zorluk %{0}
+784	Bir burç seç
+785	Kişilerin
+786	Premium
+787	Kişi ekle
+788	Ad
+789	İleri
+790	{0} doğum tarihi
+791	Kaydet
+792	Gün
+793	Saat
+794	Dakika
+795	Tamam
+796	EEE
+797	Astro takvim
+798	Gökyüzünde neler geliyor
+799	Önümüzdeki 3 ayın ayları, mevsimleri ve retroları.
+800	Yarın
+801	{0} gün sonra
+802	{0} için özel
+803	d MMMM
+804	Signo'nun tüm araçları bir dokunuş uzağında.
+805	Bugün gökyüzü
+806	Bugün: {0} · %{1} aydınlık
+807	Kehanet
+808	Anında cevaplar
+809	Tarot
+810	Günün kartı
+811	Evet mi hayır mı?
+812	Anında
+813	Soru
+814	Yıldızlara
+815	Haftada 1 ücretsiz
+816	Planla
+817	Tahmin
+818	Haftan, ayın ve yılın
+819	Haftan · ay ve yıl Premium ile
+820	Aşk, iş ve kararlar için en iyi günler
+821	Yeni aylar, dolunaylar ve retrolar
+822	Ay takvimi
+823	Ayın her evresi ve o evrede ne yapılır
+824	Kendini tanı
+825	Ay günlüğü
+827	12 burç
+828	Her burcun özellikleri, aşkı, işi ve uğurları
+829	Astroloji öğren
+830	Burçlar, gezegenler ve evler kolayca anlatılıyor
+831	Premium ile her şeyi aç
+832	Yıllık tahmin, sınırsız soru ve reklamsız
+833	Bugün gökyüzünde
+834	Yarın gökyüzünde
+835	Tahmin · {0}
+836	Seni neler bekliyor
+837	Yıldızlara danışılıyor…
+838	Tahminini yükleyemedik.
+839	Bağlantını kontrol et ve birazdan tekrar dene.
+840	Aşk
+841	İş ve para
+842	En iyi günlerin
+843	Parlama zamanı
+844	Bu hafta iş tarafında enerji senin lehine akıyor, kalbin sakinlik istese de 
+845	ve içten sohbetler. Hafta ortasında planlarını değiştiren bir haber geliyor.
+846	Haftalık ve aylık tahmin
+847	Aşk, iş, iyi oluş ve en iyi günlerin; {0} için her hafta ve her ay yazılır.
+848	Rehber
+849	Signo'da gördüğün her şey, iki dakikada anlatılıyor.
+850	Açıklamayı gör
+851	Daha fazla bilgi
+852	Çok kötü
+853	Kötü
+854	Normal
+855	İyi
+856	Çok iyi
+857	d MMMM EEEE
+858	Bugün nasıl hissediyorsun?
+859	Bugünden hatırlamak istediğini, bir niyeti ya da minnettar olduğun bir şeyi yaz…
+860	Kaydedildi ✓
+861	Önceki günlerin
+862	Ruh halin ve Ay{0}
+863	 · Premium
+864	Desenini görmek için Ay'ın farklı evrelerinde en az 5 gün yaz.
+866	Bu ay Ay
+867	Ay {0} {1} burcunda · %{2}
+868	Ayın önemli evreleri
+869	Devam
+870	Geri
+871	{0} / 3
+872	Signo
+873	Günlük burç yorumun, kendi dilinde\nve sana özel.
+874	Burcumu keşfet
+875	Adın ne?
+876	Yorumlarını kişiselleştirmek için kullanacağız.
+877	Adın
+878	Sadece adın; sonra değiştirebilirsin.
+879	Ne zaman doğdun?
+880	Ne zaman doğdun, {0}?
+881	Günü, ayı ve yılı kaydır. Tarihinle burcunu hesaplıyoruz.
+882	☽ Ay {0} burcunda
+883	↑ Yük. {0}
+884	Bugünkü burç yorumumu gör
+885	{0}, burcun
+886	Yıllık
+887	Aylık
+888	 / yıl
+889	 / ay
+890	Ayda sadece {0}
+891	En iyi fiyat
+892	Tam esneklik
+893	%{0} tasarruf
+894	Kişiye özel günlük burç yorumu
+895	Doğum haritası, Ay ve günlük tarot
+896	Haftada 1
+897	Günde 3
+898	Haftalık tahmin
+899	Aylık ve yıllık tahmin
+900	7 gün
+901	Tüm ay
+902	Astro takvim ve evet/hayır tarotu
+903	+ Ay desenin
+904	Haritanın tam yorumu
+905	Eksiksiz çift raporu
+906	Üç kartlık açılım
+907	Reklamla
+908	Kaydedilen kişiler
+909	Sınırsız
+911	Reklamsız
+912	Signo Premium
+913	Zaten Premium'sun
+914	Bütün gökyüzü,\nsadece senin için
+916	Her şeyin açık olduğu {0} {1} kaldı. Kaybetmemek için abone ol.
+917	gün
+918	gün
+919	Ücretsiz
+920	Signo'yu desteklediğin için teşekkürler. Aboneliğini Google Play'den yönetebilirsin.
+921	Planlar şu anda kullanılamıyor
+922	Birkaç dakika sonra tekrar dene.
+923	Google Play'in güncel olduğundan ve bağlı olduğundan emin ol.
+924	{0} gün ücretsiz dene
+925	Deneme süresince ücretsiz; sonra {0}. 
+926	Otomatik yenilenir. İstediğin zaman Google Play'den iptal et.
+927	Satın alımları geri yükle
+928	d MMM yyyy
+929	✦ Premium
+930	Doğum
+931	Yaş
+932	{0} yaş
+933	Rekor
+934	✦ Signo Premium
+936	Gör ›
+937	Bildirimler
+938	Tahminin ve önemli aylar
+939	Haritan
+940	Doğum bilgileri
+941	Yükselenin için saat ve yer ekle
+942	Bilgilerimi değiştir
+943	Ad ve doğum tarihi
+944	Daha fazla
+945	Astroloji rehberi
+946	Widget ekle
+947	Ana ekranında burç yorumun
+948	Premium'u yönet
+949	Kodum var
+950	Gizlilik ve reklamlar
+951	Gizlilik politikası
+952	Premium modu (sadece debug)
+953	Ana ekrana basılı tut → Widget'lar → Signo, ve istediğin yere sürükle.
+954	Signo bir eğlence uygulamasıdır.
+955	Kodu kullan
+956	Kod
+957	Kapat
+958	Kullan
+959	Bilgilerin değiştirilsin mi?
+960	Adını ve doğum tarihini yeniden gireceksin.
+961	Başarıların
+962	{1} başarıdan {0} tanesi kazanıldı
+963	Uygulama teması
+964	Gökyüzünü seç
+965	Premium ile daha fazla gökyüzü
+966	, Premium
+967	Hikâye
+968	Gönderi
+969	Kare
+970	Gece
+971	Renk
+972	Kutup ışığı
+973	Görsel galerine kaydedildi ✓
+974	Görsel kaydedilemedi
+975	Hazırlanıyor…
+977	Paylaş
+978	✦ Signo · günlük burç yorumun
+979	{0} için gün
+980	İş
+981	Sağlık
+982	ŞANSIN
+983	Sayı {0} · {1} · {2} {3}
+984	TAVSİYE
+985	UYUM
+987	Zodyak
+988	Burcun
+989	Element
+990	Nitelik
+991	Yönetici gezegen
+992	Aşkta ve işte
+993	♡ Aşk
+994	✧ İş
+995	{0} uğurları
+996	Taş
+997	Tarot kartı
+998	Vücut bölgesi
+999	Bugün {0} için
+1000	En iyi uyumlar
+1002	Nefes al, gününü düşün ve karta dokun.
+1003	Geçmiş, şimdi ve gelecek
+1005	▶ Bir reklam izle ve bugünü aç
+1006	Reklam yükleniyor…
+1008	TERS
+1009	Sorunu sakince düşün ve karta dokun.
+1010	Başka bir soru sor
+1011	Kuvars
+1012	Altın
+1013	Okyanus
+1014	d MMMM EEEE
+1015	Dün
+1019	Bugün kişilerin
+1020	Günaydın
+1021	Tünaydın
+1022	İyi akşamlar
+1023	Hikâyede paylaş
+1024	Burç yorumumu paylaş
+1025	↑ Ekle
+1027	Dene ›
+1028	Ücretsiz Premium haftan
+1029	Bugün son gün: her şeyin tadını reklamsız çıkar.
+1030	Her şeyin açık ve reklamsız olduğu {0} gün kaldı.
+1031	Yıldızlar okunuyor…
+1032	Her sabah burç yorumun
+1033	Tahminini, dolunayları, yeni ayları ve retroları sana haber veririz.
+1034	Aç
+1035	Şimdi değil
+1036	Bugünün anahtarları
+1037	Olumlama
+1038	Sabah yüksek sesle tekrarla.
+1039	Yap ve kaçın
+1040	Şansın
+1041	Sayı
+1042	Uyum: {0} {1}
+1044	Ay {0} {1} burcunda
+1045	Ay bugün haritanın kilit noktalarına dokunmuyor: kendi ritminde ilerlemek için sakin bir gün.
+1046	{0} {1} {2}.{3} tarihine kadar retroda
+1047	{0} {1} {2} gün sonra retroya giriyor
+1048	↑ Yükselen {0}
+1049	Devamını oku ›
+1050	Ay evresi
+1051	%{0} aydınlık
+1052	Burç yorumunu görmek için Signo'yu aç
+1053	Dil
+1054	Ücretsiz hesabı simüle et (sadece debug)
+1055	Kartlarla haftan
+1056	Şehir verileri: GeoNames (CC BY 4.0)
+1058	↓ Ters
+1059	↑ Düz
+1060	Ters
+1061	Mesajı
+1062	Düz gelseydi
+1063	Ters gelseydi
+1064	Bu adımı atlayıp daha sonra Profil'den ekleyebilirsin.
+1065	Bugünün ritüeli
+1066	Burç yorumunu oku
+1067	Kartını aç
+1068	Günlüğüne yaz
+1069	Ritüel tamam. Yarın görüşürüz!
+1070	Uyum; tutku, iletişim ve güvenin ortalamasıdır.
+1071	Dünya genelinde 30.000'den fazla şehir arasında aramak için yaz.
+1072	Sana nasıl hitap edelim?
+1073	Lütfen başka bir ad seç.
+1074	Kadın
+1075	Erkek
+1076	İkili olmayan
+1077	Belirtmek istemiyorum
+1078	Kişisel yorumunu yazıyoruz. Birkaç saniye sürebilir…
+1079	Sunucu her zamankinden uzun sürüyor. Birazdan tekrar dene.
+1080	Tekrar dene
+1081	Sevgi
+1082	{0} sana sevgi gönderiyor
+1083	Şans
+1084	{0} sana şans diliyor
+1085	Huzur
+1086	{0} sana huzur gönderiyor
+1087	Enerji
+1088	{0} sana enerji gönderiyor
+1089	Sarılma
+1090	{0} sana sarılıyor
+1091	İkiniz için harika bir gün
+1092	Bugün aranız çok iyi
+1093	Küçük ayarlamalar günü
+1094	Bugün anlaşmak daha zor
+1095	Ay {0} burcundayken hareket istersiniz: aktif bir plan önerin.
+1096	Ay {0} burcundayken sadelik işe yarar: birlikte bir yemek ya da yürüyüş.
+1097	Ay {0} burcundayken konuşmak sizi yakınlaştırır: bir arama on mesajdan iyidir.
+1098	Ay {0} burcundayken dinleme zamanı: gerçekten nasıl olduğunu sor.
+1099	Arkadaşlar
+1100	Arkadaşlarının gönderdiği enerjiler ve kartlar
+1101	Giriş yapıldı
+1102	Giriş yapılamadı. Tekrar dene.
+1103	Çıkış yapıldı
+1104	Hesap silindi
+1105	{0} artık arkadaşın
+1106	Bu kod yok ya da süresi dolmuş.
+1107	Bu senin kendi kodun.
+1108	{0} {1} kişisine gönderildi
+1109	Gönderilemedi. Tekrar dene.
+1110	Günün kartın {0} kişisine gidiyor
+1111	Signo'da arkadaşlar
+1112	Her gün aranızdaki uyum
+1113	Arkadaş eklemek, her gün aranızın nasıl olduğunu görmek ve birbirinize enerji ve tarot kartı göndermek için Google ile giriş yap.
+1114	Google ile giriş yap
+1115	Arkadaşların
+1116	Yeni mesaj
+1117	Davet et
+1118	Bugün {0} ile
+1119	Ay {0} burcunda
+1120	Yükselen {0}
+1121	Ona biraz enerji gönder
+1123	Sana gönderilenler
+1124	{0} sana günün kartını gönderdi: {1}
+1125	{0} (ters)
+1126	şimdi
+1127	{0} dk önce
+1128	{0} sa önce
+1129	{0} g önce
+1130	Bir arkadaşını davet et
+1131	Bağlantını paylaş. Açtığında Uyum'da birbirinizi göreceksiniz.
+1132	Bağlantımı paylaş
+1133	Signo'da her günkü uyumumuza bak: {0}
+1134	Sana bir kod mu verildi?
+1135	Arkadaşlık daveti
+1136	Sana {0} kodunu gönderen kişi arkadaş olarak eklensin mi?
+1137	{0} davetini kabul etmek için Google ile giriş yap.
+1138	{0} arkadaşlarından çıkarılsın mı?
+1139	Hesabım var · Google ile giriş yap
+1141	Google ile giriş yap, bir hafta boyunca her şey açık olsun; ödeme yok, kart yok.
+1142	Google ile başla
+1143	Hesap
+1144	Google hesabı bağlı
+1145	Profilin ve arkadaşların kayıtlı
+1146	Çıkış yap
+1147	Hesabı sil
+1148	Hesabını, arkadaşlarını ve mesajlarını siler
+1149	Profilini kaydet, arkadaş ekle ve Premium'u 7 gün ücretsiz dene
+1150	Hesabın silinsin mi?
+1151	Kayıtlı profilin, arkadaşların ve mesajlar sunucumuzdan silinecek. Bu telefondaki verilerin kalır.
+1152	Sil
+1153	{0} sana günün kartını gönderdi
+1154	Uyum'da aç
+1155	Premium'u 7 gün ücretsiz dene
+1156	Google ile giriş yap: ödeme yok, kart yok.
+1159	Davet kodu
+1161	Her günkü uyumunuzu görün ve birbirinize enerji gönderin.
+1162	Uygulamayı açmadan burç yorumun
+1163	Widget'ı ana ekranına ekle.
+1164	Widget ekle
+1165	Ömür boyu
+1166	{0} · tek seferlik ödeme
+1167	Abonelik yok: bir kez öde, senin olsun
+1168	Tek bir ödeme. Yenilenmez, tekrar ücret alınmaz.
+1169	Signo'nun yeni sürümü hazır
+1170	Sonra
+1171	Yeniden başlat
+1172	Devam etmek için Signo'yu güncelle
+1173	Bu sürüm artık çalışmıyor. Yenisini Google Play'den indir; verilerin korunur.
+1174	Güncelle
+1175	Premium haftan bugün bitiyor
+1177	Sor
+1178	Tam haritamı oku
+1179	Premium ile aç
+1180	Günün kartımı gönder
+1181	Nasıl hissettiğini yaz, Ay'ın seni nasıl etkilediğini gör
+1182	Hangi Ay evresinde daha iyi hissettiğini gör
+1183	Doğum tarihin telefonunda kalır. Hesap gerekmez.
+1184	Ücretsiz haftandasın
+1185	Bugünkü burç yorumum, Signo'da: {0}
+1186	Bugün sana eşlik edecek bir kart.
+1188	Kartı çevirmek için dokun
+1189	Şanslı an: {0}:00–{1}:00
+1190	Geride bıraktığın, şu an yaşadığın ve gelmekte olan üzerine üç kart.
+1191	Bu ay başlamak istediğin şeyi yaz, küçük olsa bile.
+1192	İlk kez bir şey yapmak için iyi bir gün: bir ders, bir arama, bir fikir.
+1193	Şimdi başladığın şey ivme kazanır: sonraya bırakma.
+1194	Yardım ya da bilgi iste: bugün kolayca veriliyor.
+1195	Bir şey takılırsa nasılını değiştir, neyini değil.
+1196	Bugün biraz fazladan çaba, sonra çok fark yaratır.
+1197	Üzerinde çalıştığın şeyi göstermeden önce gözden geçir ve düzelt.
+1198	Sabırlı ol: ektiğin şey neredeyse hazır.
+1199	Her şey daha net görünüyor ve daha güçlü hissediliyor. Tepki vermeden önce nefes al.
+1200	Dışarı çıkmak, gökyüzüne bakmak ya da sevdiklerinle buluşmak için güzel bir gece.
+1201	Bir iyiliğe karşılık ver ya da birine işine yarayan şeyi anlat.
+1202	Ayı gözden geçir: ne iyi gitti, neyi tekrarlamazdın?
+1203	Yenilerine başlamadan önce yarım kalan işleri kapat.
+1204	Fazla gelen şeylere hayır demek için iyi bir gün.
+1205	Yavaşla: daha çok uyu, kendinden daha az bekle.
+1206	Temizle, at, ferahlat: gelecek olana yer aç.
+1207	Bir ay boyunca hiç aksatmadın. Sana bir hafta Signo Premium hediye: her şey açık, reklam yok.
+1208	Güzel seri. Arka arkaya her 7 günde bir ödül var, 30. günde ise koca bir hafta.
+1209	Çarktaki bir gezegene veya burca dokun
+1210	Bugünün gökyüzünü gizle
+1211	Bugünün gökyüzünü göster
+1212	Bugün Güneş {0}, Ay {1} burcunda. Mavi noktalar şu an haritanda nerede olduklarını gösterir.
+1213	Takvime ekle
+1214	Bu telefonda takvim uygulaması yok
+1215	Seri ödüllerini gör
+1216	Arka arkaya {0} gün
+1217	Yarın bir hafta Premium kazanıyorsun.
+1218	Bir hafta Premium için {0} gün kaldı.
+1219	Yarın bir gün Premium kazanıyorsun.
+1220	Bir gün Premium için {0} gün kaldı.
+1221	Arka arkaya her 7 günde bir gün ücretsiz Premium.
+1222	30. günde koca bir hafta Premium.
+1223	Signo'yu günde bir kez açman yeterli. Bir gün atlarsan seri baştan başlar.
+1224	Anladım
+1225	Arkadaş eklemek, her gün aranızdaki uyumu görmek ve birbirinize titreşim ve tarot kartı göndermek için giriş yap.
+1226	Giriş yap
+1227	{0} davetini kabul etmek için giriş yap.
+1228	Profilini kaydet ve arkadaş ekle. Uygulamayı hesapsız da kullanabilirsin.
+1229	Apple ile devam et
+1230	Google ile devam et
+1231	Zaten hesabım var · Giriş yap
+1232	Giriş yap, bir hafta boyunca her şey açık olsun; ödeme yok, kart yok.
+1233	Ücretsiz başla
+1234	Signo'yu desteklediğin için teşekkürler. Aboneliğini Ayarlar'da, Apple Hesabın altında, Abonelikler'den yönetebilirsin.
+1235	Bağlantını ve bu iPhone'da satın alımlara izin verildiğini kontrol et.
+1236	Apple Hesabı ayarlarından en az 24 saat önce iptal edilmezse otomatik olarak yenilenir.
+1237	Kullanım koşulları
+1238	Gizlilik
+1239	Hesap bağlı
+1240	Ana ekrana basılı tut, üstteki +'ya dokun, Signo'yu ara ve widget'ı ekle.
+1241	Giriş yap: ödeme yok, kart yok.
+1242	1 günlük seri
+1243	{0} günlük seri
+1244	Serinin ilk günü
+1245	🔥 Bugün uygulamayı aç, serin için bir hafta Premium kazan.
+1246	🔥 Bugün uygulamayı aç, serin için bir gün Premium kazan.
+1247	🔥 {0} gündür üst üste: serini kaybetmemek için bugün uygulamayı aç.
+1248	Serin ödül kazandırır
+1249	Her gün gir: 7 gün üst üste girince bir gün Premium, 30 günde ise koca bir hafta kazanırsın.
+1250	Serimi gör
+1251	{1} günün {0}. günü
+1252	{0} günlük serin bozuldu
+1253	{0} günlük rekorun duruyor.
+1254	Bugün yenisi başlıyor: her gün gir ve ne kadar ilerleyeceğini gör.
+1255	Bugün yenisi başlıyor: 7 gün üst üste girince yine bir gün Premium kazanırsın.
+1256	Yeniden başla
+1257	Aynı hesabı kullanmak için tüm telefonlarında aynı seçeneği kullan.
+1258	Uyumunu kiminle görmek istersin?
+1259	Uyum bölümüne birini ekle
+1260	Hangi burcu görmek istersin?
+1261	Uyum'u aç
+1262	Günün kartı seni bekliyor
+1263	Sayı {0} · {1}
+1264	Premium ile kullanılabilir
+1265	Premium ile widget'ında daha fazlası
+1266	Kaybetmemek için bugün uygulamaya gir
+1267	Bugünün Ay'ı
+1268	Bugünkü uyum
+1269	Widget'a basılı tut ve birini seç
+1270	Widget'a basılı tut ve bir burç seç
+1271	Rehberinden, @kullanıcı adıyla ya da QR kodunla arkadaş ekle: her gün uyumunuzu görür, birbirinize enerji ve kart gönderirsiniz.
+1272	{0} arkadaşlık isteği
+1273	{0} kişisine istek gönderildi
+1274	Numarayı kontrol et
+1275	Çok fazla deneme. Sonra tekrar dene.
+1276	SMS gönderilemedi. Tekrar dene.
+1277	Kod doğru değil
+1278	Tamam: rehberindekiler artık seni bulabilir
+1279	Numara kaldırıldı
+1280	Arkadaş ekle
+1281	İnsanlarını bul ve her gün uyumunuzu görün.
+1282	Arkadaşın olmak istiyor
+1283	@kullanıcı adıyla ara
+1284	Bu kullanıcı adıyla henüz kimse yok.
+1285	Tanıyor olabilirsin
+1286	1 ortak arkadaş
+1287	{0} ortak arkadaş
+1288	Reddet
+1289	Gönderildi
+1290	Rehberinden
+1291	İzin olmadan rehberine bakamayız. İstediğin zaman izin verebilirsin.
+1292	Rehberindekilerden kimin Signo kullandığını gör, gerisini davet et.
+1293	Numaralar şifreli olarak karşılaştırılır ve rehberin saklanmaz.
+1294	Rehberimde ara
+1295	Rehberindekilerden henüz kimse Signo kullanmıyor. Davet eden sen ol!
+1296	Zaten Signo'da
+1297	Onları Signo'ya davet et
+1298	Daha fazla
+1299	QR kodun
+1300	Yanındaysa telefon kamerasıyla taratsın.
+1301	Davetinin QR kodu
+1302	Seni bulsunlar
+1303	Kullanıcı adın
+1304	Seni arayabilmeleri için bir tane seç
+1305	Seç
+1306	Numaran
+1307	Eklendi: seni rehberinde kayıtlı tutan herkes görecek
+1308	Rehberindekiler seni bulsun diye ekle
+1309	Selam! Her gün uyumumuzu görmek için seni Signo'ya davet ediyorum: {0}
+1310	{0} kişisini davet et
+1311	Diğer uygulamalar
+1312	Signo'da seni bununla arayabilirler. 3-20 harf, rakam, nokta ya da alt çizgi.
+1313	Bu kullanıcı adı alınmış
+1314	Bu kullanıcı adı olmaz. Başka dene.
+1315	Cep numaran
+1316	Sana kodlu bir SMS göndereceğiz. Rehberindekiler seni bulsun diye numarayı yalnızca şifreli saklarız.
+1317	Kodu gönder
+1318	Kodu yaz
+1319	{0} numarasına SMS ile gönderdik.
+1320	Numarayı değiştir
+1321	Onayla
+1322	Pembe kuvars
+1323	Aşkı ve şefkati çeker, kendine karşı da.
+1324	Kalbine yakın ya da sol cebinde taşı.
+1325	Zihni sakinleştirir ve sezgilerini güçlendirir.
+1326	Komodinine koy ve uyumadan önce dokun.
+1327	Sitrin
+1328	Özgüven, neşe ve bolluk getirir.
+1329	Cüzdanını koyduğun yere ya da çalışma masana koy.
+1330	Nazar boncuğu
+1331	Kıskançlığa ve kötü enerjiye karşı korur.
+1332	Görünür bir yerde taşı: bileğinde, çantanda ya da anahtarlığında.
+1333	Dört yapraklı yonca
+1334	Beklenmedik anlarda şans getirir.
+1335	Bugün canının istediği küçük bir teklife evet de.
+1336	Anahtar
+1337	Kapıları ve yeni fırsatları açar.
+1338	Kullandığın bir anahtarı seç ve açmak istediğin şeyi düşün.
+1339	Tüy
+1340	Bırakmana ve her şeye hafiflikle bakmana yardım eder.
+1341	Bir tüy sakla ya da ajandana bir tane çiz.
+1342	Deniz kabuğu
+1343	Duygularınla akmana yardım eder.
+1344	Kulağına tut ya da bir dakika denizin sesini hayal et.
+1345	Altın para
+1346	Bolluğu ve iyi harcanan parayı çağırır.
+1347	Cüzdanında ayrı bir bozuk para tut ve bugün harcama.
+1348	Yıldız
+1349	Hangi yolu seçeceğini bilmediğinde sana rehberlik eder.
+1350	Bu gece bir yıldız bul ve netlik dile.
+1351	Hilal
+1352	Seni döngülerine ve sezgine bağlar.
+1353	Gümüş bir şey tak ya da yatarken Ay'a bak.
+1354	Enerji, canlılık ve parlama isteği verir.
+1355	Sabah beş dakika güneşlen.
+1356	Kaplan gözü
+1357	Karar verme ve harekete geçme cesareti verir.
+1358	Önemli bir konuşmadan önce avucunda sık.
+1359	Samimi ve sakin konuşmayı kolaylaştırır.
+1360	Turkuaz bir şey giy ya da konuşurken yakınında tut.
+1361	Obsidyen
+1362	Seni korur ve sınır koymana yardım eder.
+1363	Eve dönünce kapının yanına bırak.
+1364	Yeşim
+1365	Bedeni ve zihni dengeler, sağlığını korur.
+1366	Gün boyunca tenine değecek şekilde taşı.
+1367	Ruhsal
+1368	Pembe bir mum yak ve bir dakika hayatında istediğin aşkı düşün.
+1369	Karşılık beklemeden birine sevgi dolu bir mesaj gönder.
+1370	Sevdiğin birine onda hayran olduğun bir şeyi söyle.
+1371	Sevdiklerine kattığın üç şeyi yaz.
+1372	Birini kahveye ya da acelesiz bir telefon sohbetine davet et.
+1373	Sevdiğin birine uzun uzun sarıl.
+1374	Uyumadan önce özel biriyle yaşadığın mutlu bir anı hatırla.
+1375	Sana birini hatırlatan bir şarkı dinle ve ona gönder.
+1376	Bekleyen bir işi seç ve öğleden önce bitir.
+1377	Çalışma ya da ders alanını beş dakika topla.
+1378	Küçük görünse de yeni bir fikri not et.
+1379	Senin için yaptığı somut bir şey için birine teşekkür et.
+1380	Telefona bakmadan 25 dakika boyunca odaklan.
+1381	Bu ay kısabileceğin bir harcamayı gözden geçir.
+1382	İlgini çeken bir şeyi öğrenmeye on dakika ayır.
+1383	Günü bitirmeden yarının üç önceliğini yaz.
+1384	Kalkar kalkmaz bir bardak su iç.
+1385	Kulaklıksız on beş dakika yürüyüş yap.
+1386	Yemekten önce beş kez yavaşça nefes al.
+1387	Biraz açık havada vakit geçir ve üç güzel şeyi fark et.
+1388	Dünden yarım saat erken yat.
+1389	Beş dakika boyunca vücudunu esnet.
+1390	Bugünkü öğünlerine bir meyve ya da sebze daha ekle.
+1391	Bu gece telefonunu yatak odasının dışında bırak.
+1392	Bugün için bir niyet yaz ve yüksek sesle oku.
+1393	Bu gece Ay'a bak ve bir endişeni bırak.
+1394	Bugün şükredecek üç şey yaz.
+1395	Günün tılsımını hatırlatıcı olarak yanında taşı.
+1396	Gerçekten neye ihtiyacın olduğunu kendine sor ve ilk cevabı dinle.
+1397	Evinin enerjisini tazelemek için pencereleri on dakika aç.
+1398	Küçük bir kırgınlığı affet ve bırak gitsin.
+1399	Bir bitkiyi sula ya da canlı bir şeye özenle bak.
+1400	{0} kişisini engelledin
+1401	Teşekkürler. İnceleyeceğiz; {0} kişisini bir daha görmeyeceksin.
+1416	Diğer seçenekler
+1417	Engelle
+1418	Şikâyet et
+1419	{0} engellensin mi?
+1420	Signo'da birbirinizi bir daha görmezsiniz ve arkadaşsanız arkadaşlığınız biter.
+1421	Spam ya da reklam
+1422	Uygunsuz ad ya da davranış
+1423	Sahte profil
+1424	18 yaşından küçük görünüyor
+1425	Başka bir neden
+1426	{0} kişisini şikâyet et
+1428	Öneri gönder
+1429	Neyi geliştirirdin, bize anlat
+1430	Teşekkürler!
+1431	Aldık. Signo'yu geliştirmek için tüm önerileri okuyoruz.
+1432	Neyi geliştirmemizi ya da eklememizi istersin? Anonimdir.
+1433	Önerini yaz
+1434	Gönderiliyor…
+1435	Gönder
+1436	Günün görevi
+1437	✓ Görev tamam. Yarın yenisi var!
+1438	✓ Görev tamam · şimdiden {0}
+1439	Bugün yap ve işaretle.
+1440	{0} görev tamamlandı
+1441	Tamam
+1442	Bugünün tılsımı
+1443	İnceleyeceğiz; ayrıca bu kişi engellenecek.
+1444	Uygulama stilleri
+1445	Gece stilinde renkli gökyüzleri
+1446	Yıllık tahmin, uğurlu günler, daha fazla stil ve reklamsız
+1447	Uygulama stili
+1448	Signo'nun tüm görünümünü değiştir
+1449	Premium ile daha fazla stil
+1450	Azulejo
+1451	Gözlemevi
+1452	Kâğıt
+1453	Aylık ve yıllık tahmin, tüm ayın uğurlu günleri, günde 3 soru, daha fazla stil ve reklamsız.
+1454	Hesabında henüz kayıtlı bilgi yok. Bilgilerini gir, hesabına kaydedilsin.

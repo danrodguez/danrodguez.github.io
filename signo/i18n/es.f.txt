@@ -1,0 +1,4 @@
+# Variants for users addressed in the feminine form; same ids as es.txt.
+328	Necesitas sentirte vista y valorada. Te expresas con calidez y generosidad, y un gesto de reconocimiento te cambia el día.
+454	Puede que te sientas observada o juzgada. No es para tanto.
+520	Estás estancada por no querer soltar. Da el paso.

@@ -1,0 +1,1384 @@
+# id translations of es.txt: id<TAB>text
+1	Langkah pertama
+2	Buka aplikasi 3 hari berturut-turut
+3	Satu minggu
+4	Buka aplikasi 7 hari berturut-turut
+5	Sebulan bersama bintang
+6	Buka aplikasi 30 hari berturut-turut
+7	Diari tersayang
+8	Tulis catatan pertamamu
+9	Konsistensi bulan
+10	Menulis di jurnal selama 7 hari
+11	Siklus penuh
+12	Menulis di keempat fase Bulan
+13	Penulis kronik
+14	Menulis di jurnal selama 30 hari
+15	Teman yang baik
+16	Simpan seseorang di Kecocokan
+17	Sukumu
+18	Simpan 3 orang
+19	Peta lengkap
+20	Tambahkan jam dan tempat lahirmu
+21	Energiku membuka pintu.
+22	Aku berani dan percaya pada dorongan diriku.
+23	Aku bersinar tanpa meminta izin.
+24	Antusiasmeku menular.
+25	Hari ini aku memilih bertindak dengan berani.
+26	Api dalam diriku menuntunku.
+27	Aku memimpin dengan hati.
+28	Setiap tantangan membuatku lebih kuat.
+29	Aku membangun apa yang kuinginkan, langkah demi langkah.
+30	Aku layak mendapatkan ketenangan dan stabilitas.
+31	Ketekunanku membuahkan hasil.
+32	Aku percaya pada ritmeku sendiri.
+33	Aku merawat diriku seperti aku merawat milikku.
+34	Kakiku berpijak di tanah dan mataku menatap cakrawala.
+35	Apa yang kutanam hari ini akan berbunga.
+36	Kesabaranku adalah kekuatanku.
+37	Ide-ideku berharga.
+38	Aku mengekspresikan diri dengan jelas dan ringan.
+39	Aku terbuka untuk belajar hal baru.
+40	Aku terhubung dengan orang-orang yang tepat.
+41	Rasa ingin tahuku membawaku jauh.
+42	Aku melepaskan apa yang tak bisa kukendalikan.
+43	Pikiranku tenang dan terjaga.
+44	Aku memilih kata-kata yang membangun.
+45	Kepekaanku adalah anugerah.
+46	Aku percaya pada intuisiku.
+47	Aku mengizinkan diriku merasa tanpa menghakimi.
+48	Aku mengalir bersama apa yang dibawa kehidupan.
+49	Aku memberi dan menerima cinta dengan mudah.
+50	Ketenanganku juga sebuah kekuatan.
+51	Aku mendengarkan apa yang dibutuhkan hatiku.
+52	Aku dikelilingi orang-orang yang peduli padaku.
+53	Bulan Baru di {0}
+54	Bulan Baru di zodiakmu: momen terbaik tahun ini untuk menetapkan niat pribadi.
+55	Saatnya menanam benih: tuliskan apa yang ingin kamu mulai di siklus ini.
+56	Bulan Purnama di {0}
+57	Bulan Purnama di zodiakmu: emosi memuncak. Rayakan apa yang telah kamu capai.
+58	Puncak: sesuatu terungkap. Momen yang baik untuk melepaskan dan bersyukur.
+59	Musim {0} dimulai
+60	Ini musimmu! Matahari kembali ke zodiakmu: energi dan karismamu sedang di puncak.
+61	Matahari memasuki {0}: suasana menjadi lebih {1}.
+62	{0} retrograde di {1}
+63	{0} kembali bergerak maju
+64	Masa retrograde berakhir: yang tadinya macet mulai bergerak lagi.
+65	Tikus
+66	Cerdik, mudah beradaptasi, dan jeli melihat peluang.
+67	Kerbau
+68	Sabar, pekerja keras, dan bisa diandalkan; bergerak pelan tapi tak pernah berhenti.
+69	Macan
+70	Berani, penuh gairah, dan memiliki karisma yang sulit diabaikan.
+71	Kelinci
+72	Ramah, anggun, dan diplomatis; mencari kedamaian dan keindahan.
+73	Naga
+74	Energik, ambisius, dan beruntung; terlahir untuk menonjol.
+75	Ular
+76	Bijak, intuitif, dan pendiam; berpikir sebelum bertindak.
+77	Kuda
+78	Bebas, ceria, dan penuh energi; benci merasa terikat.
+79	Kambing
+80	Kreatif, peka, dan baik hati; butuh lingkungan yang harmonis.
+81	Monyet
+82	Lucu, cerdas, dan penuh rasa ingin tahu; menyelesaikan masalah dengan akal.
+83	Ayam
+84	Pekerja keras, tulus, dan jeli; memperhatikan setiap detail.
+85	Anjing
+86	Setia, jujur, dan protektif; sahabat seumur hidup.
+87	Babi
+88	Murah hati, tulus, dan suka bersenang-senang; tahu cara menikmati hidup.
+89	Kayu
+90	Api
+91	Tanah
+92	Logam
+93	Air
+94	Koneksi bintang
+95	Chemistry luar biasa
+96	Ada potensi
+97	Tantangan yang mengajarkan
+98	Kalian saling memahami tanpa kata karena berbagi esensi yang sama, tapi juga kekurangan yang sama. 
+99	Kuncinya adalah tidak bersaing dan saling memberi ruang.
+100	Karena kalian berdua sama-sama zodiak {0}, kalian berbicara dalam bahasa emosional yang sama. 
+101	Semuanya mengalir mudah, tapi hati-hati agar tidak terjebak rutinitas.
+102	Udara mengobarkan Api: ide dan tindakan saling menguatkan. 
+103	Pasangan yang dinamis, seru, dan penuh rencana.
+104	Air menyuburkan Tanah: stabilitas dan kelembutan yang seimbang. 
+105	Hubungan yang tumbuh seiring waktu.
+106	Api dan Air menghasilkan uap: gairah yang intens, tapi juga benturan. 
+107	Bisa berhasil jika kalian belajar menghargai ritme emosional masing-masing.
+108	Api ingin berlari dan Tanah ingin melangkah perlahan. 
+109	Jika kalian menggabungkan dorongan dan ketekunan, kalian bisa meraih banyak hal bersama.
+110	Kepala Udara dan hati Air tidak selalu sepakat. 
+111	Komunikasi dan kesabaran sangat penting.
+112	Udara membawa ide dan Tanah mewujudkannya. 
+113	Kalian saling melengkapi jika menghargai apa yang dilihat berbeda oleh pasangan.
+114	Hari keberuntungan
+115	Cinta dan hubungan
+116	Kesehatan
+117	Santai saja
+118	Bulan di {0} mendukung Mataharimu: hari yang baik untuk mengambil inisiatif.
+119	Bulan di {0} mendukung pertemuan dan percakapan.
+120	Harmoni emosional: ideal untuk beristirahat dan merawat diri.
+121	Ketegangan antara Bulan di {0} dan Mataharimu: hindari keputusan terburu-buru.
+122	Minggu
+123	Bulan
+124	Tahun
+125	Apa itu horoskop?
+126	Asal zodiakmu dan artinya.
+127	Horoskop adalah cara menafsirkan kepribadian dan momen-momen kehidupan berdasarkan posisi Matahari, Bulan, dan planet-planet.
+128	Zodiak mataharimu, yang dikenal semua orang, adalah rasi yang dilalui Matahari pada hari kamu lahir. Matahari melintasi 12 zodiak dalam setahun, sekitar sebulan di masing-masing.
+129	Horoskop harian melihat bagaimana bintang-bintang bergerak hari ini terhadap zodiakmu dan mengubahnya menjadi tren untuk cinta, pekerjaan, dan kesejahteraan.
+130	Empat elemen
+131	Api, Tanah, Udara, dan Air: temperamen setiap zodiak.
+132	Api (Aries, Leo, Sagitarius): energi, inisiatif, dan antusiasme. Bertindak dulu, berpikir kemudian.
+133	Tanah (Taurus, Virgo, Capricorn): praktis, tekun, dan realistis. Membangun untuk jangka panjang.
+134	Udara (Gemini, Libra, Aquarius): ide, komunikasi, dan kehidupan sosial. Butuh rangsangan dan percakapan.
+135	Air (Cancer, Scorpio, Pisces): emosi, intuisi, dan empati. Merasakan dengan mendalam.
+136	Setiap zodiak juga punya modalitas: zodiak kardinal memulai (Aries, Cancer, Libra, Capricorn), zodiak tetap mempertahankan (Taurus, Leo, Scorpio, Aquarius), dan zodiak mutabel beradaptasi (Gemini, Virgo, Sagitarius, Pisces).
+137	Matahari, Bulan, dan Ascendant
+138	Tiga bagian terpenting dari peta kelahiranmu.
+139	Matahari adalah esensimu: siapa dirimu yang sebenarnya, kehendakmu, dan apa yang membuatmu bersinar.
+140	Bulan adalah dunia emosimu: bagaimana kamu merasa, apa yang kamu butuhkan agar baik-baik saja, dan bagaimana kamu bereaksi saat sesuatu menyentuhmu. Bulan bergerak cepat, berganti zodiak setiap dua atau tiga hari; karena itu jam lahirmu membuatnya lebih akurat.
+141	Ascendant adalah zodiak yang terbit di cakrawala tepat saat kamu lahir. Ia menggambarkan kesan pertama yang kamu berikan dan caramu menghadapi dunia. Ia berganti kira-kira setiap dua jam; karena itu dibutuhkan jam dan tempat lahirmu yang tepat.
+142	Signo menghitung posisi ini dengan rumus astronomi sungguhan, diverifikasi dengan Swiss Ephemeris, standar profesional.
+143	Planet retrograde
+144	Apa artinya saat Merkurius retrograde.
+145	Sebuah planet disebut retrograde ketika, dilihat dari Bumi, ia tampak bergerak mundur di langit. Ini efek optik, seperti saat kamu menyalip mobil di jalan tol dan mobil itu tampak mundur.
+146	Dalam astrologi, retrograde mengajak untuk meninjau ulang, bukan memulai. Merkurius retrograde (sekitar tiga kali setahun) dikaitkan dengan salah paham, keterlambatan, dan masalah teknis.
+147	Venus retrograde memengaruhi cinta dan uang, sedangkan Mars retrograde memengaruhi energi dan konflik. Tanggal di aplikasi dihitung dengan efemeris sungguhan.
+148	Aspek
+149	Konjungsi, trigon, kuadrat… cara bintang-bintang saling berbicara.
+150	Aspek adalah sudut antara dua titik di langit. Di "Langit hari ini" kamu akan melihat aspek yang dibentuk Bulan dengan Matahari, Bulan, dan Ascendant-mu.
+151	Konjungsi (0°): energi menyatu dan menguat. Sekstil (60°): peluang yang patut diambil. Trigon (120°): harmoni dan kelancaran.
+152	Kuadrat (90°): ketegangan yang mendorongmu bertindak. Oposisi (180°): dua kekuatan yang meminta keseimbangan.
+153	Fase-fase Bulan
+154	Bulan Baru, Bulan Purnama, dan semua di antaranya.
+155	Bulan menyelesaikan siklusnya dalam sekitar 29,5 hari. Bulan Baru melambangkan awal: waktu yang baik untuk menetapkan niat.
+156	Pada fase membesar energi tumbuh dan saatnya melangkah maju. Bulan Purnama adalah puncaknya: emosi menguat dan hasil mulai terlihat.
+157	Pada fase mengecil saatnya melepaskan, menyelesaikan, dan beristirahat sebelum siklus berikutnya.
+158	Tarot
+159	22 Arkana Mayor dan cara membaca bentangan.
+160	Signo menggunakan 22 Arkana Mayor, kartu-kartu yang mewakili tahap dan pelajaran besar dalam hidup, dari Si Pandir (0) hingga Dunia (XXI).
+161	Kartu terbalik bukan berarti buruk: itu menunjukkan bahwa energinya terhambat atau butuh perhatian lebih.
+162	Dalam bentangan tiga kartu, kartu pertama berbicara tentang masa lalu yang membawamu ke sini, yang kedua tentang masa kini, dan yang ketiga tentang ke mana kamu menuju jika tetap di jalur ini.
+163	Numerologi
+164	Angka jalan hidupmu dan angka harianmu.
+165	Angka jalan hidupmu dihitung dengan menjumlahkan semua digit tanggal lahirmu hingga tersisa satu digit. Angka 11, 22, dan 33 adalah angka master dan tidak disederhanakan.
+166	Angka hari ini menggabungkan tanggal lahirmu dengan tanggal hari ini dan menunjukkan energi hari itu untukmu: 1 untuk memulai, 5 untuk perubahan, 9 untuk menutup…
+167	Shio
+168	Hewan, elemen, dan mengapa tahunmu mungkin tidak cocok.
+169	Shio memberikan seekor hewan untuk setiap tahun dalam siklus 12 tahun, ditambah elemen (Kayu, Api, Tanah, Logam, atau Air) yang berganti setiap dua tahun.
+170	Tahun Tionghoa tidak dimulai pada 1 Januari, melainkan saat Imlek, yang jatuh antara 21 Januari dan 20 Februari. Jika kamu lahir di bulan Januari atau awal Februari, hewanmu mungkin milik tahun sebelumnya.
+171	Cara kerja kecocokan
+172	Dari mana persentasenya berasal.
+173	Kecocokan memperhitungkan jarak antara dua zodiak pada roda zodiak dan elemen-elemennya.
+174	Zodiak dengan elemen yang sama atau saling melengkapi (Api dengan Udara, Tanah dengan Air) biasanya mudah akur. Yang membentuk kuadrat atau oposisi sama-sama saling tarik dan bentrok.
+175	Tidak ada angka yang menentukan sebuah hubungan: ini cara seru untuk memahami perbedaan kalian.
+176	Apakah astrologi itu sains?
+177	Mana yang nyata dan mana yang tafsiran.
+178	Posisi Matahari, Bulan, dan planet-planet yang kamu lihat di Signo adalah nyata dan dihitung dengan presisi astronomi.
+179	Namun, tafsiran astrologi tidak memiliki dasar ilmiah sebagai alat untuk meramal masa depan. Signo adalah aplikasi hiburan dan refleksi diri.
+180	Gunakan untuk mengenal dirimu, mencari inspirasi, atau tertawa bersama teman, tapi buatlah keputusan penting tentang kesehatan, uang, atau pekerjaan dengan informasi nyata dan bantuan profesional.
+181	{Ruler} memberimu sedikit kejernihan hari ini.
+182	Energi {ruler} sedang berpihak padamu.
+183	Dengan {ruler} di posisi yang baik, hari dimulai dengan angin di belakangmu.
+184	{Ruler} mengajakmu untuk melambat dan mengamati.
+185	Hari ini {ruler} mengarahkan fokus pada prioritasmu yang sebenarnya.
+186	Pengaruh {ruler} menggerakkan sesuatu yang sudah lama kamu tunda.
+187	{Ruler} membawa hari penuh tanda kecil yang patut diperhatikan.
+188	Didorong oleh {ruler}, rasa percaya dirimu muncul lebih kuat.
+189	Inisiatifmu akan membuka pintu yang tampak tertutup.
+190	Arahkan antusiasmemu ke satu tujuan dan kamu akan maju dengan cepat.
+191	Seseorang akan tertular energimu; gunakan itu untuk memimpin.
+192	Tantangan tak terduga akan memunculkan sisi terbaikmu.
+193	Apa yang kamu bangun dengan sabar hari ini akan segera membuahkan hasil.
+194	Merapikan keuangan atau ruanganmu akan memberimu ketenangan.
+195	Keputusan praktis akan menghindarkanmu dari masalah nanti.
+196	Percayalah pada ritmemu: ketekunan adalah sekutu terbaikmu.
+197	Obrolan santai bisa memberimu ide yang kamu cari.
+198	Bagikan rencanamu: kamu akan mendapat saran berharga.
+199	Pikiranmu tajam; saat yang tepat untuk belajar hal baru.
+200	Sebuah pesan atau pertemuan kembali akan membuat suasana hatimu cerah.
+201	Intuisimu benar: dengarkan sebelum menjawab.
+202	Sebuah gestur penuh kasih akan berdampak lebih besar dari yang kamu kira.
+203	Izinkan dirimu merasa tanpa menghakimi diri sendiri.
+204	Seseorang yang dekat butuh dukunganmu dan kamu akan tahu cara memberikannya.
+205	Tips hari ini: kurangi terburu-buru, perbanyak niat.
+206	Tips hari ini: katakan tidak pada hal yang tidak menambah apa-apa.
+207	Tips hari ini: selesaikan satu tugas sebelum memulai yang lain.
+208	Tips hari ini: beri dirimu waktu tanpa gawai.
+209	Tips hari ini: minta bantuan tanpa takut.
+210	Tips hari ini: rayakan satu pencapaian, sekecil apa pun.
+211	Tips hari ini: pilih kata-katamu dengan hati-hati, bobotnya lebih besar dari biasanya.
+212	Tips hari ini: keluar sedikit dari rutinitasmu.
+213	Suasana hangat dan akrab: percakapan jujur akan mendekatkan kalian.
+214	Jika kamu lajang, seseorang di sekitarmu mulai melihatmu dengan cara baru.
+215	Hindari membuka kembali pertengkaran lama; hari ini tidak akan membantu.
+216	Detail sederhana lebih berharga daripada gestur besar.
+217	Kamu mendambakan kebebasan; sampaikan dengan lembut dan tanpa drama.
+218	Emosi sedang tinggi: dengarkan sebelum bereaksi.
+219	Hari yang baik untuk rencana berdua atau bertemu orang baru.
+220	Seseorang dari masa lalu mungkin menghubungimu. Putuskan dengan tenang.
+221	Usulanmu akan diterima dengan baik jika didukung data.
+222	Periksa detailnya: kesalahan kecil bisa menghambatmu.
+223	Bekerja sama akan membawamu lebih jauh daripada sendirian.
+224	Saat yang baik untuk bernegosiasi atau meminta apa yang layak kamu dapatkan.
+225	Beban kerja berat; tentukan prioritas dan delegasikan.
+226	Sebuah peluang datang lewat jalan tak terduga.
+227	Hindari belanja impulsif dan pikirkan jangka menengah.
+228	Kreativitasmu menonjol: jangan simpan ide-idemu sendiri.
+229	Tubuhmu ingin bergerak: jalan-jalan akan sangat baik untukmu.
+230	Utamakan istirahat; tidur nyenyak malam ini akan membuat perbedaan besar.
+231	Minum yang cukup dan jaga pola makan, kamu akan merasa lebih berenergi.
+232	Ada sedikit stres yang menumpuk: tarik napas dalam dan pelan-pelan.
+233	Energi tinggi: ideal untuk olahraga atau kembali ke sebuah kebiasaan.
+234	Jauhkan layar sejenak sebelum tidur.
+235	Perhatikan nyeri kecil sebelum membesar.
+236	Sedikit waktu di luar ruangan akan menyeimbangkan suasana hatimu.
+237	Mengambil langkah pertama
+238	Menelepon orang yang kamu sayangi
+239	Merapikan ruanganmu
+240	Berjalan-jalan
+241	Mengatakan apa yang kamu pikirkan
+242	Belajar hal baru
+243	Meminta bantuan
+244	Tidur lebih awal
+245	Mencatat ide-idemu
+246	Memberi hadiah kecil
+247	Memasak sesuatu yang enak
+248	Merencanakan minggumu
+249	Belanja impulsif
+250	Bertengkar lewat chat
+251	Terlalu banyak berjanji
+252	Membandingkan diri dengan orang lain
+253	Menunda semuanya sampai besok
+254	Keputusan terburu-buru
+255	Gosip
+256	Main ponsel sebelum tidur
+257	Memendam perasaan
+258	Mengiyakan semuanya
+259	Berlebihan
+260	Menghakimi tanpa mendengarkan
+261	Emas
+262	Biru tengah malam
+263	Hijau zamrud
+264	Merah koral
+265	Putih mutiara
+266	Ungu muda
+267	Pirus
+268	Perak
+269	Oranye
+270	Kuarsa merah muda
+271	Bulan Baru
+272	Membesar
+273	Bulan Purnama
+274	Mengecil
+275	Kamu merasa lebih baik saat {0} dan lebih lesu saat {1}. Manfaatkan hari-hari terbaikmu untuk hal yang penting.
+276	Waktunya menetapkan niat dan memulai dari awal.
+277	Sabit muda
+278	Ambil langkah pertama menuju tujuan yang kamu tetapkan.
+279	Kuartal pertama
+280	Waktunya memutuskan dan mengatasi rintangan dengan energi.
+281	Cembung awal
+282	Sempurnakan detailnya: apa yang kamu siapkan akan segera bersinar.
+283	Emosi menguat. Rayakan apa yang telah kamu capai.
+284	Cembung akhir
+285	Bagikan apa yang kamu pelajari dan syukuri apa yang kamu terima.
+286	Kuartal akhir
+287	Lepaskan apa yang tak lagi berguna dan rapikan ruanganmu.
+288	Sabit tua
+289	Beristirahatlah dan bersiap untuk siklus baru.
+290	Sang pemimpin
+291	Kemandirian, inisiatif, dan keinginan membuka jalan sendiri. Tantanganmu adalah belajar meminta bantuan.
+292	Sang diplomat
+293	Kepekaan, kerja sama, dan bakat menyatukan orang. Tantanganmu adalah tidak melupakan dirimu sendiri.
+294	Sang kreator
+295	Ekspresi, keceriaan, dan komunikasi. Kamu bersinar saat berkarya; tantanganmu adalah konsistensi.
+296	Sang pembangun
+297	Keteraturan, usaha, dan stabilitas. Kamu membangun untuk jangka panjang; tantanganmu adalah fleksibilitas.
+298	Sang petualang
+299	Kebebasan, perubahan, dan rasa ingin tahu. Kamu butuh gerak; tantanganmu adalah komitmen.
+300	Sang pelindung
+301	Cinta, tanggung jawab, dan kepedulian pada orang-orangmu. Tantanganmu adalah tidak memikul semuanya sendirian.
+302	Sang pencari
+303	Analisis, intuisi, dan kehidupan batin. Kamu mencari kebenaran; tantanganmu adalah memercayai orang lain.
+304	Sang ahli strategi
+305	Ambisi, kekuatan pribadi, dan visi bisnis. Tantanganmu adalah menyeimbangkan kesuksesan dan kesejahteraan.
+306	Sang humanis
+307	Welas asih, kemurahan hati, dan pandangan luas. Tantanganmu adalah menutup babak tanpa dendam.
+308	Sang inspirator
+309	Angka master: intuisi tinggi dan kemampuan menginspirasi orang lain. Tantanganmu adalah mengelola kepekaanmu.
+310	Sang pembangun agung
+311	Angka master: mimpi besar dan kemampuan praktis untuk mewujudkannya.
+312	Sang penyembuh agung
+313	Angka master: dedikasi, welas asih, dan panggilan untuk membimbing dan merawat.
+314	Hari untuk memulai sesuatu yang baru dan mengambil inisiatif.
+315	Hari untuk bekerja sama, mendengarkan, dan merawat hubunganmu.
+316	Hari untuk berekspresi, bersosialisasi, dan berkarya.
+317	Hari untuk merapikan, merencanakan, dan maju selangkah demi selangkah.
+318	Hari penuh perubahan dan kejutan: bersikaplah fleksibel.
+319	Hari untuk keluarga, rumah, dan gestur penuh kasih.
+320	Hari untuk merenung, belajar, atau mengistirahatkan pikiran.
+321	Hari untuk pekerjaan, uang, dan keputusan penting.
+322	Hari untuk menuntaskan urusan yang tertunda dan melepaskan.
+323	Harimu {0}
+324	Kamu merasakan dengan cepat dan intens. Kamu butuh tindakan untuk melepaskan apa yang mengusikmu, dan kamu tenang saat bisa memutuskan sendiri.
+325	Kamu mencari ketenangan dan rasa aman. Rutinitas, makanan enak, dan sentuhan fisik menghiburmu; perubahan mendadak membuatmu goyah.
+326	Kamu mengolah perasaan dengan membicarakannya. Kamu butuh percakapan, rangsangan, dan seseorang yang mendengarkan tanpa menghakimi.
+327	Dunia emosimu dalam dan protektif. Kamu merasa aman di rumah dan bersama orang-orangmu, dan kamu merawat orang lain tanpa diminta.
+328	Kamu butuh merasa dilihat dan dihargai. Kamu mengekspresikan diri dengan hangat dan murah hati, dan sebuah pengakuan membuat harimu cerah.
+329	Kamu tenang dengan merapikan dan menjadi berguna. Kadang kamu menganalisis perasaanmu begitu dalam sampai lupa sekadar merasakannya.
+330	Kamu butuh harmoni di sekitarmu. Konflik membebanimu, dan kamu menemukan keseimbangan dalam keindahan, kebersamaan, dan kebaikan.
+331	Kamu merasakan segalanya dengan sangat intens dan menyimpannya rapat-rapat. Kamu tak mudah percaya, tapi sekali percaya, untuk selamanya.
+332	Suasana hatimu tumbuh dari kebebasan dan rencana. Kamu cepat bangkit berkat optimisme dan keinginanmu menjelajah.
+333	Kamu mengendalikan emosimu dan sulit menunjukkan kerentanan. Merasa memegang kendali memberimu ketenangan.
+334	Kamu butuh ruang untuk merasa dengan caramu sendiri. Kamu merasionalkan emosi dan menghargai persahabatan di atas hampir segalanya.
+335	Kamu adalah spons emosional: kamu menyerap apa yang dirasakan orang lain. Kamu butuh waktu sendiri, musik, atau seni untuk mengisi ulang.
+336	Sejak awal kamu tampak energik dan tegas. Kamu terlihat lugas, berani, dan siap memulai sesuatu.
+337	Kamu tampak tenang, bisa diandalkan, dan anggun. Orang merasa bersamamu semuanya akan baik-baik saja.
+338	Kamu tampak penuh rasa ingin tahu, ramah, dan cepat tanggap. Kamu mudah mencairkan suasana dan selalu punya bahan obrolan.
+339	Kamu memancarkan kedekatan dan kepercayaan. Awalnya mungkin tampak pendiam, tapi kamu menyalurkan kelembutan dan perlindungan.
+340	Kamu punya kehadiran: orang menyadari saat kamu masuk ruangan. Kamu memancarkan percaya diri, kehangatan, dan sedikit sentuhan teater.
+341	Kamu tampak rapi, hati-hati, dan kompeten. Orang mencarimu saat sesuatu harus dikerjakan dengan benar.
+342	Kamu tampak memikat dan diplomatis. Gayamu harmonis dan kamu membuat orang lain merasa nyaman.
+343	Kamu memancarkan daya tarik dan intensitas. Kamu tampak misterius dan jeli, dan sulit menebak apa yang kamu pikirkan.
+344	Kamu memancarkan optimisme dan spontanitas. Kamu tampak terbuka, seru, dan selalu siap berpetualang.
+345	Kamu tampak serius, dewasa, dan bertanggung jawab. Kamu disegani dan orang memercayai penilaianmu.
+346	Kamu tampak orisinal, mandiri, dan sedikit berbeda. Caramu memandang sesuatu mengejutkan sejak awal.
+347	Kamu memancarkan kelembutan dan kepekaan. Kamu tampak penuh mimpi, berempati, dan mudah diajak terbuka.
+348	Berlian
+349	Merah
+350	Selasa
+351	Kepala
+352	Sang Kaisar
+353	Cepat jatuh cinta dan penuh gairah; butuh tantangan dan seseorang yang tidak mengekangnya.
+354	Bersinar saat memimpin proyek baru dan mengambil keputusan cepat.
+355	Zamrud
+356	Hijau
+357	Jumat
+358	Leher dan tenggorokan
+359	Sang Hierofan
+360	Setia dan sensual; mencari stabilitas, perhatian kecil, dan hubungan jangka panjang.
+361	Tekun dan bisa diandalkan; unggul di keuangan, desain, dan apa pun yang butuh kesabaran.
+362	Akik
+363	Kuning
+364	Rabu
+365	Lengan dan paru-paru
+366	Sang Kekasih
+367	Jatuh hati pada obrolan yang seru; butuh variasi dan kebebasan.
+368	Komunikator alami: penjualan, menulis, media sosial, dan segala hal tentang ide.
+369	Mutiara
+370	Senin
+371	Dada dan perut
+372	Kereta Perang
+373	Protektif dan lembut; mencari rumah emosional dan rasa aman.
+374	Merawat timnya; unggul di pendidikan, kesehatan, dan merawat orang.
+375	Rubi
+376	Minggu
+377	Jantung dan punggung
+378	Kekuatan
+379	Murah hati dan penuh gairah; ingin mengagumi dan dikagumi.
+380	Pemimpin kreatif; bersinar di peran yang terlihat, seni, dan manajemen.
+381	Safir
+382	Krem
+383	Usus dan sistem pencernaan
+384	Sang Pertapa
+385	Menunjukkan cinta lewat tindakan dan perhatian; butuh kepercayaan dan ketenangan.
+386	Analitis dan teliti; unggul di pengorganisasian, kesehatan, dan data.
+387	Opal
+388	Merah muda
+389	Ginjal dan pinggang
+390	Keadilan
+391	Romantis dan diplomatis; mencari keseimbangan, keindahan, dan kedekatan.
+392	Penengah yang punya selera estetika; unggul di hukum, desain, dan hubungan masyarakat.
+393	Topaz
+394	Garnet
+395	Organ reproduksi
+396	Kematian
+397	Intens dan setia sampai akhir; menginginkan hubungan yang dalam dan tulus.
+398	Ahli strategi dan penyelidik; unggul di psikologi, keuangan, dan segala yang tersembunyi.
+399	Ungu
+400	Kamis
+401	Pinggul dan paha
+402	Keseimbangan
+403	Seru dan bebas; butuh petualangan bersama dan ruang pribadi.
+404	Visioner; unggul di perjalanan, pengajaran, olahraga, dan kewirausahaan.
+405	Abu-abu
+406	Sabtu
+407	Lutut dan tulang
+408	Iblis
+409	Pendiam tapi sangat setia; membangun cinta perlahan dan untuk selamanya.
+410	Ambisius dan disiplin; melaju jauh di manajemen, bisnis, dan teknik.
+411	Ametis
+412	Biru elektrik
+413	Pergelangan kaki dan sirkulasi
+414	Bintang
+415	Orisinal dan ramah; cinta dimulai dari persahabatan yang erat.
+416	Inovator; unggul di teknologi, sains, dan isu sosial.
+417	Akuamarin
+418	Hijau laut
+419	Kaki
+420	Bulan
+421	Penuh mimpi dan berbakti; mencintai dengan empati dan mencari ikatan yang hampir magis.
+422	Kreatif dan intuitif; unggul di seni, musik, terapi, dan membantu orang lain.
+423	Merkurius
+424	Periksa dua kali sebelum menandatangani atau mengirim. Salah paham, keterlambatan, dan teknologi yang rewel: saatnya meninjau, bukan memulai.
+425	Venus
+426	Cinta dan uang perlu ditinjau ulang. Orang dari masa lalu bisa kembali; sebaiknya jangan mengambil keputusan cinta secara impulsif.
+427	Mars
+428	Energi berbalik ke dalam. Bersabarlah dengan konflik dan lanjutkan proyek yang tertunda sebelum memulai yang baru.
+429	konjungsi
+430	menguatkan
+431	sekstil
+432	membuka peluang di
+433	kuadrat
+434	menguji
+435	trigon
+436	menyelaraskan
+437	oposisi
+438	mencari keseimbangan di
+439	Mataharimu
+440	Bulanmu
+441	Ascendant-mu
+442	Bulan bergabung dengan Mataharimu: hari awal yang baru, dengan emosi dan kehendak yang selaras.
+443	Bulan sekstil Mataharimu memudahkan banyak hal: manfaatkan untuk meminta apa yang kamu mau.
+444	Bulan kuadrat Mataharimu membawa sedikit ketegangan batin. Jangan memutuskan saat emosi.
+445	Bulan trigon Mataharimu memberimu hari yang lancar: apa yang kamu lakukan dari hati akan berjalan baik.
+446	Bulan beroposisi dengan Mataharimu: apa yang kamu rasakan dan inginkan menarik ke arah berbeda. Cari jalan tengah.
+447	Bulan kembali ke posisi kelahirannya: perasaanmu ada di permukaan. Hibur dirimu dengan sesuatu yang menenangkan.
+448	Suasana emosional yang hangat: hari yang baik untuk kembali terhubung dengan orang tersayang.
+449	Emosimu lebih bergejolak dari biasanya. Tarik napas sebelum menjawab.
+450	Kamu merasa damai dengan dirimu. Saat yang baik untuk beristirahat dan merawat diri.
+451	Apa yang kamu butuhkan berbenturan dengan apa yang diminta orang lain. Tetapkan batas dengan lembut.
+452	Bulan melintasi Ascendant-mu: hari ini semuanya terlihat. Kehadiranmu tak akan luput dari perhatian.
+453	Kamu mudah memberi kesan baik: ideal untuk wawancara atau kencan.
+454	Kamu mungkin merasa diamati atau dinilai. Tidak seburuk kelihatannya.
+455	Kamu bergerak dengan luwes dan memikat. Orang lain menyambutmu dengan hangat.
+456	Fokusnya ada pada hubunganmu: dengarkan apa yang dibutuhkan orang lain.
+475	Si Pandir
+476	Awal · kebebasan · lompatan iman
+477	Sesuatu yang baru memanggilmu. Percayalah pada jalannya walau ujungnya belum terlihat.
+478	Berhenti sejenak: terburu-buru bisa membuatmu tersandung.
+479	Sang Penyihir
+480	Kehendak · bakat · tindakan
+481	Kamu punya semua yang kamu butuhkan. Saatnya mengubah ide menjadi tindakan.
+482	Periksa apakah energimu terpecah ke terlalu banyak hal.
+483	Pendeta Agung
+484	Intuisi · misteri · keheningan
+485	Jawabannya ada di dalam dirimu. Lebih banyak mendengar, lebih sedikit bicara.
+486	Kamu mengabaikan sebuah firasat. Perhatikanlah.
+487	Sang Permaisuri
+488	Kelimpahan · kreativitas · kepedulian
+489	Masa yang subur: apa yang kamu rawat sekarang akan tumbuh kuat.
+490	Jangan lupa merawat dirimu sambil merawat orang lain.
+491	Struktur · otoritas · stabilitas
+492	Tata ulang dan tetapkan batas yang jelas. Disiplin melindungimu.
+493	Hati-hati dengan kekakuan: tidak semuanya bisa dikendalikan dengan paksa.
+494	Sang Hierofan
+495	Tradisi · bimbingan · belajar
+496	Nasihat ahli atau sebuah tradisi akan memberimu kuncinya.
+497	Beranilah mempertanyakan aturan yang tak lagi cocok untukmu.
+498	Cinta · pilihan · harmoni
+499	Keputusan hati yang penting. Pilih yang mencerminkan dirimu.
+500	Ada keraguan atau ketidakseimbangan dalam sebuah hubungan. Bicaralah dengan jujur.
+501	Kemenangan · tekad · kemajuan
+502	Melangkahlah dengan tegas: kamu yang memegang kemudi.
+503	Ada kekuatan yang menarik ke arah berlawanan. Fokus pada satu tujuan.
+504	Keberanian · kesabaran · penguasaan diri
+505	Kekuatanmu ada pada ketenangan. Kelembutan akan mencapai lebih banyak daripada tekanan.
+506	Rasa tidak aman terasa berat hari ini. Ingat semua yang sudah kamu lalui.
+507	Introspeksi · pencarian · jeda
+508	Menjauhlah dari kebisingan. Kejernihan datang dalam kesendirian.
+509	Terlalu mengasingkan diri tidak membantu. Hubungi seseorang yang kamu percaya.
+510	Roda Keberuntungan
+511	Siklus · perubahan · takdir
+512	Keberuntungan berbalik memihakmu. Ikuti gelombangnya.
+513	Kemunduran sementara. Yang turun akan naik lagi.
+514	Keseimbangan · kebenaran · sebab-akibat
+515	Semuanya jatuh pada tempatnya. Bertindaklah dengan jujur.
+516	Ada yang tidak adil. Periksa faktanya sebelum menilai.
+517	Orang yang Digantung
+518	Jeda · sudut pandang baru · berserah
+519	Lihat situasinya dari sudut lain; menunggu itu ada artinya.
+520	Kamu terjebak karena tak mau melepas. Ambil langkahnya.
+521	Transformasi · akhir · kelahiran kembali
+522	Sesuatu berakhir agar yang lebih baik bisa dimulai. Lepaskan tanpa takut.
+523	Kamu menolak perubahan yang tak terelakkan. Ikuti alurnya alih-alih menahannya.
+524	Keseimbangan · moderasi · penyembuhan
+525	Temukan jalan tengah. Kesabaranmu akan berbuah.
+526	Berlebihan atau terburu-buru membuat energimu tak seimbang. Kembali ke pusat dirimu.
+527	Hasrat · keterikatan · godaan
+528	Kenali apa yang mengikatmu. Menyadarinya adalah langkah pertama untuk bebas.
+529	Kamu sedang memutus rantai. Teruskan.
+530	Menara
+531	Perubahan mendadak · pengungkapan · pembebasan
+532	Sesuatu diguncang untuk menunjukkan kebenaran. Yang runtuh memang tidak kokoh.
+533	Kamu menghindari krisis, tapi ada baiknya memeriksa fondasinya.
+534	Harapan · inspirasi · ketenangan
+535	Kepercayaan pada dirimu bangkit kembali. Hari untuk bermimpi besar.
+536	Kamu sedikit kurang percaya diri. Gestur kecil akan mengembalikannya.
+537	Intuisi · mimpi · ketidakpastian
+538	Tidak semua seperti kelihatannya. Biarkan intuisimu menuntun.
+539	Kebingungan mulai sirna. Sebentar lagi kamu akan melihat dengan jelas.
+540	Matahari
+541	Kegembiraan · kesuksesan · vitalitas
+542	Hari yang cerah: kesuksesan, kegembiraan, dan energi positif.
+543	Kegembiraan itu ada, walau sulit terlihat hari ini. Keluarlah dan carilah.
+544	Penghakiman
+545	Kebangkitan · pembaruan · panggilan
+546	Saatnya mengambil keputusan yang memperbarui dirimu. Dengarkan panggilanmu.
+547	Kamu terlalu keras menilai diri sendiri. Beri dirimu kesempatan kedua.
+548	Dunia
+549	Kepenuhan · pencapaian · akhir siklus
+550	Kamu menuntaskan sebuah tahap dengan sukses. Rayakan apa yang telah kamu capai.
+551	Tinggal satu langkah lagi untuk menutup siklus. Selesaikan yang tertunda.
+552	Hari ini
+553	Masa lalu
+554	Masa kini
+555	Masa depan
+556	Ya
+557	Tidak
+558	Mungkin
+559	Kartu-kartu memberimu lampu hijau. Majulah dengan percaya diri.
+560	Sekarang bukan waktunya. Tunggu atau cari jalan lain.
+561	Jawabannya belum tertulis: semuanya tergantung pada apa yang kamu lakukan.
+562	Udara
+563	Kardinal
+564	Tetap
+565	Mutabel
+566	Aries
+567	Berani
+568	Lugas
+569	Antusias
+570	Tidak sabaran
+571	Impulsif
+572	Pelopor zodiak. Memulai proyek dengan energi yang menular dan tidak menunggu izin untuk bertindak.
+573	Taurus
+574	Tekun
+575	Setia
+576	Sensual
+577	Keras kepala
+578	Sulit menerima perubahan
+579	Menikmati hal-hal nyata dan membangun untuk jangka panjang. Sekali berkomitmen, tak pernah melepaskan.
+580	Gemini
+581	Ingin tahu
+582	Komunikatif
+583	Jenaka
+584	Mudah teralihkan
+585	Gelisah
+586	Pikiran cepat dan obrolan cemerlang. Butuh variasi dan rangsangan untuk merasa hidup.
+587	Cancer
+588	Bulan
+589	Protektif
+590	Intuitif
+591	Empatik
+592	Mudah tersinggung
+593	Moody
+594	Merawat orang-orangnya seperti tak ada yang lain. Intuisi emosional adalah kompas utamanya.
+595	Leo
+596	Matahari
+597	Murah hati
+598	Kreatif
+599	Karismatik
+600	Angkuh
+601	Butuh pengakuan
+602	Bersinar dengan cahayanya sendiri dan mendorong orang lain ikut bersinar. Hati besar dan bakat drama.
+603	Virgo
+604	Analitis
+605	Suka menolong
+606	Teliti
+607	Menuntut diri sendiri
+608	Kritis
+609	Mengubah kekacauan menjadi keteraturan. Membantu secara praktis dan selalu ingin memperbaiki.
+610	Libra
+611	Diplomatis
+612	Adil
+613	Supel
+614	Peragu
+615	Menghindari konflik
+616	Mencari harmoni dan keindahan dalam segala hal. Penengah alami dengan selera gaya yang tinggi.
+617	Scorpio
+618	Pluto
+619	Intens
+620	Tajam
+621	Tertutup
+622	Pencemburu
+623	Selalu menyelami inti persoalan. Intensitas emosionalnya mengubah semua yang disentuhnya.
+624	Sagitarius
+625	Jupiter
+626	Optimis
+627	Suka bertualang
+628	Jujur
+629	Tidak konsisten
+630	Blak-blakan
+631	Penjelajah dan filsuf. Butuh cakrawala luas dan kebebasan untuk tumbuh.
+632	Capricorn
+633	Saturnus
+634	Ambisius
+635	Disiplin
+636	Bertanggung jawab
+637	Kaku
+638	Pesimis
+639	Mendaki gunung selangkah demi selangkah. Sabar dan strategis, selalu berpikir jangka panjang.
+640	Aquarius
+641	Uranus
+642	Orisinal
+643	Mandiri
+644	Humanis
+645	Berjarak
+646	Sulit ditebak
+647	Memikirkan masa depan dan kebersamaan. Mendobrak kebiasaan tanpa meminta maaf.
+648	Pisces
+649	Neptunus
+650	Penuh welas asih
+651	Imajinatif
+652	Peka
+653	Suka menghindar
+654	Mudah terpengaruh
+655	Pemimpi dan seniman. Merasakan dunia dengan kepekaan yang hanya dipahami sedikit orang.
+656	Matahari
+657	Bulan
+658	d MMM
+659	Horoskop harian
+660	Ramalanmu untuk setiap hari
+661	{0} Hari ini: {1}
+662	{0} {1}, harimu sebagai {2}
+664	Iklan dan batasan kembali besok. Pertahankan ramalan, hari baik, dan 3 pertanyaan per hari.
+665	Memeriksa…
+666	Tidak ada koneksi. Coba lagi.
+667	Kode tidak valid.
+668	Premium aktif selama {0} hari!
+669	Jelajahi
+670	Petaku
+671	Kecocokan
+672	Profil
+673	Iklan
+674	{0} hari berturut-turut!
+675	Ketekunanmu berbuah: hari ini kamu dapat Signo Premium gratis, semua terbuka dan tanpa iklan. Kembali 7 hari lagi untuk hadiah berikutnya.
+677	Keren!
+678	Apa yang perlu kuketahui tentang cinta?
+679	Apakah ini waktu yang tepat untuk ganti pekerjaan?
+680	Bagaimana agar aku merasa lebih tenang?
+681	Apa yang dibawa bulan ini untukku?
+682	Tanya bintang
+683	Apa yang ingin kamu ketahui?
+684	Tulis pertanyaanmu: kami akan menarik tiga kartu dan membacanya bersama zodiakmu.
+685	Pertanyaanmu…
+686	 (terbalik)
+688	Kamu punya 1 pertanyaan gratis setiap minggu.
+689	Sisa 1 pertanyaan hari ini.
+690	Sisa {0} pertanyaan hari ini.
+691	Kamu sudah memakai {0} pertanyaan hari ini
+692	Kamu sudah memakai pertanyaan minggu ini
+693	Kembali besok: bintang-bintang juga perlu istirahat.
+694	Pertanyaan berikutnya datang beberapa hari lagi. Dengan Premium kamu punya {0} pertanyaan setiap hari: ketuk untuk melihat.
+695	Membaca kartu…
+696	Jawabannya
+697	Saran
+698	Laporkan jawaban ini
+699	Pertanyaan: {0}\n\nJawaban: {1}\n\nAlasan: 
+700	Kami tidak bisa mendapatkan jawabannya sekarang.
+701	Periksa koneksimu dan coba lagi. Tidak ada pertanyaan yang terpakai.
+702	Hitung petaku
+703	Opsional · untuk Ascendant-mu
+704	Peta kelahiranmu
+705	Jam berapa dan di mana kamu lahir?
+706	Dengan jam dan tempat lahirmu kami menghitung Ascendant dan peta lengkapmu.
+707	Jam lahir
+708	Pilih jam
+709	Tertera di akta kelahiranmu.
+710	Tempat lahir
+711	Cari kotamu
+712	Kami tidak menemukan kota itu. Pilih yang terdekat: wilayahnya sudah cukup untuk Ascendant-mu.
+713	Pilih jam dan kotamu
+714	Jam belum diisi
+715	Kota belum diisi
+716	Aku tidak tahu jam lahirku, lanjut tanpa itu
+717	Ascendant
+718	Tambah
+719	Lengkapi petamu
+720	Tambahkan jam dan tempat lahirmu untuk menghitung Ascendant dan memperjelas posisi Bulanmu.
+721	Ascendant-mu di {0}
+722	Cara orang melihatmu
+723	Bulanmu di {0}
+724	Dunia emosimu
+725	Mataharimu di {0}
+726	Esensimu
+727	Lebih banyak tentangmu
+728	Angka jalan hidup · {0}
+729	Angkamu hari ini
+730	{0} {1}
+731	Kamu lahir sebelum Imlek {0} ({1} {2}), jadi tahun shiomu adalah {3}.
+732	Tahun shio {0}, dimulai pada {1} {2}.
+740	Bacaan petamu · Premium
+741	Mataharimu mendorongmu bersinar sementara Bulanmu meminta perlindungan. Ketegangan ini adalah kekuatan terbesarmu saat kamu belajar…
+742	Bacaan pribadi tentang bagaimana Matahari, Bulan, dan Ascendant-mu berpadu: cinta, panggilan hidup, dan tantangan terbesarmu.
+746	Bacaan petamu
+747	Semua tentang {0} ›
+748	MMMM yyyy
+749	Hari baik
+750	Bulanmu, hari demi hari
+751	Dihitung dengan transit Bulan yang sebenarnya terhadap petamu.
+752	Hari {0}
+753	Hari tenang
+754	Bulan tidak membentuk aspek kuat dengan petamu: jalani dengan ritmemu sendiri.
+755	Sebulan penuh
+756	Dengan Premium kamu bisa melihat kalender lengkap bulan ini dan bulan-bulan berikutnya.
+758	EEE d
+759	7 hari ke depan
+760	Kamu
+761	Kecocokan
+762	Pasangan, teman, atau keluarga: temukan seberapa cocok kalian.
+763	kecocokan
+764	Orang lain
+765	♡ Gairah
+766	✆ Komunikasi
+767	⚓ Kepercayaan
+769	Laporan pasangan
+770	Menyiapkan laporan pasangan kalian…
+771	Laporan pasangan · Premium
+772	Chemistry, komunikasi, dan di mana kalian berbenturan
+773	Laporan lengkap tentang {0} dan {1}, dengan tips agar berhasil.
+774	Buka ›
+775	Hapus {0}?
+776	Hapus
+777	Batal
+778	Ganti zodiak
+779	Ganti
+780	Top
+781	Tantangan
+782	Siapa yang cocok dengan {0}
+783	Tantangan {0}%
+784	Pilih zodiak
+785	Orang-orangmu
+786	Premium
+787	Tambah orang
+788	Nama
+789	Berikutnya
+790	Tanggal lahir {0}
+791	Simpan
+792	Hari
+793	Jam
+794	Menit
+795	OK
+796	EEE
+797	Kalender astro
+798	Yang akan datang di langit
+799	Bulan, musim, dan retrograde dalam 3 bulan ke depan.
+800	Besok
+801	{0} hari lagi
+802	Spesial untuk {0}
+803	d MMMM
+804	Semua fitur Signo, sejauh satu ketukan.
+805	Langit hari ini
+806	Hari ini: {0} · {1}% terang
+807	Orakel
+808	Jawaban instan
+809	Tarot
+810	Kartumu hari ini
+811	Ya atau tidak?
+812	Instan
+813	Pertanyaan
+814	Ke bintang
+815	1 gratis per minggu
+816	Rencanakan
+817	Ramalan
+818	Minggu, bulan, dan tahunmu
+819	Minggumu · bulan dan tahun dengan Premium
+820	Hari terbaik untuk cinta, pekerjaan, dan keputusan
+821	Bulan baru, purnama, dan retrograde
+822	Kalender bulan
+823	Setiap fase bulan dan apa yang sebaiknya dilakukan
+824	Kenali dirimu
+825	Jurnal bulan
+827	12 zodiak
+828	Sifat, cinta, pekerjaan, dan jimat setiap zodiak
+829	Belajar astrologi
+830	Zodiak, planet, dan rumah dijelaskan dengan mudah
+831	Buka semuanya dengan Premium
+832	Ramalan tahunan, pertanyaan tanpa batas, dan tanpa iklan
+833	Hari ini di langit
+834	Besok di langit
+835	Ramalan · {0}
+836	Apa yang menantimu
+837	Bertanya pada bintang…
+838	Kami tidak bisa memuat ramalanmu.
+839	Periksa koneksimu dan coba lagi sebentar lagi.
+840	Cinta
+841	Pekerjaan dan uang
+842	Hari-hari terbaikmu
+843	Saatnya bersinar
+844	Minggu ini energi bergerak mendukungmu di pekerjaan, meski hatimu meminta ketenangan 
+845	dan obrolan yang tulus. Di pertengahan minggu datang kabar yang mengubah rencanamu.
+846	Ramalan mingguan dan bulanan
+847	Cinta, pekerjaan, kesejahteraan, dan hari-hari terbaikmu, ditulis setiap minggu dan setiap bulan untuk {0}.
+848	Panduan
+849	Semua yang kamu lihat di Signo, dijelaskan dalam dua menit.
+850	Lihat penjelasan
+851	Info lebih lanjut
+852	Sangat buruk
+853	Buruk
+854	Biasa
+855	Baik
+856	Sangat baik
+857	EEEE, d MMMM
+858	Bagaimana perasaanmu hari ini?
+859	Tulis apa yang ingin kamu ingat dari hari ini, sebuah niat, atau sesuatu yang kamu syukuri…
+860	Tersimpan ✓
+861	Hari-harimu sebelumnya
+862	Suasana hatimu dan Bulan{0}
+863	 · Premium
+864	Menulislah minimal 5 hari di fase Bulan yang berbeda untuk melihat polamu.
+866	Bulan di bulan ini
+867	Bulan di {0} {1} · {2}%
+868	Fase-fase penting bulan ini
+869	Lanjut
+870	Kembali
+871	{0} dari 3
+872	Signo
+873	Horoskop harianmu, dalam bahasamu\ndan dibuat untukmu.
+874	Temukan zodiakku
+875	Siapa namamu?
+876	Kami akan menggunakannya untuk mempersonalisasi bacaanmu.
+877	Namamu
+878	Cukup nama depanmu; bisa diubah nanti.
+879	Kapan kamu lahir?
+880	Kapan kamu lahir, {0}?
+881	Geser hari, bulan, dan tahun. Dengan tanggalmu kami menghitung zodiakmu.
+882	☽ Bulan di {0}
+883	↑ Asc. {0}
+884	Lihat horoskopku hari ini
+885	{0}, kamu
+886	Tahunan
+887	Bulanan
+888	 / tahun
+889	 / bulan
+890	Hanya {0} per bulan
+891	Harga terbaik
+892	Fleksibilitas penuh
+893	Hemat {0}%
+894	Horoskop harian personal
+895	Peta kelahiran, Bulan, dan tarot harian
+896	1 per minggu
+897	3 per hari
+898	Ramalan mingguan
+899	Ramalan bulanan dan tahunan
+900	7 hari
+901	Sebulan penuh
+902	Kalender astro dan tarot ya/tidak
+903	+ pola bulanmu
+904	Bacaan lengkap petamu
+905	Laporan pasangan lengkap
+906	Bentangan tiga kartu
+907	Dengan iklan
+908	Orang tersimpan
+909	Tanpa batas
+911	Tanpa iklan
+912	Signo Premium
+913	Kamu sudah Premium
+914	Seluruh langit,\nhanya untukmu
+916	Sisa {0} {1} dengan semua fitur terbuka. Berlangganan agar tidak kehilangannya.
+917	hari
+918	hari
+919	Gratis
+920	Terima kasih telah mendukung Signo. Kamu bisa mengelola langgananmu di Google Play.
+921	Paket tidak tersedia saat ini
+922	Coba lagi dalam beberapa menit.
+923	Pastikan Google Play sudah diperbarui dan kamu terhubung ke internet.
+924	Coba gratis {0} hari
+925	Gratis selama masa uji coba; setelah itu {0}. 
+926	Diperpanjang otomatis. Batalkan kapan saja di Google Play.
+927	Pulihkan pembelian
+928	d MMM yyyy
+929	✦ Premium
+930	Lahir
+931	Usia
+932	{0} tahun
+933	Rekor
+934	✦ Signo Premium
+936	Lihat ›
+937	Notifikasi
+938	Ramalanmu dan fase bulan penting
+939	Petamu
+940	Data kelahiran
+941	Tambahkan jam dan tempat untuk Ascendant-mu
+942	Ubah dataku
+943	Nama dan tanggal lahir
+944	Lainnya
+945	Panduan astrologi
+946	Tambahkan widget
+947	Horoskopmu di layar utama
+948	Kelola Premium
+949	Aku punya kode
+950	Privasi dan iklan
+951	Kebijakan privasi
+952	Mode Premium (khusus debug)
+953	Tekan lama layar utama → Widget → Signo, lalu seret ke tempat yang kamu mau.
+954	Signo adalah aplikasi hiburan.
+955	Tukarkan kode
+956	Kode
+957	Tutup
+958	Tukarkan
+959	Ubah datamu?
+960	Kamu akan memasukkan nama dan tanggal lahirmu lagi.
+961	Pencapaianmu
+962	{0} dari {1} tercapai
+963	Tema aplikasi
+964	Pilih langitmu
+965	Lebih banyak langit dengan Premium
+966	, Premium
+967	Story
+968	Postingan
+969	Persegi
+970	Malam
+971	Warna
+972	Aurora
+973	Gambar tersimpan di galeri ✓
+974	Gambar tidak bisa disimpan
+975	Menyiapkan…
+977	Bagikan
+978	✦ Signo · horoskop harianmu
+979	Hari {0}
+980	Pekerjaan
+981	Kesehatan
+982	KEBERUNTUNGANMU
+983	Angka {0} · {1} · {2} {3}
+984	SARAN
+985	KECOCOKAN
+987	Zodiak
+988	Zodiakmu
+989	Elemen
+990	Modalitas
+991	Planet penguasa
+992	Dalam cinta dan pekerjaan
+993	♡ Cinta
+994	✧ Pekerjaan
+995	Jimat {0}
+996	Batu
+997	Kartu tarot
+998	Bagian tubuh
+999	Hari ini untuk {0}
+1000	Kecocokan terbaik
+1002	Tarik napas, pikirkan harimu, dan ketuk kartunya.
+1003	Masa lalu, masa kini, dan masa depan
+1005	▶ Tonton iklan dan buka hari ini
+1006	Memuat iklan…
+1008	TERBALIK
+1009	Pikirkan pertanyaanmu dengan tenang dan ketuk kartunya.
+1010	Ajukan pertanyaan lain
+1011	Kuarsa
+1012	Emas
+1013	Samudra
+1014	EEEE, d MMMM
+1015	Kemarin
+1019	Orang-orangmu hari ini
+1020	Selamat pagi
+1021	Selamat siang
+1022	Selamat malam
+1023	Bagikan ke story
+1024	Bagikan horoskopku
+1025	↑ Tambah
+1027	Coba ›
+1028	Minggu Premium gratismu
+1029	Hari ini hari terakhir: nikmati semuanya tanpa iklan.
+1030	Sisa {0} hari dengan semua fitur terbuka dan tanpa iklan.
+1031	Membaca bintang…
+1032	Horoskopmu setiap pagi
+1033	Kami akan mengabarimu ramalanmu, bulan purnama, bulan baru, dan retrograde.
+1034	Aktifkan
+1035	Nanti saja
+1036	Kunci-kuncimu hari ini
+1037	Afirmasi
+1038	Ucapkan dengan lantang di pagi hari.
+1039	Lakukan dan hindari
+1040	Keberuntunganmu
+1041	Angka
+1042	Kecocokan: {0} {1}
+1044	Bulan di {0} {1}
+1045	Hari ini Bulan tidak menyentuh titik-titik penting petamu: hari tenang untuk maju dengan ritmemu sendiri.
+1046	{0} {1} retrograde sampai {2}/{3}
+1047	{0} {1} retrograde dalam {2} hari
+1048	↑ Ascendant di {0}
+1049	Baca selengkapnya ›
+1050	Fase bulan
+1051	{0}% terang
+1052	Buka Signo untuk melihat horoskopmu
+1053	Bahasa
+1054	Simulasikan akun gratis (khusus debug)
+1055	Minggumu dalam kartu
+1056	Data kota: GeoNames (CC BY 4.0)
+1058	↓ Terbalik
+1059	↑ Tegak
+1060	Terbalik
+1061	Pesannya
+1062	Jika muncul tegak
+1063	Jika muncul terbalik
+1064	Kamu bisa melewati langkah ini dan menambahkannya nanti di Profil.
+1065	Ritualmu hari ini
+1066	Baca horoskopmu
+1067	Buka kartumu
+1068	Tulis di jurnalmu
+1069	Ritual selesai. Sampai besok!
+1070	Kecocokan adalah rata-rata dari gairah, komunikasi, dan kepercayaan.
+1071	Ketik untuk mencari di antara lebih dari 30.000 kota di seluruh dunia.
+1072	Bagaimana kami menyapamu?
+1073	Silakan pilih nama lain.
+1074	Perempuan
+1075	Laki-laki
+1076	Non-biner
+1077	Memilih tidak menyebutkan
+1078	Kami sedang menulis bacaan pribadimu. Mungkin perlu beberapa detik…
+1079	Server butuh waktu lebih lama dari biasanya. Coba lagi sebentar lagi.
+1080	Coba lagi
+1081	Sayang
+1082	{0} mengirimimu rasa sayang
+1083	Keberuntungan
+1084	{0} mendoakan keberuntunganmu
+1085	Tenang
+1086	{0} mengirimimu ketenangan
+1087	Energi
+1088	{0} mengirimimu energi
+1089	Pelukan
+1090	{0} mengirimimu pelukan
+1091	Hari yang sempurna untuk kalian
+1092	Kalian sedang klop hari ini
+1093	Hari untuk penyesuaian kecil
+1094	Hari ini lebih sulit saling memahami
+1095	Dengan Bulan di {0}, rasanya ingin bergerak: ajak melakukan sesuatu yang aktif.
+1096	Dengan Bulan di {0}, yang sederhana paling pas: makan atau jalan-jalan bersama.
+1097	Dengan Bulan di {0}, mengobrol mendekatkan kalian: satu telepon lebih berarti dari sepuluh pesan.
+1098	Dengan Bulan di {0}, saatnya mendengarkan: tanyakan kabarnya yang sebenarnya.
+1099	Teman
+1100	Vibe dan kartu yang dikirim temanmu
+1101	Berhasil masuk
+1102	Gagal masuk. Coba lagi.
+1103	Berhasil keluar
+1104	Akun dihapus
+1105	{0} sekarang temanmu
+1106	Kode itu tidak ada atau sudah kedaluwarsa.
+1107	Itu kodemu sendiri.
+1108	{0} terkirim ke {1}
+1109	Gagal mengirim. Coba lagi.
+1110	Kartu harianmu sedang dikirim ke {0}
+1111	Teman di Signo
+1112	Kecocokan kalian, setiap hari
+1113	Masuk dengan Google untuk menambah teman, melihat kecocokan kalian setiap hari, dan saling mengirim vibe serta kartu tarot.
+1114	Masuk dengan Google
+1115	Temanmu
+1116	Pesan baru
+1117	Undang
+1118	Hari ini dengan {0}
+1119	Bulan di {0}
+1120	Ascendant {0}
+1121	Kirim vibe
+1123	Dikirim untukmu
+1124	{0} mengirimimu kartu hariannya: {1}
+1125	{0} (terbalik)
+1126	baru saja
+1127	{0} mnt lalu
+1128	{0} jam lalu
+1129	{0} hr lalu
+1130	Undang teman
+1131	Bagikan tautanmu. Begitu dibuka, kalian akan saling terlihat di Kecocokan.
+1132	Bagikan tautanku
+1133	Lihat kecocokan harian kita di Signo: {0}
+1134	Dapat kode?
+1135	Undangan pertemanan
+1136	Tambahkan orang yang mengirimimu kode {0} sebagai teman?
+1137	Masuk dengan Google untuk menerima undangan {0}.
+1138	Hapus {0} dari temanmu?
+1139	Sudah punya akun · Masuk dengan Google
+1141	Masuk dengan Google dan nikmati semua fitur selama seminggu, tanpa bayar dan tanpa kartu.
+1142	Mulai dengan Google
+1143	Akun
+1144	Akun Google terhubung
+1145	Profil dan temanmu tersimpan
+1146	Keluar
+1147	Hapus akun
+1148	Menghapus akun, teman, dan pesanmu
+1149	Simpan profilmu, tambah teman, dan coba Premium gratis 7 hari
+1150	Hapus akunmu?
+1151	Profil tersimpan, teman, dan pesanmu akan dihapus dari server kami. Datamu tetap ada di ponsel ini.
+1152	Hapus
+1153	{0} mengirimimu kartu hariannya
+1154	Buka di Kecocokan
+1155	Coba Premium gratis 7 hari
+1156	Masuk dengan Google: tanpa bayar, tanpa kartu.
+1159	Kode undangan
+1161	Lihat kecocokan harian kalian dan saling kirim vibe.
+1162	Horoskopmu tanpa membuka aplikasi
+1163	Tambahkan widget ke layar utama.
+1164	Tambah widget
+1165	Selamanya
+1166	{0} · bayar sekali
+1167	Tanpa langganan: bayar sekali, jadi milikmu
+1168	Satu kali bayar. Tidak diperpanjang dan tidak ditagih lagi.
+1169	Versi baru Signo sudah siap
+1170	Nanti
+1171	Mulai ulang
+1172	Perbarui Signo untuk melanjutkan
+1173	Versi ini sudah tidak berfungsi. Unduh versi baru di Google Play; datamu tetap aman.
+1174	Perbarui
+1175	Minggu Premium-mu berakhir hari ini
+1177	Tanya
+1178	Baca peta lengkapku
+1179	Buka dengan Premium
+1180	Kirim kartu harianku
+1181	Catat perasaanmu dan lihat bagaimana Bulan memengaruhimu
+1182	Lihat di fase Bulan mana kamu merasa paling baik
+1183	Tanggal lahirmu tetap di ponselmu. Tidak perlu akun.
+1184	Kamu sedang di minggu gratismu
+1185	Horoskopku hari ini, di Signo: {0}
+1186	Satu kartu untuk menemanimu hari ini.
+1188	Ketuk kartu untuk membaliknya
+1189	Waktu keberuntungan: {0}.00–{1}.00
+1190	Tiga kartu tentang yang kamu tinggalkan, yang sedang kamu jalani, dan yang akan datang.
+1191	Catat apa yang ingin kamu mulai bulan ini, walau kecil.
+1192	Hari yang baik untuk pertama kali: kelas, telepon, atau ide baru.
+1193	Apa yang kamu mulai sekarang akan melaju: jangan ditunda.
+1194	Minta bantuan atau informasi: hari ini orang mudah memberinya.
+1195	Kalau ada yang macet, ubah caranya, bukan tujuannya.
+1196	Sedikit usaha ekstra hari ini akan terasa besar nanti.
+1197	Periksa dan perbaiki sebelum menunjukkan apa yang sedang kamu kerjakan.
+1198	Sabar: apa yang kamu tanam hampir siap.
+1199	Semua terlihat lebih jelas dan terasa lebih kuat. Tarik napas sebelum bereaksi.
+1200	Malam yang baik untuk keluar, melihat langit, atau berkumpul dengan orang terdekat.
+1201	Balas sebuah kebaikan atau ceritakan pada seseorang apa yang berhasil untukmu.
+1202	Tinjau bulan ini: apa yang berjalan baik dan apa yang tak ingin kamu ulangi.
+1203	Selesaikan urusan yang tertunda sebelum membuka yang baru.
+1204	Hari yang baik untuk menolak hal yang berlebihan.
+1205	Pelan-pelan: tidur lebih banyak dan jangan terlalu menuntut diri.
+1206	Bersihkan, buang, dan rapikan: beri ruang untuk yang akan datang.
+1207	Sebulan penuh tanpa absen. Kamu dapat hadiah seminggu Signo Premium, semua terbuka dan tanpa iklan.
+1208	Runtutan yang bagus. Setiap 7 hari berturut-turut ada hadiah, dan di hari ke-30 kamu dapat seminggu penuh.
+1209	Ketuk planet atau zodiak di roda
+1210	Sembunyikan langit hari ini
+1211	Tampilkan langit hari ini
+1212	Hari ini Matahari di {0} dan Bulan di {1}. Titik biru menunjukkan posisi mereka sekarang di peta kelahiranmu.
+1213	Tambahkan ke kalender
+1214	Tidak ada aplikasi kalender di ponsel ini
+1215	Lihat hadiah runtutan
+1216	{0} hari berturut-turut
+1217	Besok kamu dapat seminggu Premium.
+1218	{0} hari lagi menuju seminggu Premium.
+1219	Besok kamu dapat sehari Premium.
+1220	{0} hari lagi menuju sehari Premium.
+1221	Setiap 7 hari berturut-turut, sehari Premium gratis.
+1222	Di hari ke-30, seminggu penuh Premium.
+1223	Cukup buka Signo sekali sehari. Kalau terlewat sehari, runtutan mulai dari awal.
+1224	Mengerti
+1225	Masuk untuk menambah teman, melihat kecocokan kalian setiap hari, dan saling mengirim vibe dan kartu tarot.
+1226	Masuk
+1227	Masuk untuk menerima undangan {0}.
+1228	Simpan profilmu dan tambah teman. Kamu bisa memakai aplikasi tanpa akun.
+1229	Lanjutkan dengan Apple
+1230	Lanjutkan dengan Google
+1231	Saya sudah punya akun · Masuk
+1232	Masuk dan semua fitur terbuka selama seminggu, tanpa bayar dan tanpa kartu.
+1233	Mulai gratis
+1234	Terima kasih telah mendukung Signo. Kelola langgananmu di Pengaturan, di Akun Apple, Langganan.
+1235	Pastikan kamu terhubung ke internet dan pembelian diizinkan di iPhone ini.
+1236	Diperpanjang otomatis kecuali dibatalkan paling lambat 24 jam sebelumnya, di pengaturan Akun Apple-mu.
+1237	Ketentuan penggunaan
+1238	Privasi
+1239	Akun terhubung
+1240	Sentuh lama Layar Utama, ketuk + di atas, cari Signo, lalu tambahkan widget.
+1241	Masuk: tanpa bayar, tanpa kartu.
+1242	Beruntun 1 hari
+1243	Beruntun {0} hari
+1244	Hari pertama beruntunmu
+1245	🔥 Buka aplikasi hari ini dan dapatkan Premium seminggu untuk beruntunmu.
+1246	🔥 Buka aplikasi hari ini dan dapatkan Premium sehari untuk beruntunmu.
+1247	🔥 Sudah {0} hari berturut-turut: buka aplikasi hari ini agar beruntunmu tidak putus.
+1248	Beruntunmu ada hadiahnya
+1249	Masuk setiap hari: setelah 7 hari berturut-turut kamu dapat Premium sehari, dan setelah 30 hari, seminggu penuh.
+1250	Lihat beruntunku
+1251	{0} dari {1} hari
+1252	Beruntun {0} harimu terputus
+1253	Rekor {0} harimu tetap ada.
+1254	Hari ini mulai yang baru: masuk setiap hari dan lihat sejauh mana kamu bisa.
+1255	Hari ini mulai yang baru: 7 hari berturut-turut memberimu Premium sehari lagi.
+1256	Mulai lagi
+1257	Gunakan opsi yang sama di semua ponselmu agar akunnya tetap sama.
+1258	Kamu mau melihat kecocokan dengan siapa?
+1259	Tambahkan seseorang di Kecocokan
+1260	Zodiak mana yang ingin kamu lihat?
+1261	Buka Kecocokan
+1262	Kartu harianmu menunggu
+1263	Angka {0} · {1}
+1264	Tersedia dengan Premium
+1265	Lebih banyak di widget dengan Premium
+1266	Buka aplikasi hari ini agar tidak hilang
+1267	Bulan hari ini
+1268	Kecocokan hari ini
+1269	Tekan lama widget dan pilih seseorang
+1270	Tekan lama widget dan pilih zodiak
+1271	Tambahkan teman dari kontak, lewat @nama pengguna atau QR-mu: kalian akan melihat kecocokan setiap hari dan bisa saling kirim vibe dan kartu.
+1272	{0} permintaan pertemanan
+1273	Permintaan dikirim ke {0}
+1274	Periksa nomornya
+1275	Terlalu banyak percobaan. Coba lagi nanti.
+1276	SMS tidak bisa dikirim. Coba lagi.
+1277	Kodenya salah
+1278	Beres: kontakmu sekarang bisa menemukanmu
+1279	Nomor dihapus
+1280	Tambah teman
+1281	Temukan orang-orangmu dan lihat kecocokan kalian setiap hari.
+1282	Ingin berteman denganmu
+1283	Cari lewat @nama pengguna
+1284	Belum ada yang memakai nama itu.
+1285	Mungkin kamu kenal
+1286	1 teman yang sama
+1287	{0} teman yang sama
+1288	Tolak
+1289	Terkirim
+1290	Dari kontakmu
+1291	Tanpa izin kami tidak bisa melihat kontakmu. Kamu bisa mengizinkannya kapan saja.
+1292	Lihat siapa di kontakmu yang sudah memakai Signo dan undang sisanya.
+1293	Nomor dibandingkan dalam bentuk terenkripsi dan kontakmu tidak disimpan.
+1294	Cari di kontak saya
+1295	Belum ada kontakmu yang memakai Signo. Jadilah yang mengundang!
+1296	Sudah di Signo
+1297	Undang mereka ke Signo
+1298	Lihat lebih banyak
+1299	Kode QR-mu
+1300	Kalau sedang bersama, minta dia memindainya dengan kamera ponsel.
+1301	Kode QR undanganmu
+1302	Agar kamu ditemukan
+1303	Nama penggunamu
+1304	Pilih satu agar orang bisa mencarimu
+1305	Pilih
+1306	Nomormu
+1307	Ditambahkan: yang menyimpan nomormu akan melihatmu
+1308	Tambahkan agar kontakmu menemukanmu
+1309	Hai! Yuk ke Signo untuk melihat kecocokan kita setiap hari: {0}
+1310	Undang {0}
+1311	Aplikasi lain
+1312	Dengan ini orang bisa mencarimu di Signo. 3–20 huruf, angka, titik, atau garis bawah.
+1313	Nama pengguna itu sudah dipakai
+1314	Nama pengguna itu tidak bisa. Coba yang lain.
+1315	Nomor ponselmu
+1316	Kami akan mengirim SMS berisi kode. Kami hanya menyimpan nomor terenkripsi, agar kontakmu bisa menemukanmu.
+1317	Kirim kode
+1318	Masukkan kode
+1319	Kami mengirimnya lewat SMS ke {0}.
+1320	Ganti nomor
+1321	Konfirmasi
+1322	Kuarsa mawar
+1323	Menarik cinta dan kelembutan, juga untuk dirimu sendiri.
+1324	Bawa di dekat jantung atau di saku kiri.
+1325	Menenangkan pikiran dan mempertajam intuisimu.
+1326	Taruh di meja samping tempat tidur dan sentuh sebelum tidur.
+1327	Sitrin
+1328	Membawa rasa percaya diri, kegembiraan, dan kelimpahan.
+1329	Taruh di tempat dompetmu atau di meja kerjamu.
+1330	Mata biru penangkal
+1331	Melindungi dari iri hati dan energi buruk.
+1332	Pakai di tempat terlihat: di pergelangan, tas, atau kunci.
+1333	Semanggi berdaun empat
+1334	Menarik keberuntungan dari hal tak terduga.
+1335	Hari ini, terima satu ajakan kecil yang kamu suka.
+1336	Kunci
+1337	Membuka pintu dan peluang baru.
+1338	Pilih kunci yang kamu pakai dan pikirkan apa yang ingin kamu buka.
+1339	Bulu
+1340	Membantumu melepaskan beban dan melihat segalanya dengan ringan.
+1341	Simpan sehelai bulu atau gambar di agendamu.
+1342	Kerang
+1343	Membantumu mengalir bersama perasaanmu.
+1344	Dekatkan ke telinga atau bayangkan suara laut selama semenit.
+1345	Koin emas
+1346	Memanggil kemakmuran dan uang yang dipakai dengan bijak.
+1347	Simpan satu koin terpisah di dompet dan jangan dibelanjakan hari ini.
+1348	Bintang
+1349	Membimbingmu saat tak tahu jalan mana yang diambil.
+1350	Cari bintang malam ini dan mintalah kejernihan.
+1351	Bulan sabit
+1352	Menghubungkanmu dengan siklus dan intuisimu.
+1353	Pakai sesuatu berwarna perak atau lihat Bulan sebelum tidur.
+1354	Memberi energi, vitalitas, dan semangat untuk bersinar.
+1355	Berjemur lima menit di pagi hari.
+1356	Mata harimau
+1357	Memberi keberanian untuk memutuskan dan bertindak.
+1358	Genggam erat sebelum percakapan penting.
+1359	Membantu berbicara dengan jujur dan tenang.
+1360	Pakai sesuatu berwarna toska atau simpan di dekatmu saat berbicara.
+1361	Obsidian
+1362	Melindungimu dan membantumu menetapkan batas.
+1363	Letakkan di dekat pintu rumah saat pulang.
+1364	Giok
+1365	Menyeimbangkan tubuh dan pikiran serta menjaga kesehatanmu.
+1366	Pakai menempel di kulit sepanjang hari.
+1367	Spiritual
+1368	Nyalakan lilin merah muda dan luangkan semenit memikirkan cinta yang kamu inginkan.
+1369	Kirim pesan penuh kasih kepada seseorang tanpa mengharapkan balasan.
+1370	Katakan kepada orang tersayang sesuatu yang kamu kagumi darinya.
+1371	Tulis tiga hal yang kamu berikan kepada orang-orang yang kamu sayangi.
+1372	Ajak seseorang minum kopi atau telepon santai.
+1373	Peluk erat seseorang yang kamu sayangi.
+1374	Sebelum tidur, ingat momen bahagia bersama orang istimewa.
+1375	Dengarkan lagu yang mengingatkanmu pada seseorang lalu kirimkan kepadanya.
+1376	Pilih satu tugas tertunda dan selesaikan sebelum tengah hari.
+1377	Rapikan tempat kerja atau belajarmu selama lima menit.
+1378	Catat satu ide baru, meski terlihat kecil.
+1379	Ucapkan terima kasih kepada seseorang atas hal nyata yang ia lakukan untukmu.
+1380	Fokus 25 menit tanpa melihat ponsel.
+1381	Tinjau satu pengeluaran yang bisa kamu pangkas bulan ini.
+1382	Luangkan sepuluh menit untuk mempelajari sesuatu yang menarik bagimu.
+1383	Sebelum hari berakhir, tulis tiga prioritasmu untuk besok.
+1384	Minum segelas air begitu bangun.
+1385	Jalan kaki lima belas menit tanpa earphone.
+1386	Tarik napas pelan lima kali sebelum makan.
+1387	Habiskan waktu di luar ruangan dan perhatikan tiga hal indah.
+1388	Tidur setengah jam lebih awal daripada kemarin.
+1389	Regangkan tubuhmu selama lima menit.
+1390	Tambahkan satu buah atau sayur lagi ke makananmu hari ini.
+1391	Tinggalkan ponsel di luar kamar tidur malam ini.
+1392	Tulis satu niat untuk hari ini dan bacakan dengan lantang.
+1393	Lihat Bulan malam ini dan lepaskan satu kekhawatiran.
+1394	Tulis tiga hal yang kamu syukuri hari ini.
+1395	Bawa jimat hari ini sebagai pengingat.
+1396	Tanyakan pada dirimu apa yang benar-benar kamu butuhkan dan dengarkan jawaban pertama.
+1397	Buka jendela sepuluh menit untuk menyegarkan energi rumahmu.
+1398	Maafkan satu kekesalan kecil dan lepaskan.
+1399	Siram tanaman atau rawat makhluk hidup dengan penuh niat.
+1400	Kamu memblokir {0}
+1401	Terima kasih. Kami akan meninjaunya dan kamu tidak akan melihat {0} lagi.
+1416	Opsi lainnya
+1417	Blokir
+1418	Laporkan
+1419	Blokir {0}?
+1420	Kalian tidak akan saling melihat lagi di Signo dan tidak lagi berteman jika sebelumnya berteman.
+1421	Spam atau iklan
+1422	Nama atau perilaku tidak pantas
+1423	Profil palsu
+1424	Tampak di bawah umur
+1425	Alasan lain
+1426	Laporkan {0}
+1428	Kirim saran
+1429	Ceritakan apa yang ingin kamu tingkatkan
+1430	Terima kasih!
+1431	Sudah kami terima. Kami membaca setiap saran untuk membuat Signo lebih baik.
+1432	Apa yang ingin kamu tingkatkan atau tambahkan? Ini anonim.
+1433	Tulis saranmu
+1434	Mengirim…
+1435	Kirim
+1436	Tantangan hari ini
+1437	✓ Tantangan selesai. Besok ada lagi!
+1438	✓ Tantangan selesai · sudah {0}
+1439	Lakukan hari ini lalu tandai.
+1440	{0} tantangan selesai
+1441	Selesai
+1442	Jimat hari ini
+1443	Kami akan meninjaunya, dan orang ini juga akan diblokir.
+1444	Gaya aplikasi
+1445	Langit berwarna di gaya Malam
+1446	Ramalan tahunan, hari baik, lebih banyak gaya, tanpa iklan
+1447	Gaya aplikasi
+1448	Ubah seluruh tampilan Signo
+1449	Lebih banyak gaya dengan Premium
+1450	Azulejo
+1451	Observatorium
+1452	Kertas
+1453	Ramalan bulanan dan tahunan, hari baik sebulan penuh, 3 pertanyaan per hari, lebih banyak gaya, tanpa iklan.
+1454	Akunmu belum punya data tersimpan. Isi datamu dan akan disimpan di akun itu.

@@ -1,0 +1,7 @@
+# Variants for users addressed in the neutral form; same ids as it.txt.
+328	Hai bisogno che ti vedano e ti apprezzino. Ti esprimi con calore e generosità, e un gesto di riconoscimento ti cambia la giornata.
+454	Potresti avere l'impressione che ti osservino o ti giudichino. Non è il caso di preoccuparsi.
+520	Sei in stallo perché non vuoi lasciar andare. Fai il passo.
+859	Scrivi ciò che vuoi ricordare di oggi, un'intenzione o qualcosa per cui dire grazie…
+879	Qual è la tua data di nascita?
+880	Qual è la tua data di nascita, {0}?

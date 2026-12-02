@@ -1,0 +1,1384 @@
+# nl translations of es.txt: id<TAB>text
+1	Eerste stappen
+2	Open de app 3 dagen op rij
+3	Eén week
+4	Open de app 7 dagen op rij
+5	Een maand vol sterren
+6	Open de app 30 dagen op rij
+7	Lief dagboek
+8	Schrijf je eerste notitie
+9	Maanritme
+10	Schrijf op 7 dagen in je dagboek
+11	Volledige cyclus
+12	Schrijf in alle 4 de maanfasen
+13	Kroniekschrijver
+14	Schrijf op 30 dagen in je dagboek
+15	In goed gezelschap
+16	Bewaar iemand in Match
+17	Jouw clan
+18	Bewaar 3 personen
+19	Volledige horoscoop
+20	Voeg je geboortetijd en -plaats toe
+21	Mijn energie opent deuren.
+22	Ik durf en vertrouw op mijn drive.
+23	Ik straal zonder toestemming te vragen.
+24	Mijn enthousiasme is aanstekelijk.
+25	Vandaag kies ik ervoor om met moed te handelen.
+26	Mijn innerlijke vuur leidt me.
+27	Ik leid met mijn hart.
+28	Elke uitdaging maakt me sterker.
+29	Ik bouw stap voor stap wat ik wil.
+30	Ik verdien rust en stabiliteit.
+31	Mijn volharding draagt vrucht.
+32	Ik vertrouw op mijn eigen tempo.
+33	Ik zorg voor mezelf zoals ik zorg voor wat van mij is.
+34	Mijn voeten op de grond en mijn blik op de horizon.
+35	Wat ik vandaag zaai, zal bloeien.
+36	Mijn geduld is mijn kracht.
+37	Mijn ideeën zijn waardevol.
+38	Ik druk me helder en luchtig uit.
+39	Ik sta open om iets nieuws te leren.
+40	Ik maak contact met de juiste mensen.
+41	Mijn nieuwsgierigheid brengt me ver.
+42	Ik laat los wat ik niet kan beheersen.
+43	Mijn geest is kalm en wakker.
+44	Ik kies woorden die opbouwen.
+45	Mijn gevoeligheid is een geschenk.
+46	Ik vertrouw op mijn intuïtie.
+47	Ik sta mezelf toe te voelen zonder te oordelen.
+48	Ik beweeg mee met wat het leven me brengt.
+49	Ik geef en ontvang liefde met gemak.
+50	Mijn kalmte is ook kracht.
+51	Ik luister naar wat mijn hart nodig heeft.
+52	Ik omring me met mensen die om me geven.
+53	Nieuwe maan in {0}
+54	Nieuwe maan in jouw teken: het beste moment van het jaar voor persoonlijke voornemens.
+55	Tijd om te zaaien: schrijf op wat je deze cyclus wilt beginnen.
+56	Volle maan in {0}
+57	Volle maan in jouw teken: emoties lopen hoog op. Vier wat je hebt bereikt.
+58	Hoogtepunt: er komt iets aan het licht. Een goed moment om los te laten en dankbaar te zijn.
+59	Het {0}-seizoen begint
+60	Het is jouw seizoen! De zon keert terug naar jouw teken: je energie en charisma zijn op hun hoogtepunt.
+61	De zon gaat {0} binnen: de sfeer wordt meer {1}.
+62	{0} retrograde in {1}
+63	{0} wordt weer direct
+64	De retrograde fase eindigt: wat vastzat, komt weer in beweging.
+65	Rat
+66	Slim, flexibel en met een goede neus voor kansen.
+67	Os
+68	Geduldig, hardwerkend en betrouwbaar; gaat langzaam maar stopt nooit.
+69	Tijger
+70	Moedig, gepassioneerd en met een charisma dat moeilijk te negeren is.
+71	Konijn
+72	Vriendelijk, elegant en diplomatiek; zoekt rust en schoonheid.
+73	Draak
+74	Energiek, ambitieus en gelukkig; geboren om op te vallen.
+75	Slang
+76	Wijs, intuïtief en gereserveerd; denkt na voordat hij handelt.
+77	Paard
+78	Vrij, vrolijk en vol energie; heeft een hekel aan vastzitten.
+79	Geit
+80	Creatief, gevoelig en vriendelijk; heeft een harmonieuze omgeving nodig.
+81	Aap
+82	Grappig, slim en nieuwsgierig; lost problemen op met vindingrijkheid.
+83	Haan
+84	Hardwerkend, oprecht en oplettend; let op elk detail.
+85	Hond
+86	Trouw, eerlijk en beschermend; een vriend voor het leven.
+87	Varken
+88	Gul, oprecht en gezellig; weet van het leven te genieten.
+89	Hout
+90	Vuur
+91	Aarde
+92	Metaal
+93	Water
+94	Sterrenconnectie
+95	Geweldige chemie
+96	Er zit potentie in
+97	Een uitdaging die je iets leert
+98	Jullie begrijpen elkaar zonder woorden omdat jullie dezelfde essentie delen, maar ook dezelfde gebreken. 
+99	De sleutel is niet te concurreren en elkaar ruimte te geven.
+100	Omdat jullie allebei {0}-tekens zijn, spreken jullie dezelfde emotionele taal. 
+101	Het loopt vanzelf, maar pas op dat je niet in een sleur belandt.
+102	Lucht wakkert Vuur aan: ideeën en daden versterken elkaar. 
+103	Een dynamisch, leuk stel vol plannen.
+104	Water voedt Aarde: stabiliteit en tederheid in evenwicht. 
+105	Een relatie die met de tijd groeit.
+106	Vuur en Water maken stoom: intense passie, maar ook botsingen. 
+107	Het werkt als jullie elkaars emotionele ritme leren respecteren.
+108	Vuur wil rennen en Aarde wil stap voor stap gaan. 
+109	Als jullie drive en volharding combineren, kunnen jullie samen veel bereiken.
+110	Het hoofd van Lucht en het hart van Water zijn het niet altijd eens. 
+111	Communicatie en geduld zijn essentieel.
+112	Lucht brengt ideeën en Aarde maakt ze echt. 
+113	Jullie vullen elkaar aan als je waardeert wat de ander anders ziet.
+114	Geluksdag
+115	Liefde en banden
+116	Welzijn
+117	Rustig aan
+118	De maan in {0} steunt jouw zon: een goede dag om het initiatief te nemen.
+119	De maan in {0} begunstigt ontmoetingen en gesprekken.
+120	Emotionele harmonie: ideaal om te rusten en voor jezelf te zorgen.
+121	Spanning tussen de maan in {0} en jouw zon: vermijd overhaaste beslissingen.
+122	Week
+123	Maand
+124	Jaar
+125	Wat is een horoscoop?
+126	Waar jouw teken vandaan komt en wat het betekent.
+127	Een horoscoop is een manier om persoonlijkheid en levensmomenten te interpreteren op basis van de stand van de zon, de maan en de planeten.
+128	Je zonneteken, het teken dat iedereen kent, is het teken waar de zon doorheen trok op de dag dat je geboren werd. De zon reist in een jaar door de 12 tekens en blijft ongeveer een maand in elk.
+129	De dagelijkse horoscoop kijkt hoe de sterren vandaag bewegen ten opzichte van jouw teken en vertaalt dat naar trends voor liefde, werk en welzijn.
+130	De vier elementen
+131	Vuur, Aarde, Lucht en Water: het temperament van elk teken.
+132	Vuur (Ram, Leeuw, Boogschutter): energie, initiatief en enthousiasme. Eerst doen, dan denken.
+133	Aarde (Stier, Maagd, Steenbok): praktisch, volhardend en met realiteitszin. Ze bouwen voor de lange termijn.
+134	Lucht (Tweelingen, Weegschaal, Waterman): ideeën, communicatie en sociaal leven. Ze hebben prikkels en gesprekken nodig.
+135	Water (Kreeft, Schorpioen, Vissen): emotie, intuïtie en empathie. Ze voelen diep.
+136	Elk teken heeft ook een modaliteit: kardinale tekens beginnen dingen (Ram, Kreeft, Weegschaal, Steenbok), vaste tekens houden ze vol (Stier, Leeuw, Schorpioen, Waterman) en beweeglijke tekens passen zich aan (Tweelingen, Maagd, Boogschutter, Vissen).
+137	Zon, Maan en Ascendant
+138	De drie belangrijkste onderdelen van je horoscoop.
+139	De zon is je essentie: wie je diep vanbinnen bent, je wil en wat je laat stralen.
+140	De maan is je gevoelswereld: hoe je voelt, wat je nodig hebt om je goed te voelen en hoe je reageert als iets je raakt. Ze beweegt snel en wisselt elke twee à drie dagen van teken; daarom maakt je geboortetijd haar nauwkeuriger.
+141	De ascendant is het teken dat op het exacte moment van je geboorte boven de horizon opkwam. Hij beschrijft de eerste indruk die je maakt en hoe je de wereld tegemoet treedt. Hij verandert ongeveer elke twee uur; daarom heb je je exacte geboortetijd en -plaats nodig.
+142	Signo berekent deze posities met echte astronomische formules, gecontroleerd met Swiss Ephemeris, de professionele standaard.
+143	Retrograde planeten
+144	Wat het betekent als Mercurius retrograde is.
+145	Een planeet is retrograde als hij, gezien vanaf de aarde, achteruit lijkt te bewegen aan de hemel. Het is een optisch effect, zoals wanneer je op de snelweg een auto inhaalt en die achteruit lijkt te rijden.
+146	In de astrologie nodigt een retrograde fase uit om te herzien in plaats van te beginnen. Mercurius retrograde (ongeveer drie keer per jaar) wordt geassocieerd met misverstanden, vertragingen en technische problemen.
+147	Venus retrograde raakt liefde en geld, en Mars retrograde energie en conflicten. De data in de app worden berekend met echte efemeriden.
+148	Aspecten
+149	Conjunctie, driehoek, vierkant… hoe de sterren met elkaar praten.
+150	Een aspect is de hoek tussen twee punten aan de hemel. In "De hemel vandaag" zie je de aspecten die de maan maakt met jouw zon, maan en ascendant.
+151	Conjunctie (0°): energieën versmelten en worden intenser. Sextiel (60°): kansen om te grijpen. Driehoek (120°): harmonie en flow.
+152	Vierkant (90°): spanning die je aanzet tot actie. Oppositie (180°): twee krachten die om evenwicht vragen.
+153	De fasen van de maan
+154	Nieuwe maan, volle maan en alles daartussen.
+155	De maan voltooit haar cyclus in ongeveer 29,5 dagen. De nieuwe maan staat voor begin: een goed moment om voornemens te maken.
+156	In de wassende fase groeit de energie en is het tijd om vooruit te gaan. De volle maan is het hoogtepunt: emoties worden intenser en resultaten komen aan het licht.
+157	In de afnemende fase is het tijd om los te laten, af te ronden en te rusten voor de volgende cyclus.
+158	Tarot
+159	De 22 Grote Arcana en hoe je een legging leest.
+160	Signo gebruikt de 22 Grote Arcana, de kaarten die de grote fasen en lessen van het leven vertegenwoordigen, van De Dwaas (0) tot De Wereld (XXI).
+161	Een omgekeerde kaart is niet slecht: ze laat zien dat die energie geblokkeerd is of meer aandacht nodig heeft.
+162	In de legging met drie kaarten gaat de eerste over het verleden dat je hier bracht, de tweede over het heden en de derde over waar je naartoe gaat als je zo doorgaat.
+163	Numerologie
+164	Je levenspadgetal en je getal van de dag.
+165	Je levenspadgetal bereken je door alle cijfers van je geboortedatum op te tellen tot er één cijfer overblijft. De getallen 11, 22 en 33 zijn meestergetallen en worden niet verder herleid.
+166	Het getal van de dag combineert je geboortedatum met die van vandaag en toont de energie van de dag voor jou: 1 om te beginnen, 5 voor verandering, 9 om af te sluiten…
+167	Chinese dierenriem
+168	Dieren, elementen en waarom je jaar misschien niet klopt.
+169	De Chinese dierenriem kent elk jaar een dier toe in een cyclus van 12 jaar, plus een element (Hout, Vuur, Aarde, Metaal of Water) dat om de twee jaar verandert.
+170	Het Chinese jaar begint niet op 1 januari maar met Chinees Nieuwjaar, dat tussen 21 januari en 20 februari valt. Ben je in januari of begin februari geboren, dan kan je dier dat van het jaar ervoor zijn.
+171	Hoe compatibiliteit werkt
+172	Waar het percentage vandaan komt.
+173	Compatibiliteit houdt rekening met de afstand tussen de twee tekens op de dierenriem en met hun elementen.
+174	Tekens van hetzelfde element of van aanvullende elementen (Vuur met Lucht, Aarde met Water) kunnen meestal goed met elkaar overweg. Tekens in vierkant of oppositie trekken elkaar aan en botsen in gelijke mate.
+175	Geen enkel getal beslist over een relatie: het is een leuke manier om jullie verschillen te begrijpen.
+176	Is astrologie een wetenschap?
+177	Wat echt is en wat interpretatie.
+178	De posities van de zon, de maan en de planeten die je in Signo ziet, zijn echt en met astronomische precisie berekend.
+179	De astrologische interpretatie heeft echter geen wetenschappelijke onderbouwing als middel om de toekomst te voorspellen. Signo is een app voor ontspanning en persoonlijke reflectie.
+180	Gebruik hem om jezelf te leren kennen, inspiratie op te doen of te lachen met vrienden, maar neem belangrijke beslissingen over gezondheid, geld of werk met echte informatie en professionals.
+181	{Ruler} geeft je vandaag een vleugje helderheid.
+182	De energie van {ruler} werkt in je voordeel.
+183	Met {ruler} goed gepositioneerd begint de dag met de wind in de rug.
+184	{Ruler} nodigt je uit om te vertragen en te observeren.
+185	Vandaag legt {ruler} de nadruk op je echte prioriteiten.
+186	De invloed van {ruler} brengt iets in beweging dat je al een tijd uitstelt.
+187	{Ruler} brengt een dag vol kleine signalen die je aandacht verdienen.
+188	Gedreven door {ruler} komt je zelfvertrouwen sterker naar voren.
+189	Jouw initiatief opent een deur die gesloten leek.
+190	Richt je enthousiasme op één doel en je gaat snel vooruit.
+191	Iemand raakt aangestoken door jouw energie; gebruik het om te leiden.
+192	Een onverwachte uitdaging haalt het beste in je naar boven.
+193	Wat je vandaag geduldig opbouwt, draagt binnenkort vrucht.
+194	Je financiën of je ruimte op orde brengen geeft je rust.
+195	Een praktische beslissing bespaart je later problemen.
+196	Vertrouw op je tempo: volharding is je beste bondgenoot.
+197	Een terloops gesprek kan je het idee geven waar je naar zocht.
+198	Deel je plannen: je krijgt waardevol advies.
+199	Je geest is scherp; een goed moment om iets nieuws te leren.
+200	Een bericht of een weerzien maakt je vrolijk.
+201	Je intuïtie zit goed: luister ernaar voordat je antwoordt.
+202	Een liefdevol gebaar heeft meer impact dan je denkt.
+203	Sta jezelf toe te voelen zonder jezelf te veroordelen.
+204	Iemand dichtbij heeft je steun nodig en jij weet hoe je die geeft.
+205	Tip van de dag: minder haast, meer intentie.
+206	Tip van de dag: zeg nee tegen wat niets toevoegt.
+207	Tip van de dag: maak iets af voordat je aan iets anders begint.
+208	Tip van de dag: gun jezelf een moment offline.
+209	Tip van de dag: vraag zonder angst om hulp.
+210	Tip van de dag: vier een succes, hoe klein ook.
+211	Tip van de dag: kies je woorden zorgvuldig, ze wegen zwaarder dan anders.
+212	Tip van de dag: stap even uit je routine, al is het maar een beetje.
+213	Een warme, vertrouwde sfeer: een eerlijk gesprek brengt jullie dichter bij elkaar.
+214	Ben je single, dan ziet iemand in je omgeving je in een nieuw licht.
+215	Haal geen oude ruzies op; die helpen vandaag niet.
+216	Een simpel detail is meer waard dan een groot gebaar.
+217	Je verlangt naar vrijheid; zeg het vriendelijk en zonder drama.
+218	Emoties lopen hoog op: luister voordat je reageert.
+219	Een goede dag voor plannen samen of om nieuwe mensen te ontmoeten.
+220	Iemand uit je verleden kan contact opnemen. Beslis rustig.
+221	Je voorstel valt goed als je het met cijfers onderbouwt.
+222	Controleer de details: een kleine fout kan je vertragen.
+223	Samenwerken brengt je verder dan alleen gaan.
+224	Een goed moment om te onderhandelen of te vragen wat je verdient.
+225	De werkdruk is hoog; stel prioriteiten en delegeer.
+226	Een kans komt via een onverwachte weg.
+227	Vermijd impulsaankopen en denk op middellange termijn.
+228	Je creativiteit valt op: houd je ideeën niet voor jezelf.
+229	Je lichaam wil bewegen: een wandeling doet je enorm goed.
+230	Geef rust voorrang; vannacht goed slapen maakt het verschil.
+231	Drink genoeg en let op wat je eet, dan heb je meer energie.
+232	Wat opgebouwde stress: adem diep en vertraag.
+233	Veel energie: ideaal om te sporten of een gewoonte weer op te pakken.
+234	Leg je schermen een tijdje weg voor het slapengaan.
+235	Let op kleine pijntjes voordat ze erger worden.
+236	Even buiten zijn brengt je humeur in balans.
+237	De eerste stap zetten
+238	Iemand bellen van wie je houdt
+239	Je ruimte opruimen
+240	Een wandeling maken
+241	Zeggen wat je denkt
+242	Iets nieuws leren
+243	Om hulp vragen
+244	Vroeg naar bed gaan
+245	Je ideeën opschrijven
+246	Een klein cadeautje geven
+247	Iets lekkers koken
+248	Je week plannen
+249	Impulsaankopen
+250	Ruziën via berichtjes
+251	Te veel beloven
+252	Jezelf met anderen vergelijken
+253	Alles uitstellen tot morgen
+254	Overhaaste beslissingen
+255	Roddels
+256	Op je telefoon kijken voor het slapen
+257	Je gevoelens opkroppen
+258	Overal ja op zeggen
+259	Overdaad
+260	Oordelen zonder te luisteren
+261	Goud
+262	Nachtblauw
+263	Smaragdgroen
+264	Koraalrood
+265	Parelwit
+266	Violet
+267	Turquoise
+268	Zilver
+269	Oranje
+270	Rozenkwarts
+271	Nieuwe maan
+272	Wassend
+273	Volle maan
+274	Afnemend
+275	Je voelt je beter tijdens {0} en minder goed tijdens {1}. Gebruik je beste dagen voor wat belangrijk is.
+276	Tijd om voornemens te maken en opnieuw te beginnen.
+277	Wassende sikkel
+278	Zet de eerste stappen naar wat je je hebt voorgenomen.
+279	Eerste kwartier
+280	Tijd om te beslissen en obstakels met energie te overwinnen.
+281	Wassende maan
+282	Werk de details bij: wat je voorbereidt staat op het punt te stralen.
+283	Emoties worden intenser. Vier wat je hebt bereikt.
+284	Afnemende maan
+285	Deel wat je hebt geleerd en wees dankbaar voor wat je hebt ontvangen.
+286	Laatste kwartier
+287	Laat los wat je niet meer dient en ruim je ruimte op.
+288	Afnemende sikkel
+289	Rust uit en maak je klaar voor een nieuwe cyclus.
+290	De leider
+291	Onafhankelijkheid, initiatief en de drang om je eigen weg te banen. Je uitdaging is leren om hulp te vragen.
+292	De diplomaat
+293	Gevoeligheid, samenwerking en talent om mensen te verbinden. Je uitdaging is jezelf niet te vergeten.
+294	De creatieveling
+295	Expressie, vreugde en communicatie. Je straalt als je creëert; je uitdaging is volharding.
+296	De bouwer
+297	Orde, inzet en stabiliteit. Je bouwt voor de lange termijn; je uitdaging is flexibiliteit.
+298	De avonturier
+299	Vrijheid, verandering en nieuwsgierigheid. Je hebt beweging nodig; je uitdaging is je verbinden.
+300	De beschermer
+301	Liefde, verantwoordelijkheid en zorg voor je mensen. Je uitdaging is niet alles alleen te dragen.
+302	De zoeker
+303	Analyse, intuïtie en innerlijk leven. Je zoekt de waarheid; je uitdaging is anderen te vertrouwen.
+304	De strateeg
+305	Ambitie, persoonlijke kracht en zakelijk inzicht. Je uitdaging is succes en welzijn in balans brengen.
+306	De humanist
+307	Compassie, vrijgevigheid en een brede blik. Je uitdaging is hoofdstukken afsluiten zonder wrok.
+308	De inspirator
+309	Meestergetal: verhoogde intuïtie en het vermogen anderen te inspireren. Je uitdaging is omgaan met je gevoeligheid.
+310	De meesterbouwer
+311	Meestergetal: grote dromen en het praktische vermogen om ze waar te maken.
+312	De meestergenezer
+313	Meestergetal: toewijding, compassie en een roeping om te begeleiden en te zorgen.
+314	Een dag om iets nieuws te beginnen en het initiatief te nemen.
+315	Een dag om samen te werken, te luisteren en je relaties te verzorgen.
+316	Een dag om je te uiten, sociaal te zijn en te creëren.
+317	Een dag om te ordenen, te plannen en stap voor stap vooruit te gaan.
+318	Een dag vol veranderingen en verrassingen: wees flexibel.
+319	Een dag voor familie, thuis en liefdevolle gebaren.
+320	Een dag om na te denken, te studeren of je hoofd rust te geven.
+321	Een dag voor werk, geld en belangrijke beslissingen.
+322	Een dag om openstaande zaken af te ronden en los te laten.
+323	Jouw dag {0}
+324	Je voelt snel en intens. Je hebt actie nodig om te ontladen wat je raakt, en je komt tot rust als je zelf kunt beslissen.
+325	Je zoekt rust en zekerheid. Routine, lekker eten en fysiek contact troosten je; plotselinge veranderingen brengen je uit balans.
+326	Je verwerkt wat je voelt door erover te praten. Je hebt gesprekken nodig, prikkels en iemand die luistert zonder te oordelen.
+327	Je gevoelswereld is diep en beschermend. Je voelt je veilig thuis en bij je mensen, en je zorgt voor anderen zonder dat ze het vragen.
+328	Je wilt gezien en gewaardeerd worden. Je uit je met warmte en vrijgevigheid, en een gebaar van erkenning maakt je dag goed.
+329	Je komt tot rust door te ordenen en nuttig te zijn. Soms analyseer je je gevoelens zo veel dat je vergeet ze gewoon te voelen.
+330	Je hebt harmonie om je heen nodig. Conflicten wegen zwaar en je vindt balans in schoonheid, gezelschap en vriendelijkheid.
+331	Je voelt alles met enorme intensiteit en houdt het goed verborgen. Je vertrouwt weinig, maar als je vertrouwt, is het voor altijd.
+332	Je humeur leeft op vrijheid en plannen. Je herstelt snel dankzij je optimisme en je drang om te ontdekken.
+333	Je houdt je emoties onder controle en vindt het moeilijk om je kwetsbaar te tonen. Grip hebben geeft je rust.
+334	Je hebt ruimte nodig om op je eigen manier te voelen. Je rationaliseert emoties en waardeert vriendschap boven bijna alles.
+335	Je bent een emotionele spons: je pikt op wat anderen voelen. Je hebt momenten van rust, muziek of kunst nodig om op te laden.
+336	Je komt vanaf het eerste moment energiek en vastberaden over. Je lijkt direct, moedig en klaar om dingen te beginnen.
+337	Je komt rustig, betrouwbaar en elegant over. Mensen voelen dat met jou alles goed komt.
+338	Je lijkt nieuwsgierig, vriendelijk en snel van begrip. Je breekt makkelijk het ijs en hebt altijd iets te vertellen.
+339	Je wekt nabijheid en vertrouwen. In het begin lijk je misschien gereserveerd, maar je straalt tederheid en bescherming uit.
+340	Je hebt uitstraling: mensen merken het als je binnenkomt. Je straalt zelfvertrouwen, warmte en een vleugje theater uit.
+341	Je komt verzorgd, bedachtzaam en bekwaam over. Mensen zoeken je op als iets goed moet gebeuren.
+342	Je komt charmant en diplomatiek over. Je hebt een harmonieuze stijl en zorgt dat anderen zich op hun gemak voelen.
+343	Je straalt magnetisme en intensiteit uit. Je lijkt mysterieus en oplettend, en het is moeilijk te raden wat je denkt.
+344	Je straalt optimisme en spontaniteit uit. Je lijkt open, leuk en altijd in voor avontuur.
+345	Je komt serieus, volwassen en verantwoordelijk over. Je dwingt respect af en mensen vertrouwen op je oordeel.
+346	Je lijkt origineel, onafhankelijk en een beetje anders. Je kijk op de dingen verrast vanaf het eerste moment.
+347	Je straalt zachtheid en gevoeligheid uit. Je lijkt dromerig, empathisch en iemand bij wie je je makkelijk opent.
+348	Diamant
+349	Rood
+350	Dinsdag
+351	Hoofd
+352	De Keizer
+353	Wordt snel en hartstochtelijk verliefd; heeft uitdagingen nodig en iemand die niet remt.
+354	Blinkt uit in het leiden van nieuwe projecten en het nemen van snelle beslissingen.
+355	Smaragd
+356	Groen
+357	Vrijdag
+358	Nek en keel
+359	De Hogepriester
+360	Trouw en sensueel; zoekt stabiliteit, attente details en een relatie voor de lange termijn.
+361	Volhardend en betrouwbaar; blinkt uit in financiën, design en alles wat geduld vraagt.
+362	Agaat
+363	Geel
+364	Woensdag
+365	Armen en longen
+366	De Geliefden
+367	Valt voor een goed gesprek; heeft afwisseling en vrijheid nodig.
+368	Een geboren communicator: verkoop, schrijven, social media en alles met ideeën.
+369	Parel
+370	Maandag
+371	Borst en maag
+372	De Zegewagen
+373	Beschermend en teder; zoekt een emotioneel thuis en zekerheid.
+374	Zorgt voor het team; blinkt uit in onderwijs, gezondheid en zorg voor mensen.
+375	Robijn
+376	Zondag
+377	Hart en rug
+378	Kracht
+379	Gul en hartstochtelijk; wil bewonderen en bewonderd worden.
+380	Een creatieve leider; straalt in zichtbare rollen, kunst en management.
+381	Saffier
+382	Beige
+383	Darmen en spijsvertering
+384	De Kluizenaar
+385	Toont liefde met daden en zorg; heeft vertrouwen en rust nodig.
+386	Analytisch en nauwgezet; blinkt uit in organisatie, gezondheid en data.
+387	Opaal
+388	Roze
+389	Nieren en onderrug
+390	Gerechtigheid
+391	Romantisch en diplomatiek; zoekt balans, schoonheid en verbondenheid.
+392	Een bemiddelaar met oog voor schoonheid; blinkt uit in recht, design en public relations.
+393	Topaas
+394	Granaat
+395	Geslachtsorganen
+396	De Dood
+397	Intens en trouw tot het einde; wil een diepe en oprechte verbinding.
+398	Strateeg en onderzoeker; blinkt uit in psychologie, financiën en alles wat verborgen is.
+399	Paars
+400	Donderdag
+401	Heupen en dijen
+402	Gematigdheid
+403	Leuk en vrij; heeft gedeelde avonturen en eigen ruimte nodig.
+404	Een visionair; blinkt uit in reizen, onderwijs, sport en ondernemen.
+405	Grijs
+406	Zaterdag
+407	Knieën en botten
+408	De Duivel
+409	Gereserveerd maar zeer trouw; bouwt liefde langzaam en voorgoed op.
+410	Ambitieus en gedisciplineerd; komt ver in management, zaken en techniek.
+411	Amethist
+412	Elektrisch blauw
+413	Enkels en bloedsomloop
+414	De Ster
+415	Origineel en vriendelijk; liefde begint met een mooie vriendschap.
+416	Een vernieuwer; blinkt uit in technologie, wetenschap en maatschappelijke doelen.
+417	Aquamarijn
+418	Zeegroen
+419	Voeten
+420	De Maan
+421	Dromerig en toegewijd; houdt van met empathie en zoekt een bijna magische verbinding.
+422	Creatief en intuïtief; blinkt uit in kunst, muziek, therapie en anderen helpen.
+423	Mercurius
+424	Controleer alles twee keer voordat je tekent of verstuurt. Misverstanden, vertragingen en grillige technologie: een moment om te herzien, niet om te beginnen.
+425	Venus
+426	Liefde en geld vragen om een herziening. Mensen uit het verleden kunnen terugkomen; neem liever geen impulsieve liefdesbeslissingen.
+427	Mars
+428	De energie keert naar binnen. Heb geduld bij conflicten en pak blijven liggen projecten op voordat je nieuwe begint.
+429	conjunctie
+430	versterkt
+431	sextiel
+432	opent kansen in
+433	vierkant
+434	stelt op de proef
+435	driehoek
+436	harmoniseert
+437	oppositie
+438	zoekt balans met
+439	je zon
+440	je maan
+441	je ascendant
+442	De maan voegt zich bij je zon: een dag van nieuwe starts, met gevoel en wil op één lijn.
+443	De maan in sextiel met je zon maakt dingen makkelijker: vraag om wat je wilt.
+444	De maan in vierkant met je zon geeft innerlijke spanning. Beslis niet in een opwelling.
+445	De maan in driehoek met je zon geeft je een soepele dag: wat je vanuit je hart doet, gaat goed.
+446	De maan staat tegenover je zon: wat je voelt en wat je wilt trekken elk een andere kant op. Zoek het midden.
+447	De maan keert terug naar haar geboortepositie: je gevoelens liggen aan de oppervlakte. Trakteer jezelf op iets troostends.
+448	Een vriendelijke emotionele sfeer: een goede dag om weer contact te zoeken met iemand die je dierbaar is.
+449	Je emoties zijn meer in beroering dan normaal. Adem in voordat je antwoordt.
+450	Je voelt je in vrede met jezelf. Een goed moment om te rusten en voor jezelf te zorgen.
+451	Wat jij nodig hebt botst met wat anderen van je vragen. Stel vriendelijk grenzen.
+452	De maan kruist je ascendant: vandaag valt alles op. Je aanwezigheid blijft niet onopgemerkt.
+453	Je maakt makkelijk een goede indruk: ideaal voor sollicitaties of dates.
+454	Je voelt je misschien bekeken of beoordeeld. Het is minder erg dan het lijkt.
+455	Je beweegt met gemak en charme. Anderen ontvangen je hartelijk.
+456	De aandacht ligt op je relaties: luister naar wat de ander nodig heeft.
+475	De Dwaas
+476	Begin · vrijheid · sprong in het diepe
+477	Iets nieuws roept je. Vertrouw op het pad, ook al zie je het einde niet.
+478	Sta even stil: haast kan je laten struikelen.
+479	De Magiër
+480	Wil · talent · actie
+481	Je hebt alles wat je nodig hebt. Tijd om het idee in daden om te zetten.
+482	Kijk of je je energie niet over te veel fronten verdeelt.
+483	De Hogepriesteres
+484	Intuïtie · mysterie · stilte
+485	Het antwoord zit in jou. Luister meer en praat minder.
+486	Je negeert een voorgevoel. Schenk er aandacht aan.
+487	De Keizerin
+488	Overvloed · creativiteit · zorg
+489	Een vruchtbare fase: wat je nu verzorgt, groeit sterk.
+490	Vergeet niet voor jezelf te zorgen terwijl je voor anderen zorgt.
+491	Structuur · gezag · stabiliteit
+492	Breng orde aan en stel duidelijke grenzen. Discipline beschermt je.
+493	Pas op voor starheid: niet alles laat zich met kracht beheersen.
+494	De Hogepriester
+495	Traditie · begeleiding · leren
+496	Deskundig advies of een traditie geeft je de sleutel.
+497	Durf regels in twijfel te trekken die niet meer bij je passen.
+498	Liefde · keuze · harmonie
+499	Een belangrijke hartsbeslissing. Kies wat bij je past.
+500	Er is twijfel of onbalans in een relatie. Spreek eerlijk.
+501	Overwinning · vastberadenheid · vooruitgang
+502	Ga vastberaden vooruit: jij hebt het stuur in handen.
+503	Krachten die verschillende kanten op trekken. Richt je op één doel.
+504	Moed · geduld · innerlijke beheersing
+505	Je kracht zit in kalmte. Zachtheid bereikt meer dan druk.
+506	Onzekerheden wegen vandaag zwaar. Denk aan alles wat je al hebt overwonnen.
+507	Introspectie · zoektocht · pauze
+508	Neem afstand van het lawaai. Helderheid komt in de stilte.
+509	Jezelf te veel afzonderen helpt niet. Zoek iemand op die je vertrouwt.
+510	Het Rad van Fortuin
+511	Cycli · verandering · lot
+512	Het geluk draait in je voordeel. Surf mee op de golf.
+513	Een tijdelijke tegenslag. Wat daalt, komt weer omhoog.
+514	Balans · waarheid · oorzaak en gevolg
+515	Alles valt op zijn plek. Handel eerlijk.
+516	Iets is niet eerlijk. Controleer de feiten voordat je oordeelt.
+517	De Gehangene
+518	Pauze · nieuw perspectief · overgave
+519	Bekijk de situatie vanuit een andere hoek; het wachten heeft zin.
+520	Je zit vast omdat je niet loslaat. Zet de stap.
+521	Transformatie · einde · wedergeboorte
+522	Iets eindigt zodat er iets beters kan beginnen. Laat los zonder angst.
+523	Je verzet je tegen een onvermijdelijke verandering. Ga erin mee in plaats van haar tegen te houden.
+524	Balans · matiging · heling
+525	Zoek het midden. Geduld wordt beloond.
+526	Overdaad of haast brengt je energie uit balans. Keer terug naar je kern.
+527	Verlangen · gehechtheid · verleiding
+528	Herken wat je vastbindt. Bewustzijn is de eerste stap naar vrijheid.
+529	Je breekt een ketting. Ga door.
+530	De Toren
+531	Plotselinge verandering · onthulling · bevrijding
+532	Iets wordt door elkaar geschud om je de waarheid te laten zien. Wat valt, was niet stevig.
+533	Je hebt een crisis vermeden, maar het loont om de fundamenten te controleren.
+534	Hoop · inspiratie · kalmte
+535	Je geloof in jezelf herleeft. Een dag om groot te dromen.
+536	Je mist een beetje zelfvertrouwen. Kleine gebaren brengen het terug.
+537	Intuïtie · dromen · onzekerheid
+538	Niet alles is wat het lijkt. Laat je leiden door je intuïtie.
+539	De verwarring begint op te trekken. Binnenkort zie je het helder.
+540	De Zon
+541	Vreugde · succes · vitaliteit
+542	Een stralende dag: succes, vreugde en positieve energie.
+543	De vreugde is er, ook al is ze vandaag moeilijk te zien. Ga haar zoeken.
+544	Het Oordeel
+545	Ontwaken · vernieuwing · roeping
+546	Tijd voor een beslissing die je vernieuwt. Luister naar je roeping.
+547	Je oordeelt hard over jezelf. Geef jezelf een tweede kans.
+548	De Wereld
+549	Vervulling · prestatie · einde van een cyclus
+550	Je sluit een fase succesvol af. Vier wat je hebt bereikt.
+551	Je bent nog één stap verwijderd van het afsluiten van de cyclus. Maak af wat openstaat.
+552	Vandaag
+553	Verleden
+554	Heden
+555	Toekomst
+556	Ja
+557	Nee
+558	Misschien
+559	De kaarten geven je groen licht. Ga met vertrouwen door.
+560	Dit is niet het moment. Wacht of zoek een andere weg.
+561	Het antwoord staat nog niet vast: het hangt af van wat jij doet.
+562	Lucht
+563	Kardinaal
+564	Vast
+565	Beweeglijk
+566	Ram
+567	Moedig
+568	Direct
+569	Enthousiast
+570	Ongeduldig
+571	Impulsief
+572	De pionier van de dierenriem. Begint projecten met aanstekelijke energie en wacht niet op toestemming.
+573	Stier
+574	Standvastig
+575	Trouw
+576	Sensueel
+577	Koppig
+578	Afkerig van verandering
+579	Geniet van het tastbare en bouwt voor de lange termijn. Eenmaal toegewijd laat hij nooit los.
+580	Tweelingen
+581	Nieuwsgierig
+582	Communicatief
+583	Geestig
+584	Verstrooid
+585	Rusteloos
+586	Snelle geest en briljante gesprekken. Heeft afwisseling en prikkels nodig om zich levend te voelen.
+587	Kreeft
+588	Maan
+589	Beschermend
+590	Intuïtief
+591	Empathisch
+592	Lichtgeraakt
+593	Wisselend van stemming
+594	Zorgt voor de zijnen als geen ander. Emotionele intuïtie is het grote kompas.
+595	Leeuw
+596	Zon
+597	Gul
+598	Creatief
+599	Charismatisch
+600	Trots
+601	Heeft erkenning nodig
+602	Straalt met eigen licht en moedigt anderen aan om te stralen. Een groot hart en gevoel voor drama.
+603	Maagd
+604	Analytisch
+605	Behulpzaam
+606	Oog voor detail
+607	Veeleisend voor zichzelf
+608	Kritisch
+609	Maakt van chaos orde. Helpt op praktische wijze en zoekt altijd verbetering.
+610	Weegschaal
+611	Diplomatiek
+612	Rechtvaardig
+613	Sociaal
+614	Besluiteloos
+615	Vermijdt conflicten
+616	Zoekt harmonie en schoonheid in alles. Een natuurlijke bemiddelaar met veel gevoel voor stijl.
+617	Schorpioen
+618	Pluto
+619	Intens
+620	Scherpzinnig
+621	Gereserveerd
+622	Jaloers
+623	Komt altijd tot de kern. Zijn emotionele intensiteit transformeert alles wat hij aanraakt.
+624	Boogschutter
+625	Jupiter
+626	Optimistisch
+627	Avontuurlijk
+628	Eerlijk
+629	Wispelturig
+630	Bot
+631	Ontdekkingsreiziger en filosoof. Heeft weidse horizonten nodig en vrijheid om te groeien.
+632	Steenbok
+633	Saturnus
+634	Ambitieus
+635	Gedisciplineerd
+636	Verantwoordelijk
+637	Star
+638	Pessimistisch
+639	Beklimt de berg stap voor stap. Geduldig en strategisch, speelt altijd op de lange termijn.
+640	Waterman
+641	Uranus
+642	Origineel
+643	Onafhankelijk
+644	Humanitair
+645	Afstandelijk
+646	Onvoorspelbaar
+647	Denkt aan de toekomst en het collectief. Doorbreekt patronen zonder excuses.
+648	Vissen
+649	Neptunus
+650	Meelevend
+651	Fantasierijk
+652	Gevoelig
+653	Ontwijkend
+654	Beïnvloedbaar
+655	Dromer en kunstenaar. Voelt de wereld met een gevoeligheid die weinigen begrijpen.
+656	de zon
+657	de maan
+658	d MMM
+659	Dagelijkse horoscoop
+660	Jouw voorspelling voor elke dag
+661	{0} Vandaag: {1}
+662	{0} {1}, jouw dag als {2}
+664	Advertenties en limieten komen morgen terug. Houd voorspellingen, gunstige dagen en 3 vragen per dag.
+665	Controleren…
+666	Geen verbinding. Probeer het opnieuw.
+667	Ongeldige code.
+668	Premium geactiveerd voor {0} dagen!
+669	Ontdek
+670	Mijn horoscoop
+671	Match
+672	Profiel
+673	Advertentie
+674	{0} dagen op rij!
+675	Je volharding wordt beloond: vandaag krijg je Signo Premium gratis, met alles ontgrendeld en zonder advertenties. Kom over 7 dagen terug voor de volgende.
+677	Geweldig!
+678	Wat moet ik weten over de liefde?
+679	Is het een goed moment om van baan te veranderen?
+680	Hoe kan ik me rustiger voelen?
+681	Wat brengt deze maand me?
+682	Vraag het de sterren
+683	Wat wil je weten?
+684	Schrijf je vraag: we trekken drie kaarten en lezen ze samen met jouw teken.
+685	Je vraag…
+686	 (omgekeerd)
+688	Je krijgt elke week 1 gratis vraag.
+689	Je hebt vandaag nog 1 vraag.
+690	Je hebt vandaag nog {0} vragen.
+691	Je hebt je {0} vragen van vandaag gebruikt
+692	Je hebt de vraag van deze week al gebruikt
+693	Kom morgen terug: ook de sterren moeten rusten.
+694	De volgende komt over een paar dagen. Met Premium heb je elke dag {0} vragen: tik om te bekijken.
+695	De kaarten worden gelezen…
+696	Het antwoord
+697	Advies
+698	Dit antwoord melden
+699	Vraag: {0}\n\nAntwoord: {1}\n\nReden: 
+700	We konden het antwoord nu niet ophalen.
+701	Controleer je verbinding en probeer het opnieuw. Er is geen vraag verbruikt.
+702	Mijn horoscoop berekenen
+703	Optioneel · voor je ascendant
+704	Je geboortehoroscoop
+705	Hoe laat en waar ben je geboren?
+706	Met je geboortetijd en -plaats berekenen we je ascendant en je volledige horoscoop.
+707	Geboortetijd
+708	Tijd kiezen
+709	Die staat op je geboorteakte.
+710	Geboorteplaats
+711	Zoek je stad
+712	We vinden die stad niet. Kies de dichtstbijzijnde: de regio is genoeg voor je ascendant.
+713	Kies je tijd en stad
+714	Tijd ontbreekt
+715	Stad ontbreekt
+716	Ik weet mijn tijd niet, doorgaan zonder
+717	Ascendant
+718	Toevoegen
+719	Maak je horoscoop compleet
+720	Voeg je geboortetijd en -plaats toe om je ascendant te berekenen en de positie van je maan te verfijnen.
+721	Je ascendant in {0}
+722	Hoe anderen je zien
+723	Je maan in {0}
+724	Je gevoelswereld
+725	Je zon in {0}
+726	Je essentie
+727	Meer over jou
+728	Levenspadgetal · {0}
+729	Jouw getal van vandaag
+730	{1}-{0}
+731	Je bent geboren vóór Chinees Nieuwjaar {0} ({1} {2}), daarom is je Chinese jaar {3}.
+732	Chinees jaar {0}, begonnen op {1} {2}.
+740	Lezing van je horoscoop · Premium
+741	Je zon zet je aan om te stralen terwijl je maan om beschutting vraagt. Die spanning is je grootste kracht als je leert…
+742	Een persoonlijke lezing van hoe je zon, maan en ascendant samenkomen: liefde, roeping en je grootste uitdaging.
+746	Lezing van je horoscoop
+747	Alles over {0} ›
+748	MMMM yyyy
+749	Gunstige dagen
+750	Je maand, dag voor dag
+751	Berekend met de echte transits van de maan over je horoscoop.
+752	Dag {0}
+753	Rustige dag
+754	De maan maakt geen sterke aspecten met je horoscoop: ga in je eigen tempo.
+755	Je hele maand
+756	Met Premium zie je de volledige kalender van deze en de volgende maanden.
+758	EEE d
+759	Je komende 7 dagen
+760	Jij
+761	Compatibiliteit
+762	Partner, vrienden of familie: ontdek hoe jullie bij elkaar passen.
+763	match
+764	Andere persoon
+765	♡ Passie
+766	✆ Communicatie
+767	⚓ Vertrouwen
+769	Koppelrapport
+770	Jullie koppelrapport wordt voorbereid…
+771	Koppelrapport · Premium
+772	Chemie, communicatie en waar jullie botsen
+773	Een volledig rapport over {0} en {1}, met tips om het te laten werken.
+774	Ontgrendelen ›
+775	{0} verwijderen?
+776	Verwijderen
+777	Annuleren
+778	Teken wijzigen
+779	Wijzigen
+780	Top
+781	Uitdaging
+782	Met wie {0} goed past
+783	Uitdaging {0}%
+784	Kies een teken
+785	Jouw mensen
+786	Premium
+787	Persoon toevoegen
+788	Naam
+789	Volgende
+790	Geboortedatum van {0}
+791	Opslaan
+792	Dag
+793	Uur
+794	Minuten
+795	OK
+796	EEE
+797	Astrokalender
+798	Wat er aan de hemel komt
+799	Manen, seizoenen en retrogrades van de komende 3 maanden.
+800	Morgen
+801	Over {0} dagen
+802	Speciaal voor {0}
+803	d MMMM
+804	Alle tools van Signo, binnen handbereik.
+805	De hemel vandaag
+806	Vandaag: {0} · {1}% verlicht
+807	Orakel
+808	Directe antwoorden
+809	Tarot
+810	Je kaart van de dag
+811	Ja of nee?
+812	Direct
+813	Vraag
+814	Aan de sterren
+815	1 gratis per week
+816	Plannen
+817	Voorspelling
+818	Je week, je maand en je jaar
+819	Je week · maand en jaar met Premium
+820	De beste dagen voor liefde, werk en beslissingen
+821	Nieuwe manen, volle manen en retrogrades
+822	Maankalender
+823	Elke fase van de maand en wat je dan doet
+824	Ken jezelf
+825	Maandagboek
+827	De 12 tekens
+828	Eigenschappen, liefde, werk en gelukbrengers van elk teken
+829	Leer astrologie
+830	Tekens, planeten en huizen eenvoudig uitgelegd
+831	Ontgrendel alles met Premium
+832	Jaarvoorspelling, onbeperkt vragen en geen advertenties
+833	Vandaag aan de hemel
+834	Morgen aan de hemel
+835	Voorspelling · {0}
+836	Wat je te wachten staat
+837	De sterren worden geraadpleegd…
+838	We konden je voorspelling niet laden.
+839	Controleer je verbinding en probeer het zo opnieuw.
+840	Liefde
+841	Werk en geld
+842	Je beste dagen
+843	Een tijd om te stralen
+844	Deze week beweegt de energie in je voordeel op het werk, hoewel je hart om rust vraagt 
+845	en eerlijke gesprekken. Halverwege de week komt er nieuws dat je plannen verandert.
+846	Week- en maandvoorspelling
+847	Liefde, werk, welzijn en je beste dagen, elke week en elke maand geschreven voor {0}.
+848	Gids
+849	Alles wat je in Signo ziet, uitgelegd in twee minuten.
+850	Uitleg bekijken
+851	Meer informatie
+852	Heel slecht
+853	Slecht
+854	Gewoon
+855	Goed
+856	Heel goed
+857	EEEE d MMMM
+858	Hoe voel je je vandaag?
+859	Schrijf op wat je van vandaag wilt onthouden, een voornemen of iets waar je dankbaar voor bent…
+860	Opgeslagen ✓
+861	Je vorige dagen
+862	Je humeur en de maan{0}
+863	 · Premium
+864	Schrijf op minstens 5 dagen in verschillende maanfasen om je patroon te zien.
+866	De maan deze maand
+867	Maan in {0} {1} · {2}%
+868	Belangrijke fasen van de maand
+869	Doorgaan
+870	Terug
+871	{0} van 3
+872	Signo
+873	Je dagelijkse horoscoop, in je eigen taal\nen voor jou gemaakt.
+874	Ontdek mijn teken
+875	Hoe heet je?
+876	We gebruiken het om je lezingen persoonlijk te maken.
+877	Je naam
+878	Alleen je voornaam; je kunt hem later wijzigen.
+879	Wanneer ben je geboren?
+880	Wanneer ben je geboren, {0}?
+881	Scroll door dag, maand en jaar. Met je datum berekenen we je teken.
+882	☽ Maan in {0}
+883	↑ Asc. {0}
+884	Bekijk mijn horoscoop van vandaag
+885	{0}, je bent
+886	Jaarlijks
+887	Maandelijks
+888	 / jaar
+889	 / maand
+890	Slechts {0} per maand
+891	De beste prijs
+892	Maximale flexibiliteit
+893	Bespaar {0}%
+894	Persoonlijke dagelijkse horoscoop
+895	Geboortehoroscoop, maan en dagelijkse tarot
+896	1 per week
+897	3 per dag
+898	Weekvoorspelling
+899	Maand- en jaarvoorspelling
+900	7 dagen
+901	Hele maand
+902	Astrokalender en ja/nee-tarot
+903	+ je maanpatroon
+904	Volledige lezing van je horoscoop
+905	Volledig koppelrapport
+906	Legging met drie kaarten
+907	Met advertentie
+908	Opgeslagen personen
+909	Onbeperkt
+911	Geen advertenties
+912	Signo Premium
+913	Je bent al Premium
+914	De hele hemel,\nalleen voor jou
+916	Je hebt nog {0} {1} met alles ontgrendeld. Abonneer je om het niet kwijt te raken.
+917	dag
+918	dagen
+919	Gratis
+920	Bedankt voor je steun aan Signo. Je kunt je abonnement beheren in Google Play.
+921	De abonnementen zijn nu niet beschikbaar
+922	Probeer het over een paar minuten opnieuw.
+923	Controleer of Google Play is bijgewerkt en of je verbinding hebt.
+924	Probeer {0} dagen gratis
+925	Gratis tijdens de proefperiode; daarna {0}. 
+926	Wordt automatisch verlengd. Op elk moment opzegbaar in Google Play.
+927	Aankopen herstellen
+928	d MMM yyyy
+929	✦ Premium
+930	Geboorte
+931	Leeftijd
+932	{0} jaar
+933	Record
+934	✦ Signo Premium
+936	Bekijken ›
+937	Meldingen
+938	Je voorspelling en de belangrijke manen
+939	Je horoscoop
+940	Geboortegegevens
+941	Voeg tijd en plaats toe voor je ascendant
+942	Mijn gegevens wijzigen
+943	Naam en geboortedatum
+944	Meer
+945	Astrologiegids
+946	Widget toevoegen
+947	Je horoscoop op je startscherm
+948	Premium beheren
+949	Ik heb een code
+950	Privacy en advertenties
+951	Privacybeleid
+952	Premium-modus (alleen debug)
+953	Houd je startscherm ingedrukt → Widgets → Signo, en sleep hem waar je wilt.
+954	Signo is een app voor ontspanning.
+955	Code inwisselen
+956	Code
+957	Sluiten
+958	Inwisselen
+959	Je gegevens wijzigen?
+960	Je voert je naam en geboortedatum opnieuw in.
+961	Je prestaties
+962	{0} van {1} behaald
+963	App-thema
+964	Kies je hemel
+965	Meer hemels met Premium
+966	, Premium
+967	Story
+968	Post
+969	Vierkant
+970	Nacht
+971	Kleur
+972	Aurora
+973	Afbeelding opgeslagen in je galerij ✓
+974	Kan de afbeelding niet opslaan
+975	Voorbereiden…
+977	Delen
+978	✦ Signo · je dagelijkse horoscoop
+979	De dag van {0}
+980	Werk
+981	Gezondheid
+982	JE GELUK
+983	Getal {0} · {1} · {2} {3}
+984	ADVIES
+985	MATCH
+987	De dierenriem
+988	Jouw teken
+989	Element
+990	Modaliteit
+991	Heerser
+992	In liefde en werk
+993	♡ Liefde
+994	✧ Werk
+995	Gelukbrengers van {0}
+996	Steen
+997	Tarotkaart
+998	Lichaamsdeel
+999	Vandaag voor {0}
+1000	Beste matches
+1002	Adem in, denk aan je dag en tik op de kaart.
+1003	Verleden, heden en toekomst
+1005	▶ Bekijk een advertentie en ontgrendel vandaag
+1006	Advertentie laden…
+1008	OMGEKEERD
+1009	Denk rustig aan je vraag en tik op de kaart.
+1010	Nog een vraag stellen
+1011	Kwarts
+1012	Goud
+1013	Oceaan
+1014	EEEE d MMMM
+1015	Gisteren
+1019	Jouw mensen vandaag
+1020	Goedemorgen
+1021	Goedemiddag
+1022	Goedenavond
+1023	Delen in stories
+1024	Mijn horoscoop delen
+1025	↑ Toevoegen
+1027	Probeer ›
+1028	Je gratis Premium-week
+1029	Vandaag is de laatste dag: geniet van alles zonder advertenties.
+1030	Je hebt nog {0} dagen met alles ontgrendeld en zonder advertenties.
+1031	De sterren worden gelezen…
+1032	Elke ochtend je horoscoop
+1033	We laten je weten wat je voorspelling is, plus volle manen, nieuwe manen en retrogrades.
+1034	Inschakelen
+1035	Niet nu
+1036	Je sleutels voor vandaag
+1037	Affirmatie
+1038	Zeg haar 's ochtends hardop.
+1039	Wel en niet doen
+1040	Je geluk
+1041	Getal
+1042	Match: {0} {1}
+1044	Maan in {0} {1}
+1045	De maan raakt vandaag geen belangrijke punten van je horoscoop: een rustige dag om in je eigen tempo verder te gaan.
+1046	{0} {1} retrograde tot {2}-{3}
+1047	{0} {1} retrograde over {2} dagen
+1048	↑ Ascendant in {0}
+1049	Lees meer ›
+1050	Maanfase
+1051	{0}% verlicht
+1052	Open Signo om je horoscoop te zien
+1053	Taal
+1054	Gratis account simuleren (alleen debug)
+1055	Je week in kaarten
+1056	Stedengegevens: GeoNames (CC BY 4.0)
+1058	↓ Omgekeerd
+1059	↑ Rechtop
+1060	Omgekeerd
+1061	Haar boodschap
+1062	Als ze rechtop lag
+1063	Als ze omgekeerd lag
+1064	Je kunt deze stap overslaan en het later toevoegen in Profiel.
+1065	Je ritueel van vandaag
+1066	Lees je horoscoop
+1067	Draai je kaart om
+1068	Schrijf in je dagboek
+1069	Ritueel voltooid. Tot morgen!
+1070	De match is het gemiddelde van passie, communicatie en vertrouwen.
+1071	Typ om te zoeken in meer dan 30.000 steden wereldwijd.
+1072	Hoe wil je aangesproken worden?
+1073	Kies alsjeblieft een andere naam.
+1074	Vrouw
+1075	Man
+1076	Non-binair
+1077	Zeg ik liever niet
+1078	We schrijven je persoonlijke lezing. Dit kan een paar seconden duren…
+1079	De server doet er langer over dan normaal. Probeer het zo opnieuw.
+1080	Opnieuw proberen
+1081	Liefde
+1082	{0} stuurt je liefde
+1083	Geluk
+1084	{0} wenst je geluk
+1085	Rust
+1086	{0} stuurt je rust
+1087	Energie
+1088	{0} stuurt je energie
+1089	Knuffel
+1090	{0} stuurt je een knuffel
+1091	Een perfecte dag voor jullie
+1092	Goede klik vandaag
+1093	Een dag van kleine aanpassingen
+1094	Vandaag begrijpen jullie elkaar lastiger
+1095	Met de Maan in {0} wil je bewegen: stel iets actiefs voor.
+1096	Met de Maan in {0} werkt het eenvoudige: samen eten of wandelen.
+1097	Met de Maan in {0} brengt praten jullie dichter bij elkaar: één belletje zegt meer dan tien berichten.
+1098	Met de Maan in {0} is het tijd om te luisteren: vraag hoe het echt gaat.
+1099	Vrienden
+1100	Vibes en kaarten die je vrienden je sturen
+1101	Ingelogd
+1102	Inloggen is mislukt. Probeer het opnieuw.
+1103	Uitgelogd
+1104	Account verwijderd
+1105	{0} staat nu bij je vrienden
+1106	Die code bestaat niet of is verlopen.
+1107	Dat is je eigen code.
+1108	{0} gestuurd naar {1}
+1109	Versturen is mislukt. Probeer het opnieuw.
+1110	Je dagkaart is onderweg naar {0}
+1111	Vrienden op Signo
+1112	Jullie match, elke dag
+1113	Log in met Google om vrienden toe te voegen, te zien hoe het elke dag tussen jullie gaat en elkaar vibes en tarotkaarten te sturen.
+1114	Inloggen met Google
+1115	Je vrienden
+1116	Nieuw bericht
+1117	Uitnodigen
+1118	Vandaag met {0}
+1119	Maan in {0}
+1120	Ascendant {0}
+1121	Stuur een vibe
+1123	Voor jou ontvangen
+1124	{0} stuurt je de dagkaart: {1}
+1125	{0} (omgekeerd)
+1126	nu
+1127	{0} min geleden
+1128	{0} u geleden
+1129	{0} d geleden
+1130	Nodig een vriend uit
+1131	Deel je link. Zodra die wordt geopend, zien jullie elkaar bij Match.
+1132	Mijn link delen
+1133	Bekijk onze dagelijkse match op Signo: {0}
+1134	Een code gekregen?
+1135	Vriendschapsuitnodiging
+1136	De persoon die je code {0} stuurde toevoegen als vriend?
+1137	Log in met Google om uitnodiging {0} te accepteren.
+1138	{0} verwijderen uit je vrienden?
+1139	Ik heb een account · Inloggen met Google
+1141	Log in met Google en gebruik een week lang alles, zonder te betalen en zonder kaart.
+1142	Beginnen met Google
+1143	Account
+1144	Google-account gekoppeld
+1145	Je profiel en vrienden zijn opgeslagen
+1146	Uitloggen
+1147	Account verwijderen
+1148	Verwijdert je account, vrienden en berichten
+1149	Bewaar je profiel, voeg vrienden toe en probeer Premium 7 dagen gratis
+1150	Je account verwijderen?
+1151	Je opgeslagen profiel, je vrienden en de berichten worden van onze server verwijderd. Op deze telefoon blijven je gegevens bewaard.
+1152	Verwijderen
+1153	{0} heeft je de dagkaart gestuurd
+1154	Open het bij Match
+1155	Probeer Premium 7 dagen gratis
+1156	Log in met Google: zonder betalen, zonder kaart.
+1159	Uitnodigingscode
+1161	Bekijk elke dag jullie match en stuur elkaar vibes.
+1162	Je horoscoop zonder de app te openen
+1163	Zet de widget op je startscherm.
+1164	Widget toevoegen
+1165	Voor altijd
+1166	{0} · eenmalige betaling
+1167	Geen abonnement: één keer betalen en het is van jou
+1168	Eén betaling. Wordt niet verlengd of opnieuw in rekening gebracht.
+1169	Er staat een nieuwe versie van Signo klaar
+1170	Later
+1171	Herstarten
+1172	Werk Signo bij om verder te gaan
+1173	Deze versie werkt niet meer. Download de nieuwe via Google Play; je gegevens blijven bewaard.
+1174	Bijwerken
+1175	Je Premium-week eindigt vandaag
+1177	Vragen
+1178	Lees mijn volledige horoscoop
+1179	Ontgrendelen met Premium
+1180	Mijn dagkaart sturen
+1181	Noteer hoe je je voelt en zie hoe de maan je beïnvloedt
+1182	Zie in welke maanfase je je het best voelt
+1183	Je datum blijft op je telefoon. Geen account nodig.
+1184	Je zit in je gratis week
+1185	Mijn horoscoop van vandaag, in Signo: {0}
+1186	Een kaart om je vandaag te vergezellen.
+1188	Tik op de kaart om haar om te draaien
+1189	Geluksmoment: {0}:00–{1}:00
+1190	Drie kaarten over wat je achter je laat, wat je nu beleeft en wat er komt.
+1191	Schrijf op wat je deze maand wilt beginnen, ook al is het klein.
+1192	Een goede dag voor een eerste keer: een les, een telefoontje, een idee.
+1193	Wat je nu begint, krijgt vaart: stel het niet uit.
+1194	Vraag om hulp of informatie: vandaag krijg je die makkelijk.
+1195	Loopt iets vast? Verander het hoe, niet het wat.
+1196	Een kleine extra inspanning vandaag merk je later flink.
+1197	Controleer en verbeter voordat je laat zien waar je mee bezig bent.
+1198	Geduld: wat je hebt gezaaid is bijna klaar.
+1199	Alles lijkt helderder en voelt sterker. Adem in voordat je reageert.
+1200	Een mooie avond om naar buiten te gaan, naar de lucht te kijken of je mensen te zien.
+1201	Doe iets terug of vertel iemand wat voor jou werkte.
+1202	Blik terug op de maand: wat ging goed en wat zou je niet herhalen?
+1203	Rond openstaande zaken af voordat je aan iets nieuws begint.
+1204	Een goede dag om nee te zeggen tegen wat te veel is.
+1205	Doe rustig aan: slaap meer en eis minder van jezelf.
+1206	Poets, gooi weg en ruim op: maak plek voor wat komt.
+1207	Een hele maand zonder een dag over te slaan. Je krijgt een week Signo Premium cadeau, alles ontgrendeld en zonder advertenties.
+1208	Mooie reeks. Elke 7 dagen op rij is er een beloning, en na 30 dagen een hele week.
+1209	Tik op een planeet of een teken in het wiel
+1210	Hemel van vandaag verbergen
+1211	Hemel van vandaag tonen
+1212	Vandaag staat de zon in {0} en de maan in {1}. De blauwe stippen tonen waar ze nu in je horoscoop staan.
+1213	Toevoegen aan agenda
+1214	Er staat geen agenda-app op deze telefoon
+1215	Beloningen van je reeks bekijken
+1216	{0} dagen op rij
+1217	Morgen krijg je een week Premium.
+1218	Nog {0} dagen tot een week Premium.
+1219	Morgen krijg je een dag Premium.
+1220	Nog {0} dagen tot een dag Premium.
+1221	Elke 7 dagen op rij een gratis dag Premium.
+1222	Na 30 dagen een hele week Premium.
+1223	Open Signo gewoon één keer per dag. Sla je een dag over, dan begint de reeks opnieuw.
+1224	Begrepen
+1225	Log in om vrienden toe te voegen, elke dag jullie klik te zien en elkaar vibes en tarotkaarten te sturen.
+1226	Inloggen
+1227	Log in om uitnodiging {0} te accepteren.
+1228	Bewaar je profiel en voeg vrienden toe. Je kunt de app ook zonder account gebruiken.
+1229	Doorgaan met Apple
+1230	Doorgaan met Google
+1231	Ik heb al een account · Inloggen
+1232	Log in en krijg een week lang alles ontgrendeld, zonder te betalen of een kaart op te geven.
+1233	Gratis beginnen
+1234	Bedankt dat je Signo steunt. Je beheert je abonnement in Instellingen, bij je Apple-account, Abonnementen.
+1235	Controleer je verbinding en of aankopen zijn toegestaan op deze iPhone.
+1236	Wordt automatisch verlengd, tenzij je minstens 24 uur vooraf opzegt in de instellingen van je Apple-account.
+1237	Gebruiksvoorwaarden
+1238	Privacy
+1239	Account verbonden
+1240	Houd het beginscherm ingedrukt, tik bovenaan op +, zoek Signo en voeg de widget toe.
+1241	Log in: zonder te betalen of een kaart.
+1242	Reeks van 1 dag
+1243	Reeks van {0} dagen
+1244	Eerste dag van je reeks
+1245	🔥 Open de app vandaag en krijg een week Premium voor je reeks.
+1246	🔥 Open de app vandaag en krijg een dag Premium voor je reeks.
+1247	🔥 {0} dagen op rij: open de app vandaag om je reeks te houden.
+1248	Je reeks wordt beloond
+1249	Kom elke dag terug: na 7 dagen op rij krijg je een dag Premium, en na 30 een hele week.
+1250	Bekijk mijn reeks
+1251	{0} van {1} dagen
+1252	Je reeks van {0} dagen is voorbij
+1253	Je record van {0} dagen blijft staan.
+1254	Vandaag begint een nieuwe: kom elke dag terug en kijk hoe ver je komt.
+1255	Vandaag begint een nieuwe: na 7 dagen op rij krijg je weer een dag Premium.
+1256	Opnieuw beginnen
+1257	Gebruik op al je telefoons dezelfde optie om hetzelfde account te houden.
+1258	Met wie wil je je match zien?
+1259	Voeg iemand toe bij Match
+1260	Welk teken wil je zien?
+1261	Match openen
+1262	Je kaart van de dag wacht op je
+1263	Getal {0} · {1}
+1264	Beschikbaar met Premium
+1265	Meer in je widget met Premium
+1266	Open vandaag de app om hem te houden
+1267	Maan van vandaag
+1268	Jullie match vandaag
+1269	Houd de widget ingedrukt en kies iemand
+1270	Houd de widget ingedrukt en kies een teken
+1271	Voeg vrienden toe uit je contacten, via @gebruikersnaam of met je QR: jullie zien elke dag jullie match en kunnen elkaar vibes en kaarten sturen.
+1272	{0} vriendschapsverzoeken
+1273	Verzoek verstuurd naar {0}
+1274	Controleer het nummer
+1275	Te veel pogingen. Probeer het later.
+1276	Sms kon niet worden verstuurd. Probeer het opnieuw.
+1277	De code klopt niet
+1278	Klaar: je contacten kunnen je nu vinden
+1279	Nummer verwijderd
+1280	Vrienden toevoegen
+1281	Vind je mensen en zie elke dag jullie match.
+1282	Willen vrienden worden
+1283	Zoeken op @gebruikersnaam
+1284	Nog niemand met die naam.
+1285	Misschien ken je
+1286	1 gezamenlijke vriend
+1287	{0} gezamenlijke vrienden
+1288	Weigeren
+1289	Verstuurd
+1290	Uit je contacten
+1291	Zonder toestemming kunnen we niet in je contacten kijken. Je kunt die altijd geven.
+1292	Zie wie van je contacten Signo al gebruikt en nodig de rest uit.
+1293	Nummers worden versleuteld vergeleken en je contacten worden niet bewaard.
+1294	Zoeken in mijn contacten
+1295	Nog niemand van je contacten gebruikt Signo. Nodig ze uit!
+1296	Al op Signo
+1297	Nodig ze uit voor Signo
+1298	Meer tonen
+1299	Je QR-code
+1300	Zijn jullie samen? Laat het scannen met de camera van de telefoon.
+1301	QR-code van je uitnodiging
+1302	Zodat ze je vinden
+1303	Je gebruikersnaam
+1304	Kies er een zodat ze je kunnen zoeken
+1305	Kiezen
+1306	Je nummer
+1307	Toegevoegd: wie jou in zijn contacten heeft, ziet je
+1308	Voeg het toe zodat je contacten je vinden
+1309	Hoi! Kom ook op Signo en zie elke dag onze match: {0}
+1310	{0} uitnodigen
+1311	Andere apps
+1312	Hiermee kunnen ze je zoeken op Signo. 3 tot 20 letters, cijfers, punten of underscores.
+1313	Die naam is al bezet
+1314	Die naam werkt niet. Probeer een andere.
+1315	Je mobiele nummer
+1316	We sturen je een sms met een code. We bewaren alleen het versleutelde nummer, zodat je contacten je vinden.
+1317	Code versturen
+1318	Voer de code in
+1319	Per sms verstuurd naar {0}.
+1320	Nummer wijzigen
+1321	Bevestigen
+1322	Rozenkwarts
+1323	Trekt liefde en tederheid aan, ook voor jezelf.
+1324	Draag hem dicht bij je hart of in je linkerzak.
+1325	Kalmeert je hoofd en scherpt je intuïtie.
+1326	Leg hem op je nachtkastje en raak hem aan voor het slapen.
+1327	Citrien
+1328	Brengt zelfvertrouwen, vreugde en overvloed.
+1329	Leg hem bij je portemonnee of op je bureau.
+1330	Boze oog
+1331	Beschermt tegen jaloezie en slechte vibes.
+1332	Draag het zichtbaar: om je pols, aan je tas of je sleutels.
+1333	Klavertjevier
+1334	Trekt geluk aan in het onverwachte.
+1335	Zeg vandaag ja tegen een klein voorstel waar je zin in hebt.
+1336	Sleutel
+1337	Opent deuren en nieuwe kansen.
+1338	Kies een sleutel die je gebruikt en denk aan wat je wilt openen.
+1339	Veer
+1340	Helpt je los te laten en dingen licht te zien.
+1341	Bewaar een veer of teken er een in je agenda.
+1342	Schelp
+1343	Helpt je mee te bewegen met je gevoelens.
+1344	Houd hem bij je oor of stel je een minuut de zee voor.
+1345	Gouden munt
+1346	Roept voorspoed en goed besteed geld op.
+1347	Houd een munt apart in je portemonnee en geef hem vandaag niet uit.
+1348	Ster
+1349	Wijst je de weg als je niet weet welke kant je op moet.
+1350	Zoek vanavond een ster en vraag om helderheid.
+1351	Maansikkel
+1352	Verbindt je met je cycli en je intuïtie.
+1353	Draag iets zilvers of kijk naar de maan voor het slapen.
+1354	Geeft energie, levenslust en zin om te stralen.
+1355	Pak 's ochtends vijf minuten zon.
+1356	Tijgeroog
+1357	Geeft moed om te kiezen en in actie te komen.
+1358	Knijp erin voor een belangrijk gesprek.
+1359	Helpt om eerlijk en rustig te praten.
+1360	Draag iets turquoise of houd hem dichtbij als je praat.
+1361	Obsidiaan
+1362	Beschermt je en helpt je grenzen te stellen.
+1363	Leg hem bij de voordeur als je thuiskomt.
+1364	Jade
+1365	Brengt lichaam en geest in balans en zorgt voor je gezondheid.
+1366	Draag hem overdag op je huid.
+1367	Spiritueel
+1368	Steek een roze kaars aan en denk een minuut aan de liefde die je in je leven wilt.
+1369	Stuur iemand een lief bericht zonder iets terug te verwachten.
+1370	Vertel iemand van wie je houdt wat je in diegene bewondert.
+1371	Schrijf drie dingen op die je geeft aan wie je liefhebt.
+1372	Nodig iemand uit voor koffie of een belletje zonder haast.
+1373	Geef iemand van wie je houdt een lange knuffel.
+1374	Denk voor het slapen terug aan een fijn moment met iemand speciaal.
+1375	Luister naar een liedje dat je aan iemand doet denken en stuur het door.
+1376	Kies een openstaande taak en maak hem af voor de middag.
+1377	Ruim vijf minuten je werk- of studieplek op.
+1378	Schrijf een nieuw idee op, ook als het klein lijkt.
+1379	Bedank iemand voor iets concreets dat diegene voor je deed.
+1380	Concentreer je 25 minuten achter elkaar zonder op je telefoon te kijken.
+1381	Bekijk een uitgave die je deze maand kunt schrappen.
+1382	Neem tien minuten om iets te leren wat je interesseert.
+1383	Schrijf voor het einde van de dag je drie prioriteiten voor morgen op.
+1384	Drink een glas water zodra je opstaat.
+1385	Wandel een kwartier zonder oordopjes.
+1386	Adem vijf keer langzaam in en uit voor je eet.
+1387	Breng wat tijd buiten door en let op drie mooie dingen.
+1388	Ga een half uur eerder naar bed dan gisteren.
+1389	Rek je lichaam vijf minuten.
+1390	Eet vandaag één stuk fruit of groente extra.
+1391	Laat je telefoon vannacht buiten de slaapkamer.
+1392	Schrijf een intentie voor vandaag op en lees die hardop voor.
+1393	Kijk vanavond naar de maan en laat één zorg los.
+1394	Schrijf drie dingen op waar je vandaag dankbaar voor bent.
+1395	Draag je amulet van de dag bij je als herinnering.
+1396	Vraag je af wat je echt nodig hebt en luister naar het eerste antwoord.
+1397	Zet tien minuten de ramen open om de energie in huis te vernieuwen.
+1398	Vergeef een kleine ergernis en laat het gaan.
+1399	Geef een plant water of zorg met aandacht voor iets levends.
+1400	Je hebt {0} geblokkeerd
+1401	Bedankt. We bekijken het en je ziet {0} niet meer.
+1416	Meer opties
+1417	Blokkeren
+1418	Melden
+1419	{0} blokkeren?
+1420	Jullie zien elkaar niet meer op Signo en zijn geen vrienden meer als jullie dat waren.
+1421	Spam of reclame
+1422	Ongepaste naam of ongepast gedrag
+1423	Nepprofiel
+1424	Lijkt minderjarig
+1425	Andere reden
+1426	{0} melden
+1428	Suggestie sturen
+1429	Vertel wat jij zou verbeteren
+1430	Bedankt!
+1431	We hebben hem ontvangen. We lezen elke suggestie om Signo beter te maken.
+1432	Wat zouden we moeten verbeteren of toevoegen? Het is anoniem.
+1433	Schrijf je suggestie
+1434	Versturen…
+1435	Versturen
+1436	Uitdaging van de dag
+1437	✓ Uitdaging gehaald. Morgen weer een!
+1438	✓ Uitdaging gehaald · al {0}
+1439	Doe het vandaag en vink het af.
+1440	{0} uitdagingen gehaald
+1441	Gedaan
+1442	Amulet van vandaag
+1443	We bekijken het en deze persoon wordt ook geblokkeerd.
+1444	App-stijlen
+1445	Gekleurde luchten in de stijl Nacht
+1446	Jaarvoorspelling, gunstige dagen, meer stijlen en geen advertenties
+1447	App-stijl
+1448	Verander de hele look van Signo
+1449	Meer stijlen met Premium
+1450	Azulejo
+1451	Observatorium
+1452	Papier
+1453	Maand- en jaarvoorspelling, gunstige dagen van de hele maand, 3 vragen per dag, meer stijlen en geen advertenties.
+1454	Je account heeft nog geen gegevens. Vul de jouwe in en ze worden erin opgeslagen.

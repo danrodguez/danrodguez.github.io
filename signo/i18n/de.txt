@@ -1,0 +1,1384 @@
+# de translations of es.txt: id<TAB>text
+1	Erste Schritte
+2	Öffne die App 3 Tage in Folge
+3	Eine Woche
+4	Öffne die App 7 Tage in Folge
+5	Ein Monat voller Sterne
+6	Öffne die App 30 Tage in Folge
+7	Liebes Tagebuch
+8	Schreib deinen ersten Eintrag
+9	Lunare Beständigkeit
+10	Schreib an 7 Tagen ins Tagebuch
+11	Voller Zyklus
+12	Schreib in allen 4 Mondphasen
+13	Chronist
+14	Schreib an 30 Tagen ins Tagebuch
+15	In guter Gesellschaft
+16	Speichere eine Person unter Partner
+17	Dein Stamm
+18	Speichere 3 Personen
+19	Vollständiges Horoskop
+20	Füge deine Geburtszeit und deinen Geburtsort hinzu
+21	Meine Energie öffnet Wege.
+22	Ich wage es und vertraue meinem Antrieb.
+23	Ich strahle, ohne um Erlaubnis zu fragen.
+24	Meine Begeisterung ist ansteckend.
+25	Heute entscheide ich mich, mutig zu handeln.
+26	Mein inneres Feuer leitet mich.
+27	Ich führe mit dem Herzen.
+28	Jede Herausforderung macht mich stärker.
+29	Ich baue Schritt für Schritt auf, was ich will.
+30	Ich verdiene Ruhe und Stabilität.
+31	Meine Beständigkeit trägt Früchte.
+32	Ich vertraue meinem eigenen Tempo.
+33	Ich sorge für mich, wie ich für die Meinen sorge.
+34	Ich stehe mit beiden Beinen auf dem Boden und schaue nach oben.
+35	Was ich heute säe, wird erblühen.
+36	Meine Geduld ist meine Stärke.
+37	Meine Ideen sind wertvoll.
+38	Ich drücke mich klar und leicht aus.
+39	Ich bin offen dafür, etwas Neues zu lernen.
+40	Ich verbinde mich mit den richtigen Menschen.
+41	Meine Neugier bringt mich weit.
+42	Ich lasse los, was ich nicht kontrollieren kann.
+43	Mein Geist ist ruhig und wach.
+44	Ich wähle Worte, die aufbauen.
+45	Meine Sensibilität ist eine Gabe.
+46	Ich vertraue meiner Intuition.
+47	Ich erlaube mir zu fühlen, ohne mich zu verurteilen.
+48	Ich lasse mich von dem tragen, was das Leben mir bringt.
+49	Ich gebe und empfange Liebe mit Leichtigkeit.
+50	Meine Ruhe ist auch Stärke.
+51	Ich höre darauf, was mein Herz braucht.
+52	Ich umgebe mich mit Menschen, die gut zu mir sind.
+53	Neumond in {0}
+54	Neumond in deinem Zeichen: der beste Moment des Jahres, um persönliche Vorsätze zu fassen.
+55	Zeit zum Säen: Schreib auf, was du in diesem Zyklus beginnen willst.
+56	Vollmond in {0}
+57	Vollmond in deinem Zeichen: Die Gefühle liegen blank. Feiere, was du erreicht hast.
+58	Höhepunkt: Etwas kommt ans Licht. Ein guter Moment, um loszulassen und dankbar zu sein.
+59	Die {0}-Saison beginnt
+60	Es ist deine Saison! Die Sonne kehrt in dein Zeichen zurück: Deine Energie und dein Charisma sind auf dem Höhepunkt.
+61	Die Sonne tritt in {0} ein: Zeit, {1} zu sein.
+62	{0} rückläufig in {1}
+63	{0} wird wieder direktläufig
+64	Die Rückläufigkeit endet: Was stillstand, kommt wieder in Bewegung.
+65	Ratte
+66	Einfallsreich, anpassungsfähig und mit gutem Gespür für Chancen.
+67	Büffel
+68	Geduldig, fleißig und verlässlich; kommt langsam, aber stetig voran.
+69	Tiger
+70	Mutig, leidenschaftlich und mit einem Charisma, das man kaum ignorieren kann.
+71	Hase
+72	Freundlich, elegant und diplomatisch; sucht Frieden und Schönheit.
+73	Drache
+74	Energisch, ehrgeizig und vom Glück begünstigt; geboren, um herauszustechen.
+75	Schlange
+76	Weise, intuitiv und zurückhaltend; denkt, bevor sie handelt.
+77	Pferd
+78	Frei, fröhlich und voller Energie; hasst es, sich gebunden zu fühlen.
+79	Ziege
+80	Kreativ, sensibel und freundlich; braucht ein harmonisches Umfeld.
+81	Affe
+82	Lustig, klug und neugierig; löst Probleme mit Einfallsreichtum.
+83	Hahn
+84	Fleißig, ehrlich und aufmerksam; achtet auf jedes Detail.
+85	Hund
+86	Treu, ehrlich und beschützend; ein Freund fürs Leben.
+87	Schwein
+88	Großzügig, ehrlich und genussfreudig; weiß das Leben zu genießen.
+89	Holz
+90	Feuer
+91	Erde
+92	Metall
+93	Wasser
+94	Sternenverbindung
+95	Sehr gute Chemie
+96	Da ist Potenzial
+97	Eine Herausforderung, die lehrt
+98	Ihr versteht euch ohne Worte, weil ihr dasselbe Wesen teilt, aber auch dieselben Schwächen. 
+99	Der Schlüssel ist, nicht zu konkurrieren und jedem Raum zu lassen.
+100	Da ihr beide {0}-Zeichen seid, sprecht ihr dieselbe emotionale Sprache. 
+101	Es läuft leicht, aber Vorsicht vor der Routine.
+102	Luft facht das Feuer an: Ideen und Taten befeuern sich gegenseitig. 
+103	Ein dynamisches, lustiges Paar voller Pläne.
+104	Wasser nährt die Erde: Stabilität und Zärtlichkeit im Gleichgewicht. 
+105	Eine Beziehung, die mit der Zeit wächst.
+106	Feuer und Wasser erzeugen Dampf: intensive Leidenschaft, aber auch Reibung. 
+107	Es funktioniert, wenn ihr lernt, eure emotionalen Rhythmen zu respektieren.
+108	Das Feuer will rennen, die Erde Schritt für Schritt gehen. 
+109	Wenn ihr Antrieb und Beständigkeit verbindet, könnt ihr gemeinsam viel erreichen.
+110	Der Kopf der Luft und das Herz des Wassers sind sich nicht immer einig. 
+111	Kommunikation und Geduld sind unverzichtbar.
+112	Die Luft bringt Ideen, die Erde setzt sie um. 
+113	Ihr ergänzt euch, wenn ihr schätzt, was der andere anders sieht.
+114	Glückstag
+115	Liebe und Beziehungen
+116	Wellness
+117	Lass es ruhig angehen
+118	Der Mond in {0} stärkt deine Sonne: ein guter Tag, um die Initiative zu ergreifen.
+119	Der Mond in {0} begünstigt Begegnungen und Gespräche.
+120	Emotionale Harmonie: ideal, um dich auszuruhen und dir etwas Gutes zu tun.
+121	Spannung zwischen dem Mond in {0} und deiner Sonne: Triff keine überstürzten Entscheidungen.
+122	Woche
+123	Monat
+124	Jahr
+125	Was ist ein Horoskop?
+126	Woher dein Sternzeichen kommt und was es bedeutet.
+127	Das Horoskop ist eine Art, die Persönlichkeit und Lebensphasen anhand der Stellung von Sonne, Mond und Planeten zu deuten.
+128	Dein Sonnenzeichen, das alle kennen, ist das Zeichen, das die Sonne an deinem Geburtstag durchlief. Die Sonne wandert im Laufe des Jahres durch die 12 Zeichen, etwa einen Monat durch jedes.
+129	Das Tageshoroskop schaut, wie sich die Gestirne heute im Verhältnis zu deinem Zeichen bewegen, und übersetzt das in Tendenzen für Liebe, Arbeit und Wohlbefinden.
+130	Die vier Elemente
+131	Feuer, Erde, Luft und Wasser: das Temperament jedes Zeichens.
+132	Feuer (Widder, Löwe, Schütze): Energie, Initiative und Begeisterung. Sie handeln zuerst und denken danach.
+133	Erde (Stier, Jungfrau, Steinbock): Praxissinn, Beständigkeit und Realitätssinn. Sie bauen langfristig auf.
+134	Luft (Zwillinge, Waage, Wassermann): Ideen, Kommunikation und soziales Leben. Sie brauchen Anregung und Gespräche.
+135	Wasser (Krebs, Skorpion, Fische): Gefühl, Intuition und Empathie. Sie empfinden tief.
+136	Außerdem hat jedes Zeichen eine Qualität: Kardinale Zeichen beginnen (Widder, Krebs, Waage, Steinbock), fixe Zeichen halten (Stier, Löwe, Skorpion, Wassermann) und bewegliche Zeichen passen sich an (Zwillinge, Jungfrau, Schütze, Fische).
+137	Sonne, Mond und Aszendent
+138	Die drei wichtigsten Bausteine deines Horoskops.
+139	Die Sonne ist dein Wesen: wer du im Innersten bist, dein Wille und das, was dich strahlen lässt.
+140	Der Mond ist deine Gefühlswelt: wie du fühlst, was du brauchst, um dich wohlzufühlen, und wie du reagierst, wenn dich etwas berührt. Er bewegt sich schnell und wechselt alle zwei bis drei Tage das Zeichen, deshalb macht die Geburtszeit ihn genauer.
+141	Der Aszendent ist das Zeichen, das im genauen Moment deiner Geburt am Horizont aufging. Er beschreibt den ersten Eindruck, den du machst, und wie du der Welt begegnest. Er wechselt etwa alle zwei Stunden, deshalb brauchst du die genaue Geburtszeit und den Geburtsort.
+142	Signo berechnet diese Positionen mit echten astronomischen Formeln, geprüft mit Swiss Ephemeris, dem professionellen Standard.
+143	Rückläufige Planeten
+144	Was es bedeutet, wenn Merkur rückläufig ist.
+145	Ein Planet ist rückläufig, wenn er von der Erde aus gesehen am Himmel rückwärts zu laufen scheint. Das ist eine optische Täuschung, wie wenn du auf der Autobahn ein Auto überholst und es rückwärts zu fahren scheint.
+146	In der Astrologie lädt eine Rückläufigkeit eher zum Überprüfen als zum Beginnen ein. Merkur rückläufig (etwa dreimal im Jahr) wird mit Missverständnissen, Verzögerungen und technischen Problemen verbunden.
+147	Venus rückläufig betrifft Liebe und Geld, Mars rückläufig Energie und Konflikte. Die Daten in der App sind mit echten Ephemeriden berechnet.
+148	Die Aspekte
+149	Konjunktion, Trigon, Quadrat… wie die Gestirne miteinander sprechen.
+150	Ein Aspekt ist der Winkel zwischen zwei Punkten am Himmel. Unter „Der Himmel heute“ siehst du die Aspekte, die der Mond zu deiner Sonne, deinem Mond und deinem Aszendenten bildet.
+151	Konjunktion (0°): Die Energien verbinden und verstärken sich. Sextil (60°): Chancen, die man nutzen sollte. Trigon (120°): Harmonie und Leichtigkeit.
+152	Quadrat (90°): Spannung, die zum Handeln drängt. Opposition (180°): zwei Kräfte, die Ausgleich verlangen.
+153	Die Mondphasen
+154	Neumond, Vollmond und alles dazwischen.
+155	Der Mond durchläuft seinen Zyklus in etwa 29,5 Tagen. Der Neumond steht für Neuanfänge: ein guter Moment, um Vorsätze zu fassen.
+156	In der zunehmenden Phase wächst die Energie, und es geht voran. Der Vollmond ist der Höhepunkt: Die Gefühle werden intensiver und Ergebnisse kommen ans Licht.
+157	In der abnehmenden Phase heißt es loslassen, abschließen und ausruhen vor dem nächsten Zyklus.
+158	Das Tarot
+159	Die 22 großen Arkana und wie man eine Legung liest.
+160	Signo verwendet die 22 großen Arkana, die Karten, die die großen Lebensabschnitte und Lektionen darstellen, vom Narren (0) bis zur Welt (XXI).
+161	Eine umgekehrte Karte ist nicht schlecht: Sie zeigt, dass diese Energie blockiert ist oder mehr Aufmerksamkeit braucht.
+162	Bei der Legung mit drei Karten spricht die erste von der Vergangenheit, die dich hierhergebracht hat, die zweite von der Gegenwart und die dritte davon, wohin du gehst, wenn du deinem jetzigen Weg folgst.
+163	Numerologie
+164	Deine Lebenszahl und deine Tageszahl.
+165	Die Lebenszahl berechnet man, indem man alle Ziffern des Geburtsdatums addiert, bis nur eine übrig bleibt. Die Zahlen 11, 22 und 33 sind Meisterzahlen und werden nicht reduziert.
+166	Die Tageszahl verbindet dein Geburtsdatum mit dem heutigen Datum und zeigt die Energie des Tages für dich: 1 zum Beginnen, 5 für Veränderung, 9 zum Abschließen…
+167	Chinesisches Horoskop
+168	Tiere, Elemente und warum dein Jahr vielleicht nicht passt.
+169	Das chinesische Horoskop ordnet jedem Jahr in einem Zyklus von 12 ein Tier zu, dazu ein Element (Holz, Feuer, Erde, Metall oder Wasser), das alle zwei Jahre wechselt.
+170	Das chinesische Jahr beginnt nicht am 1. Januar, sondern mit dem chinesischen Neujahr, das zwischen dem 21. Januar und dem 20. Februar liegt. Wenn du im Januar oder Anfang Februar geboren bist, ist dein Tier vielleicht das des Vorjahres.
+171	So funktioniert die Kompatibilität
+172	Woher der Prozentwert kommt.
+173	Die Kompatibilität berücksichtigt den Abstand der beiden Zeichen im Tierkreis und ihre Elemente.
+174	Zeichen desselben Elements oder ergänzender Elemente (Feuer mit Luft, Erde mit Wasser) verstehen sich meist leicht. Zeichen im Quadrat oder in Opposition ziehen sich an und reiben sich zu gleichen Teilen.
+175	Keine Zahl entscheidet über eine Beziehung: Es ist eine spielerische Art, eure Unterschiede zu verstehen.
+176	Ist Astrologie Wissenschaft?
+177	Was real ist und was Deutung.
+178	Die Positionen von Sonne, Mond und Planeten, die du in Signo siehst, sind real und mit astronomischer Genauigkeit berechnet.
+179	Die astrologische Deutung hat dagegen keine wissenschaftliche Grundlage, um die Zukunft vorherzusagen. Signo ist eine App zur Unterhaltung und Selbstreflexion.
+180	Nutze sie, um dich besser kennenzulernen, dich inspirieren zu lassen oder mit Freunden zu lachen, aber triff wichtige Entscheidungen zu Gesundheit, Geld oder Arbeit mit fundierten Informationen und mit Fachleuten.
+181	{Ruler} schenkt dir heute einen Schub Klarheit.
+182	{Ruler} setzt heute Energie zu deinen Gunsten frei.
+183	{Ruler} steht gut, und der Tag beginnt mit Rückenwind.
+184	{Ruler} lädt dich ein, langsamer zu werden und zu beobachten.
+185	Heute lenkt {ruler} den Blick auf deine wahren Prioritäten.
+186	{Ruler} wühlt etwas auf, das du schon lange vor dir herschiebst.
+187	{Ruler} bringt einen Tag voller kleiner Zeichen, die Aufmerksamkeit verdienen.
+188	{Ruler} gibt dir Schwung, und dein Selbstvertrauen wächst.
+189	Deine Initiative öffnet eine Tür, die verschlossen schien.
+190	Bündle deine Begeisterung auf ein einziges Ziel, und du kommst schnell voran.
+191	Jemand wird sich von deiner Energie anstecken lassen; nutze das, um voranzugehen.
+192	Eine unerwartete Herausforderung bringt das Beste in dir hervor.
+193	Was du heute geduldig aufbaust, trägt bald Früchte.
+194	Deine Finanzen oder deinen Raum zu ordnen, schenkt dir innere Ruhe.
+195	Eine praktische Entscheidung erspart dir später Ärger.
+196	Vertrau deinem Tempo: Beständigkeit ist deine beste Verbündete.
+197	Ein beiläufiges Gespräch kann dir die Idee liefern, die du gesucht hast.
+198	Teile deine Pläne: Du bekommst einen wertvollen Rat.
+199	Dein Kopf ist wach; ein guter Moment, um etwas Neues zu lernen.
+200	Eine Nachricht oder ein Wiedersehen hebt deine Laune.
+201	Deine Intuition liegt richtig: Hör auf sie, bevor du antwortest.
+202	Eine liebevolle Geste wirkt stärker, als du denkst.
+203	Erlaube dir zu fühlen, ohne dich zu verurteilen.
+204	Jemand in deiner Nähe braucht deine Unterstützung, und du weißt, wie du sie gibst.
+205	Tipp des Tages: weniger Eile, mehr Absicht.
+206	Tipp des Tages: Sag Nein zu dem, was dir nichts bringt.
+207	Tipp des Tages: Erledige eine offene Aufgabe, bevor du eine neue beginnst.
+208	Tipp des Tages: Gönn dir eine Auszeit vom Bildschirm.
+209	Tipp des Tages: Bitte ohne Angst um Hilfe.
+210	Tipp des Tages: Feiere einen Erfolg, so klein er auch ist.
+211	Tipp des Tages: Wähle deine Worte mit Bedacht, sie wiegen heute schwerer.
+212	Tipp des Tages: Brich aus der Routine aus, und sei es nur ein bisschen.
+213	Vertraute Stimmung: Ein ehrliches Gespräch bringt euch näher.
+214	Wenn du Single bist, sieht dich jemand in deinem Umfeld mit anderen Augen.
+215	Lass alte Streitigkeiten ruhen; heute bringen sie nichts.
+216	Eine kleine Aufmerksamkeit zählt mehr als eine große Geste.
+217	Du sehnst dich nach Freiheit; sag es liebevoll und ohne Drama.
+218	Die Gefühle liegen blank: Hör zu, bevor du reagierst.
+219	Ein guter Tag für Pläne zu zweit oder um neue Leute kennenzulernen.
+220	Jemand aus der Vergangenheit könnte sich melden. Entscheide in Ruhe.
+221	Dein Vorschlag kommt gut an, wenn du ihn mit Zahlen untermauerst.
+222	Prüfe die Details: Ein kleiner Fehler könnte dich aufhalten.
+223	Zusammenarbeit bringt dich weiter als ein Alleingang.
+224	Ein guter Moment, um zu verhandeln oder einzufordern, was dir zusteht.
+225	Die Arbeit stapelt sich; setze Prioritäten und delegiere.
+226	Eine Chance zeigt sich auf unerwartetem Weg.
+227	Vermeide Spontankäufe und denk mittelfristig.
+228	Deine Kreativität fällt auf: Behalte deine Ideen nicht für dich.
+229	Dein Körper will sich bewegen: Ein Spaziergang wird dir guttun.
+230	Gib der Erholung Vorrang; heute gut zu schlafen macht den Unterschied.
+231	Trink genug und achte auf deine Ernährung, dann hast du mehr Energie.
+232	Etwas angestauter Stress: Atme tief durch und fahr runter.
+233	Viel Energie: ideal zum Trainieren oder um eine Gewohnheit wieder aufzunehmen.
+234	Leg die Bildschirme vor dem Schlafen eine Weile weg.
+235	Achte auf kleine Beschwerden, bevor sie größer werden.
+236	Etwas Zeit an der frischen Luft gleicht deine Stimmung aus.
+237	Den ersten Schritt machen
+238	Jemanden anrufen, den du liebst
+239	Deinen Raum aufräumen
+240	Spazieren gehen
+241	Sagen, was du denkst
+242	Etwas Neues lernen
+243	Um Hilfe bitten
+244	Früh schlafen gehen
+245	Deine Ideen aufschreiben
+246	Eine kleine Freude schenken
+247	Etwas Leckeres kochen
+248	Die Woche planen
+249	Spontankäufe
+250	Per Nachricht streiten
+251	Zu viel versprechen
+252	Dich mit anderen vergleichen
+253	Alles auf morgen verschieben
+254	Überstürzte Entscheidungen
+255	Klatsch und Tratsch
+256	Vor dem Schlafen aufs Handy schauen
+257	Deine Gefühle herunterschlucken
+258	Zu allem Ja sagen
+259	Exzesse
+260	Urteilen, ohne zuzuhören
+261	Gold
+262	Nachtblau
+263	Smaragdgrün
+264	Korallenrot
+265	Perlweiß
+266	Violett
+267	Türkis
+268	Silber
+269	Orange
+270	Rosenquarz
+271	Neumond
+272	Zunehmender Mond
+273	Vollmond
+274	Abnehmender Mond
+275	Am besten fühlst du dich in der Phase {0}, am schwächsten in der Phase {1}. Nutze deine besten Tage für das, was zählt.
+276	Zeit, Vorsätze zu fassen und neu anzufangen.
+277	Zunehmende Sichel
+278	Mach die ersten Schritte zu dem, was du dir vorgenommen hast.
+279	Erstes Viertel
+280	Zeit, Entscheidungen zu treffen und Hindernisse mit Energie zu überwinden.
+281	Zunehmender Dreiviertelmond
+282	Feile an den Details: Was du vorbereitest, wird bald glänzen.
+283	Die Gefühle werden intensiver. Feiere, was du erreicht hast.
+284	Abnehmender Dreiviertelmond
+285	Teile, was du gelernt hast, und sei dankbar für das, was du bekommen hast.
+286	Letztes Viertel
+287	Lass los, was dir nicht mehr dient, und räum deinen Raum auf.
+288	Abnehmende Sichel
+289	Ruh dich aus und bereite dich auf einen neuen Zyklus vor.
+290	Die Führungspersönlichkeit
+291	Unabhängigkeit, Initiative und der Drang, neue Wege zu gehen. Deine Aufgabe: lernen, um Hilfe zu bitten.
+292	Der Diplomat
+293	Feingefühl, Zusammenarbeit und Talent, Menschen zu verbinden. Deine Aufgabe: dich selbst nicht zu vergessen.
+294	Der Kreative
+295	Ausdruck, Freude und Kommunikation. Du strahlst, wenn du erschaffst; deine Aufgabe ist Beständigkeit.
+296	Der Baumeister
+297	Ordnung, Fleiß und Stabilität. Du baust langfristig; deine Aufgabe ist Flexibilität.
+298	Der Abenteurer
+299	Freiheit, Wandel und Neugier. Du brauchst Bewegung; deine Aufgabe ist Verbindlichkeit.
+300	Der Beschützer
+301	Liebe, Verantwortung und Fürsorge für die Deinen. Deine Aufgabe: nicht alles allein zu tragen.
+302	Der Suchende
+303	Analyse, Intuition und Innenleben. Du suchst die Wahrheit; deine Aufgabe ist, anderen zu vertrauen.
+304	Der Stratege
+305	Ehrgeiz, persönliche Stärke und Geschäftssinn. Deine Aufgabe: Erfolg und Wohlbefinden auszubalancieren.
+306	Der Menschenfreund
+307	Mitgefühl, Großzügigkeit und Weitblick. Deine Aufgabe: Kapitel ohne Groll abzuschließen.
+308	Der Inspirierende
+309	Meisterzahl: ausgeprägte Intuition und die Gabe, andere zu inspirieren. Deine Aufgabe: mit deiner Sensibilität umzugehen.
+310	Der Meister-Baumeister
+311	Meisterzahl: große Träume und die praktische Fähigkeit, sie wahr zu machen.
+312	Der Meister-Heiler
+313	Meisterzahl: Hingabe, Mitgefühl und die Berufung, zu führen und zu sorgen.
+314	Ein Tag, um etwas Neues zu beginnen und die Initiative zu ergreifen.
+315	Ein Tag, um zusammenzuarbeiten, zuzuhören und deine Beziehungen zu pflegen.
+316	Ein Tag, um dich auszudrücken, unter Leute zu gehen und kreativ zu sein.
+317	Ein Tag, um zu ordnen, zu planen und Schritt für Schritt voranzukommen.
+318	Ein Tag voller Veränderungen und Überraschungen: Bleib flexibel.
+319	Ein Tag für Familie, Zuhause und liebevolle Gesten.
+320	Ein Tag, um nachzudenken, zu lernen oder den Kopf auszuruhen.
+321	Ein Tag für Arbeit, Geld und wichtige Entscheidungen.
+322	Ein Tag, um Offenes abzuschließen und loszulassen.
+323	Dein Tag {0}
+324	Du fühlst schnell und intensiv. Du brauchst Bewegung, um loszuwerden, was dich aufwühlt, und kommst zur Ruhe, wenn du selbst entscheiden kannst.
+325	Du suchst Ruhe und Sicherheit. Routine, gutes Essen und Körperkontakt geben dir Halt; plötzliche Veränderungen bringen dich aus dem Gleichgewicht.
+326	Du verarbeitest Gefühle, indem du darüber sprichst. Du brauchst Gespräche, Anregung und jemanden, der dir ohne Urteil zuhört.
+327	Deine Gefühlswelt ist tief und fürsorglich. Du fühlst dich zu Hause und bei den Deinen sicher und kümmerst dich, ohne dass man dich darum bittet.
+328	Du musst dich gesehen und geschätzt fühlen. Du zeigst dich warmherzig und großzügig, und eine Geste der Anerkennung macht deinen Tag.
+329	Du kommst zur Ruhe, indem du ordnest und dich nützlich machst. Manchmal analysierst du deine Gefühle so sehr, dass du vergisst, sie einfach zu fühlen.
+330	Du brauchst Harmonie um dich herum. Konflikte belasten dich, und du findest dein Gleichgewicht in Schönheit, Gesellschaft und gutem Umgang.
+331	Du fühlst alles mit enormer Intensität und hältst es unter Verschluss. Du vertraust selten, aber wenn, dann für immer.
+332	Deine Stimmung lebt von Freiheit und Plänen. Dank deines Optimismus und deiner Entdeckerlust erholst du dich schnell.
+333	Du hast deine Gefühle im Griff und zeigst dich ungern verletzlich. Das Gefühl, alles unter Kontrolle zu haben, gibt dir Ruhe.
+334	Du brauchst Raum, um auf deine Weise zu fühlen. Du rationalisierst Gefühle und stellst Freundschaften über fast alles.
+335	Du bist ein emotionaler Schwamm: Du spürst, was andere fühlen. Du brauchst Momente allein, Musik oder Kunst, um aufzutanken.
+336	Du strahlst vom ersten Moment an Energie und Entschlossenheit aus. Du wirkst direkt, mutig und tatendurstig.
+337	Du wirkst ruhig, verlässlich und elegant. Die Leute spüren, dass mit dir alles gut wird.
+338	Du wirkst neugierig, sympathisch und schlagfertig. Du brichst leicht das Eis und hast immer ein Gesprächsthema.
+339	Du strahlst Nähe und Vertrauen aus. Anfangs wirkst du vielleicht zurückhaltend, aber du vermittelst Zärtlichkeit und Geborgenheit.
+340	Du hast Präsenz: Man bemerkt dich, wenn du einen Raum betrittst. Du strahlst Sicherheit, Wärme und einen Hauch Theatralik aus.
+341	Du wirkst gepflegt, umsichtig und kompetent. Man kommt zu dir, wenn etwas gelingen muss.
+342	Du wirkst charmant und diplomatisch. Du hast einen harmonischen Stil und sorgst dafür, dass sich andere wohlfühlen.
+343	Du strahlst Anziehungskraft und Intensität aus. Du wirkst geheimnisvoll und aufmerksam, und man errät kaum, was du denkst.
+344	Du versprühst Optimismus und Spontaneität. Du wirkst offen, lustig und immer bereit für ein Abenteuer.
+345	Du wirkst ernst, reif und verantwortungsvoll. Du flößt Respekt ein, und man vertraut deinem Urteil.
+346	Du wirkst originell, unabhängig und ein bisschen anders. Deine Sicht auf die Dinge überrascht vom ersten Moment an.
+347	Du strahlst Sanftheit und Sensibilität aus. Du wirkst verträumt, einfühlsam, und man öffnet sich dir leicht.
+348	Diamant
+349	Rot
+350	Dienstag
+351	Kopf
+352	Der Herrscher
+353	Verliebt sich schnell und leidenschaftlich; braucht Herausforderungen und jemanden, der nicht bremst.
+354	Glänzt, wenn es neue Projekte zu leiten und schnelle Entscheidungen zu treffen gilt.
+355	Smaragd
+356	Grün
+357	Freitag
+358	Hals und Kehle
+359	Der Hierophant
+360	Treu und sinnlich; sucht Stabilität, Aufmerksamkeiten und eine langfristige Beziehung.
+361	Beständig und verlässlich; stark in Finanzen, Design und allem, was Geduld erfordert.
+362	Achat
+363	Gelb
+364	Mittwoch
+365	Arme und Lunge
+366	Die Liebenden
+367	Verliebt sich in ein gutes Gespräch; braucht Abwechslung und Freiheit.
+368	Geborener Kommunikator: Verkauf, Schreiben, soziale Medien und alles, was mit Ideen zu tun hat.
+369	Perle
+370	Montag
+371	Brust und Magen
+372	Der Wagen
+373	Beschützend und zärtlich; sucht ein emotionales Zuhause und Sicherheit.
+374	Kümmert sich um sein Team; stark in Bildung, Gesundheit und Betreuung von Menschen.
+375	Rubin
+376	Sonntag
+377	Herz und Rücken
+378	Die Kraft
+379	Großzügig und leidenschaftlich; will bewundern und bewundert werden.
+380	Kreative Führungsperson; glänzt in sichtbaren Positionen, Kunst und Leitung.
+381	Saphir
+382	Beige
+383	Darm und Verdauung
+384	Der Eremit
+385	Zeigt Liebe durch Taten und Fürsorge; braucht Vertrauen und Ruhe.
+386	Analytisch und gewissenhaft; stark in Organisation, Gesundheit und Daten.
+387	Opal
+388	Rosa
+389	Nieren und unterer Rücken
+390	Die Gerechtigkeit
+391	Romantisch und diplomatisch; sucht Ausgleich, Schönheit und Vertrautheit.
+392	Vermittler mit Sinn für Ästhetik; stark in Recht, Design und Öffentlichkeitsarbeit.
+393	Topas
+394	Granat
+395	Genitalbereich
+396	Der Tod
+397	Intensiv und treu bis zum Ende; will eine tiefe, ehrliche Verbindung.
+398	Stratege und Forscher; stark in Psychologie, Finanzen und allem Verborgenen.
+399	Lila
+400	Donnerstag
+401	Hüften und Oberschenkel
+402	Die Mäßigkeit
+403	Lustig und frei; braucht gemeinsame Abenteuer und eigenen Freiraum.
+404	Visionär; stark in Reisen, Lehre, Sport und Unternehmertum.
+405	Grau
+406	Samstag
+407	Knie und Knochen
+408	Der Teufel
+409	Zurückhaltend, aber sehr treu; baut Liebe langsam und für immer auf.
+410	Ehrgeizig und diszipliniert; kommt weit in Management, Unternehmen und Technik.
+411	Amethyst
+412	Elektrisches Blau
+413	Knöchel und Kreislauf
+414	Der Stern
+415	Originell und freundschaftlich; Liebe beginnt mit einer großen Freundschaft.
+416	Innovativ; stark in Technologie, Wissenschaft und sozialen Anliegen.
+417	Aquamarin
+418	Meergrün
+419	Füße
+420	Der Mond
+421	Verträumt und hingebungsvoll; liebt einfühlsam und sucht eine fast magische Verbindung.
+422	Kreativ und intuitiv; stark in Kunst, Musik, Therapie und Hilfe für andere.
+423	Merkur
+424	Prüfe alles, bevor du unterschreibst oder sendest. Missverständnisse, Verzögerungen und launische Technik: gut zum Überprüfen, nicht zum Beginnen.
+425	Venus
+426	Liebe und Geld wollen überprüft werden. Menschen aus der Vergangenheit können zurückkehren; triff besser keine impulsiven Herzensentscheidungen.
+427	Mars
+428	Die Energie richtet sich nach innen. Geduld bei Konflikten; nimm liegengebliebene Projekte wieder auf, bevor du neue beginnst.
+429	Konjunktion
+430	verstärkt
+431	Sextil
+432	eröffnet Chancen in
+433	Quadrat
+434	stellt auf die Probe
+435	Trigon
+436	harmonisiert
+437	Opposition
+438	sucht Ausgleich in
+439	deine Sonne
+440	dein Mond
+441	dein Aszendent
+442	Der Mond verbindet sich mit deiner Sonne: ein Tag für Neuanfänge, an dem Gefühl und Wille im Einklang sind.
+443	Der Mond im Sextil zu deiner Sonne macht vieles leichter: Nutze es, um zu bitten, was du willst.
+444	Der Mond im Quadrat zu deiner Sonne bringt etwas innere Spannung. Entscheide nicht im Affekt.
+445	Der Mond im Trigon zu deiner Sonne schenkt dir einen leichten Tag: Was du mit Herz tust, gelingt.
+446	Der Mond steht in Opposition zu deiner Sonne: Was du fühlst und was du willst, ziehen in verschiedene Richtungen. Such die Mitte.
+447	Der Mond kehrt an seine Geburtsposition zurück: Die Gefühle liegen blank. Gönn dir etwas Gutes.
+448	Freundliche Gefühlslage: ein guter Tag, um dich bei einem lieben Menschen zu melden.
+449	Deine Gefühle sind aufgewühlter als sonst. Atme durch, bevor du antwortest.
+450	Du bist mit dir im Reinen. Ein guter Moment, um dich auszuruhen und für dich zu sorgen.
+451	Was du brauchst, kollidiert mit dem, was man von dir verlangt. Setz liebevoll Grenzen.
+452	Der Mond kreuzt deinen Aszendenten: Heute sieht man dir alles an. Deine Präsenz bleibt nicht unbemerkt.
+453	Du machst leicht einen guten Eindruck: ideal für Vorstellungsgespräche oder Dates.
+454	Vielleicht fühlst du dich beobachtet oder beurteilt. So schlimm ist es nicht.
+455	Du bewegst dich natürlich und charmant. Die anderen nehmen dich gut auf.
+456	Der Fokus liegt auf deinen Beziehungen: Hör zu, was der andere braucht.
+475	Der Narr
+476	Aufbruch · Freiheit · Sprung ins Ungewisse
+477	Etwas Neues ruft dich. Vertrau dem Weg, auch wenn du das Ende nicht siehst.
+478	Halt kurz inne: Eile könnte dich einen falschen Schritt machen lassen.
+479	Der Magier
+480	Wille · Talent · Handeln
+481	Du hast alles, was du brauchst. Zeit, von der Idee zur Tat zu kommen.
+482	Prüfe, ob du deine Energie auf zu viele Baustellen verteilst.
+483	Die Hohepriesterin
+484	Intuition · Geheimnis · Stille
+485	Die Antwort liegt in dir. Hör mehr zu und rede weniger.
+486	Du ignorierst ein Bauchgefühl. Schenk ihm Aufmerksamkeit.
+487	Die Herrscherin
+488	Fülle · Kreativität · Fürsorge
+489	Eine fruchtbare Zeit: Was du jetzt pflegst, wächst kräftig.
+490	Vergiss nicht, für dich zu sorgen, während du für andere sorgst.
+491	Struktur · Autorität · Stabilität
+492	Schaff Ordnung und setz klare Grenzen. Disziplin schützt dich.
+493	Vorsicht vor Starrheit: Nicht alles lässt sich mit Gewalt kontrollieren.
+494	Der Hierophant
+495	Tradition · Führung · Lernen
+496	Ein erfahrener Rat oder eine Tradition gibt dir den Schlüssel.
+497	Trau dich, Regeln zu hinterfragen, die nicht mehr zu dir passen.
+498	Liebe · Wahl · Harmonie
+499	Eine wichtige Herzensentscheidung. Wähle, was dich ausmacht.
+500	In einer Beziehung gibt es Zweifel oder ein Ungleichgewicht. Sprich ehrlich.
+501	Sieg · Entschlossenheit · Fortschritt
+502	Geh entschlossen voran: Du hast das Steuer in der Hand.
+503	Kräfte ziehen in entgegengesetzte Richtungen. Konzentrier dich auf ein Ziel.
+504	Mut · Geduld · innere Stärke
+505	Deine Stärke liegt in der Ruhe. Sanftheit erreicht mehr als Druck.
+506	Unsicherheiten wiegen heute schwer. Denk daran, was du schon alles geschafft hast.
+507	Innenschau · Suche · Pause
+508	Zieh dich ein wenig vom Lärm zurück. Klarheit kommt in der Stille.
+509	Dich zu sehr zurückzuziehen, hilft nicht. Wende dich an jemanden, dem du vertraust.
+510	Das Rad des Schicksals
+511	Zyklen · Wandel · Schicksal
+512	Das Glück dreht sich zu deinen Gunsten. Nutze die Welle.
+513	Ein vorübergehender Rückschlag. Was sinkt, steigt wieder.
+514	Ausgleich · Wahrheit · Ursache und Wirkung
+515	Die Dinge fallen an ihren Platz. Handle ehrlich.
+516	Etwas ist nicht fair. Prüfe die Fakten, bevor du urteilst.
+517	Der Gehängte
+518	Pause · neue Perspektive · Hingabe
+519	Betrachte die Lage aus einem anderen Blickwinkel; das Warten hat einen Sinn.
+520	Du steckst fest, weil du nicht loslassen willst. Geh den Schritt.
+521	Wandlung · Ende · Neubeginn
+522	Etwas endet, damit etwas Besseres beginnen kann. Lass ohne Angst los.
+523	Du wehrst dich gegen eine unvermeidliche Veränderung. Begleite sie, statt sie zu bremsen.
+524	Ausgleich · Maß · Heilung
+525	Finde die Mitte. Geduld wird belohnt.
+526	Übermaß oder Eile bringen deine Energie durcheinander. Kehr zu deiner Mitte zurück.
+527	Begierde · Abhängigkeit · Versuchung
+528	Erkenne, was dich bindet. Sich dessen bewusst zu sein, ist der erste Schritt zur Befreiung.
+529	Du sprengst gerade eine Kette. Mach weiter so.
+530	Der Turm
+531	Plötzlicher Wandel · Offenbarung · Befreiung
+532	Etwas wird erschüttert, um dir die Wahrheit zu zeigen. Was fällt, war nicht stabil.
+533	Du hast eine Krise abgewendet, aber prüfe besser das Fundament.
+534	Hoffnung · Inspiration · Ruhe
+535	Der Glaube an dich kehrt zurück. Ein Tag, um groß zu träumen.
+536	Dir fehlt etwas Zuversicht. Kleine Gesten bringen sie zurück.
+537	Intuition · Träume · Ungewissheit
+538	Nicht alles ist, wie es scheint. Lass dich von deiner Intuition leiten.
+539	Die Verwirrung beginnt sich zu lichten. Bald siehst du klar.
+540	Die Sonne
+541	Freude · Erfolg · Lebenskraft
+542	Ein strahlender Tag: Erfolg, Freude und positive Energie.
+543	Die Freude ist da, auch wenn sie heute schwer zu sehen ist. Geh sie suchen.
+544	Das Gericht
+545	Erwachen · Erneuerung · Ruf
+546	Zeit für eine Entscheidung, die dich erneuert. Hör auf deinen inneren Ruf.
+547	Du gehst hart mit dir ins Gericht. Gib dir eine zweite Chance.
+548	Die Welt
+549	Erfüllung · Erfolg · Abschluss eines Zyklus
+550	Du schließt einen Abschnitt erfolgreich ab. Feiere, was du erreicht hast.
+551	Dir fehlt noch ein letzter Schritt, um den Zyklus abzuschließen. Bring Offenes zu Ende.
+552	Heute
+553	Vergangenheit
+554	Gegenwart
+555	Zukunft
+556	Ja
+557	Nein
+558	Vielleicht
+559	Die Karten geben dir grünes Licht. Nur zu, voller Zuversicht.
+560	Jetzt ist nicht der richtige Moment. Warte oder such einen anderen Weg.
+561	Die Antwort steht noch nicht fest: Sie hängt davon ab, was du tust.
+562	Luft
+563	Kardinal
+564	Fix
+565	Beweglich
+566	Widder
+567	Mutig
+568	Direkt
+569	Begeisterungsfähig
+570	Ungeduldig
+571	Impulsiv
+572	Der Pionier des Tierkreises. Startet Projekte mit ansteckender Energie und wartet nicht auf Erlaubnis.
+573	Stier
+574	Beständig
+575	Treu
+576	Sinnlich
+577	Stur
+578	Veränderungsscheu
+579	Genießt das Greifbare und baut langfristig. Wenn er sich festlegt, lässt er nicht mehr los.
+580	Zwillinge
+581	Neugierig
+582	Kommunikativ
+583	Geistreich
+584	Zerstreut
+585	Rastlos
+586	Schneller Kopf und glänzender Gesprächspartner. Braucht Abwechslung und Anregung, um sich lebendig zu fühlen.
+587	Krebs
+588	Mond
+589	Fürsorglich
+590	Intuitiv
+591	Einfühlsam
+592	Empfindlich
+593	Launisch
+594	Kümmert sich um die Seinen wie kein anderer. Seine emotionale Intuition ist sein großer Kompass.
+595	Löwe
+596	Sonne
+597	Großzügig
+598	Kreativ
+599	Charismatisch
+600	Stolz
+601	Braucht Anerkennung
+602	Strahlt aus eigener Kraft und ermutigt andere zu strahlen. Großes Herz und Sinn für die große Bühne.
+603	Jungfrau
+604	Analytisch
+605	Hilfsbereit
+606	Detailverliebt
+607	Selbstkritisch
+608	Kritisch
+609	Macht aus Chaos Ordnung. Hilft praktisch und will sich immer verbessern.
+610	Waage
+611	Diplomatisch
+612	Gerecht
+613	Gesellig
+614	Unentschlossen
+615	Konfliktscheu
+616	Sucht Harmonie und Schönheit in allem. Ein geborener Vermittler mit großem Sinn für Ästhetik.
+617	Skorpion
+618	Pluto
+619	Intensiv
+620	Scharfsinnig
+621	Zurückhaltend
+622	Eifersüchtig
+623	Geht den Dingen immer auf den Grund. Seine emotionale Intensität verwandelt alles, was er berührt.
+624	Schütze
+625	Jupiter
+626	Optimistisch
+627	Abenteuerlustig
+628	Ehrlich
+629	Unbeständig
+630	Wenig diplomatisch
+631	Entdecker und Philosoph. Braucht weite Horizonte und Freiheit, um zu wachsen.
+632	Steinbock
+633	Saturn
+634	Ehrgeizig
+635	Diszipliniert
+636	Verantwortungsvoll
+637	Starr
+638	Pessimistisch
+639	Erklimmt den Berg Schritt für Schritt. Geduldig und strategisch, denkt immer langfristig.
+640	Wassermann
+641	Uranus
+642	Originell
+643	Unabhängig
+644	Menschenfreundlich
+645	Distanziert
+646	Unberechenbar
+647	Denkt an die Zukunft und an die Gemeinschaft. Bricht mit Konventionen, ohne sich zu entschuldigen.
+648	Fische
+649	Neptun
+650	Mitfühlend
+651	Fantasievoll
+652	Sensibel
+653	Ausweichend
+654	Beeinflussbar
+655	Träumer und Künstler. Erlebt die Welt mit einer Sensibilität, die nur wenige verstehen.
+656	die Sonne
+657	der Mond
+658	d. MMM
+659	Tageshoroskop
+660	Deine Vorhersage für jeden Tag
+661	{0} Heute: {1}
+662	{0} {1}, dein Tag als {2}
+664	Morgen kommen Werbung und Limits zurück. Behalte Prognosen, günstige Tage und 3 Fragen pro Tag.
+665	Wird geprüft…
+666	Keine Verbindung. Versuch es noch einmal.
+667	Ungültiger Code.
+668	Premium für {0} Tage aktiviert!
+669	Entdecken
+670	Mein Horoskop
+671	Partner
+672	Profil
+673	Werbung
+674	{0} Tage in Folge!
+675	Deine Beständigkeit wird belohnt: Heute hast du Signo Premium gratis, alles freigeschaltet und ohne Werbung. Komm in 7 Tagen für die nächste Belohnung wieder.
+677	Super!
+678	Was muss ich über die Liebe wissen?
+679	Ist jetzt ein guter Zeitpunkt, den Job zu wechseln?
+680	Wie finde ich mehr inneren Frieden?
+681	Was bringt mir dieser Monat?
+682	Frag die Sterne
+683	Was möchtest du wissen?
+684	Schreib deine Frage: Wir ziehen drei Karten und deuten sie zusammen mit deinem Zeichen.
+685	Deine Frage…
+686	 (umgekehrt)
+688	Du hast jede Woche 1 kostenlose Frage.
+689	Du hast heute noch 1 Frage.
+690	Du hast heute noch {0} Fragen.
+691	Du hast deine {0} Fragen für heute verbraucht
+692	Du hast deine Frage dieser Woche schon gestellt
+693	Komm morgen wieder: Auch die Sterne ruhen sich aus.
+694	Die nächste kommt in ein paar Tagen. Mit Premium hast du {0} Fragen pro Tag: Tippe, um es dir anzusehen.
+695	Die Karten werden gelesen…
+696	Die Antwort
+697	Rat
+698	Diese Antwort melden
+699	Frage: {0}\n\nAntwort: {1}\n\nGrund: 
+700	Wir konnten gerade keine Antwort abrufen.
+701	Prüfe deine Verbindung und versuch es erneut. Es wurde keine Frage verbraucht.
+702	Mein Horoskop berechnen
+703	Optional · für deinen Aszendenten
+704	Dein Geburtshoroskop
+705	Wann und wo wurdest du geboren?
+706	Mit Uhrzeit und Ort berechnen wir deinen Aszendenten und dein vollständiges Horoskop.
+707	Geburtszeit
+708	Uhrzeit wählen
+709	Sie steht in deiner Geburtsurkunde.
+710	Geburtsort
+711	Suche deine Stadt
+712	Wir finden diese Stadt nicht. Wähle die nächstgelegene: Für den Aszendenten reicht die Region.
+713	Wähle Uhrzeit und Stadt
+714	Uhrzeit fehlt
+715	Stadt fehlt
+716	Ich kenne meine Uhrzeit nicht, ohne weiter
+717	Aszendent
+718	Hinzufügen
+719	Vervollständige dein Horoskop
+720	Füge Geburtszeit und Geburtsort hinzu, um deinen Aszendenten zu berechnen und die Position deines Mondes zu verfeinern.
+721	Dein Aszendent in {0}
+722	Wie andere dich sehen
+723	Dein Mond in {0}
+724	Deine Gefühlswelt
+725	Deine Sonne in {0}
+726	Dein Wesen
+727	Mehr über dich
+728	Lebenszahl · {0}
+729	Deine Zahl für heute
+730	{1}-{0}
+731	Du bist vor dem chinesischen Neujahr {0} ({1}. {2}) geboren, deshalb ist dein chinesisches Jahr {3}.
+732	Chinesisches Jahr {0}, das am {1}. {2} begann.
+740	Deutung deines Horoskops · Premium
+741	Deine Sonne drängt dich zu strahlen, während dein Mond nach Geborgenheit verlangt. Diese Spannung ist deine größte Stärke, wenn du lernst…
+742	Eine persönliche Deutung, wie Sonne, Mond und Aszendent bei dir zusammenspielen: Liebe, Berufung und deine größte Aufgabe.
+746	Deutung deines Horoskops
+747	Alles über {0} ›
+748	MMMM yyyy
+749	Günstige Tage
+750	Dein Monat, Tag für Tag
+751	Berechnet mit den echten Transiten des Mondes über dein Horoskop.
+752	Tag {0}
+753	Ruhiger Tag
+754	Der Mond bildet keine starken Aspekte zu deinem Horoskop: Geh in deinem Tempo voran.
+755	Dein ganzer Monat
+756	Mit Premium siehst du den kompletten Kalender für diesen und die nächsten Monate.
+758	EEE, d.
+759	Deine nächsten 7 Tage
+760	Du
+761	Kompatibilität
+762	Partner, Freunde oder Familie: Sieh, wie ihr zusammenpasst.
+763	Kompatibilität
+764	Andere Person
+765	♡ Leidenschaft
+766	✆ Kommunikation
+767	⚓ Vertrauen
+769	Paar-Analyse
+770	Eure Paar-Analyse wird erstellt…
+771	Paar-Analyse · Premium
+772	Chemie, Kommunikation und wo es kracht
+773	Eine vollständige Analyse von {0} und {1}, mit Tipps, damit es klappt.
+774	Freischalten ›
+775	{0} entfernen?
+776	Entfernen
+777	Abbrechen
+778	Zeichen ändern
+779	Ändern
+780	Top
+781	Herausforderung
+782	Mit wem {0} harmoniert
+783	Herausforderung {0} %
+784	Wähle ein Zeichen
+785	Deine Menschen
+786	Premium
+787	Person hinzufügen
+788	Name
+789	Weiter
+790	Geburtsdatum von {0}
+791	Speichern
+792	Tag
+793	Stunde
+794	Minuten
+795	OK
+796	EEE
+797	Astro-Kalender
+798	Was am Himmel bevorsteht
+799	Monde, Saisons und rückläufige Planeten der nächsten 3 Monate.
+800	Morgen
+801	In {0} Tagen
+802	Speziell für {0}
+803	d. MMMM
+804	Alle Werkzeuge von Signo, nur einen Tipp entfernt.
+805	Der Himmel heute
+806	Heute: {0} · {1} % beleuchtet
+807	Orakel
+808	Antworten sofort
+809	Tarot
+810	Deine Tageskarte
+811	Ja oder Nein?
+812	Sofort
+813	Frage
+814	An die Sterne
+815	1 gratis pro Woche
+816	Planen
+817	Prognose
+818	Deine Woche, dein Monat und dein Jahr
+819	Deine Woche · Monat und Jahr mit Premium
+820	Die besten Tage für Liebe, Arbeit und Entscheidungen
+821	Neumonde, Vollmonde und Rückläufigkeiten
+822	Mondkalender
+823	Jede Phase des Monats und was du darin tun kannst
+824	Lerne dich kennen
+825	Mondtagebuch
+827	Die 12 Zeichen
+828	Eigenschaften, Liebe, Arbeit und Glücksbringer jedes Zeichens
+829	Astrologie lernen
+830	Zeichen, Planeten und Häuser einfach erklärt
+831	Alles mit Premium freischalten
+832	Jahresprognose, unbegrenzte Fragen und keine Werbung
+833	Heute am Himmel
+834	Morgen am Himmel
+835	Prognose · {0}
+836	Was auf dich zukommt
+837	Die Sterne werden befragt…
+838	Wir konnten deine Prognose nicht laden.
+839	Prüfe deine Verbindung und versuch es gleich noch einmal.
+840	Liebe
+841	Arbeit und Geld
+842	Deine besten Tage
+843	Eine Zeit zum Strahlen
+844	Diese Woche bewegt sich die Energie beruflich zu deinen Gunsten, auch wenn dein Herz nach Ruhe 
+845	und ehrlichen Gesprächen verlangt. Mitte der Woche kommt eine Nachricht, die deine Pläne ändert.
+846	Wochen- und Monatsprognose
+847	Liebe, Arbeit, Wohlbefinden und deine besten Tage, jede Woche und jeden Monat neu geschrieben für {0}.
+848	Ratgeber
+849	Alles, was du in Signo siehst, in zwei Minuten erklärt.
+850	Erklärung ansehen
+851	Mehr Informationen
+852	Sehr schlecht
+853	Schlecht
+854	Normal
+855	Gut
+856	Super
+857	EEEE, d. MMMM
+858	Wie fühlst du dich heute?
+859	Schreib auf, was du dir von heute merken willst, einen Vorsatz oder etwas, wofür du dankbar bist…
+860	Gespeichert ✓
+861	Deine vorherigen Tage
+862	Deine Stimmung und der Mond{0}
+863	 · Premium
+864	Schreib an mindestens 5 Tagen in verschiedenen Mondphasen, um dein Muster zu sehen.
+866	Der Mond diesen Monat
+867	Mond in {0} {1} · {2} %
+868	Wichtige Phasen des Monats
+869	Weiter
+870	Zurück
+871	{0} von 3
+872	Signo
+873	Dein Tageshoroskop, in deiner Sprache\nund für dich gemacht.
+874	Mein Zeichen entdecken
+875	Wie heißt du?
+876	Wir verwenden ihn, um deine Deutungen zu personalisieren.
+877	Dein Name
+878	Nur dein Vorname; du kannst ihn später ändern.
+879	Wann bist du geboren?
+880	Wann bist du geboren, {0}?
+881	Scrolle Tag, Monat und Jahr. Mit deinem Datum berechnen wir dein Zeichen.
+882	☽ Mond in {0}
+883	↑ Asz. {0}
+884	Mein Horoskop für heute ansehen
+885	{0}, du bist
+886	Jährlich
+887	Monatlich
+888	 / Jahr
+889	 / Monat
+890	Nur {0} im Monat
+891	Bester Preis
+892	Volle Flexibilität
+893	Spare {0} %
+894	Persönliches Tageshoroskop
+895	Geburtshoroskop, Mond und Tages-Tarot
+896	1 pro Woche
+897	3 pro Tag
+898	Wochenprognose
+899	Monats- und Jahresprognose
+900	7 Tage
+901	Ganzer Monat
+902	Astro-Kalender und Ja-Nein-Tarot
+903	+ dein Mondmuster
+904	Vollständige Deutung deines Horoskops
+905	Vollständige Paar-Analyse
+906	Legung mit drei Karten
+907	Mit Werbung
+908	Gespeicherte Personen
+909	Unbegrenzt
+911	Keine Werbung
+912	Signo Premium
+913	Du hast bereits Premium
+914	Der ganze Himmel,\nnur für dich
+916	Du hast noch {0} {1} mit allem freigeschaltet. Abonniere, um es nicht zu verlieren.
+917	Tag
+918	Tage
+919	Gratis
+920	Danke, dass du Signo unterstützt. Du kannst dein Abo in Google Play verwalten.
+921	Die Abos sind gerade nicht verfügbar
+922	Versuch es in ein paar Minuten noch einmal.
+923	Prüfe, ob Google Play aktuell ist und du online bist.
+924	{0} Tage gratis testen
+925	Gratis während des Tests, danach {0}. 
+926	Verlängert sich automatisch. Jederzeit in Google Play kündbar.
+927	Käufe wiederherstellen
+928	d. MMM yyyy
+929	✦ Premium
+930	Geburt
+931	Alter
+932	{0} Jahre
+933	Rekord
+934	✦ Signo Premium
+936	Ansehen ›
+937	Benachrichtigungen
+938	Deine Vorhersage und die wichtigen Monde
+939	Dein Horoskop
+940	Geburtsdaten
+941	Füge Uhrzeit und Ort für deinen Aszendenten hinzu
+942	Meine Daten ändern
+943	Name und Geburtsdatum
+944	Mehr
+945	Astrologie-Ratgeber
+946	Widget hinzufügen
+947	Dein Horoskop auf dem Startbildschirm
+948	Premium verwalten
+949	Ich habe einen Code
+950	Datenschutz und Werbung
+951	Datenschutzerklärung
+952	Premium-Modus (nur Debug)
+953	Halte den Startbildschirm gedrückt → Widgets → Signo, und zieh es, wohin du willst.
+954	Signo ist eine Unterhaltungs-App.
+955	Code einlösen
+956	Code
+957	Schließen
+958	Einlösen
+959	Deine Daten ändern?
+960	Du gibst deinen Namen und dein Geburtsdatum erneut ein.
+961	Deine Erfolge
+962	{0} von {1} erreicht
+963	App-Design
+964	Wähle deinen Himmel
+965	Mehr Himmel mit Premium
+966	, Premium
+967	Story
+968	Beitrag
+969	Quadrat
+970	Nacht
+971	Farbe
+972	Polarlicht
+973	Bild in deiner Galerie gespeichert ✓
+974	Das Bild konnte nicht gespeichert werden
+975	Wird vorbereitet…
+977	Teilen
+978	✦ Signo · dein Tageshoroskop
+979	Der Tag von {0}
+980	Arbeit
+981	Gesundheit
+982	DEIN GLÜCK
+983	Zahl {0} · {1} · {2} {3}
+984	RAT
+985	KOMPATIBILITÄT
+987	Der Tierkreis
+988	Dein Zeichen
+989	Element
+990	Qualität
+991	Herrscher
+992	In Liebe und Beruf
+993	♡ Liebe
+994	✧ Arbeit
+995	Glücksbringer für {0}
+996	Stein
+997	Tarotkarte
+998	Körperteil
+999	Heute für {0}
+1000	Beste Partner
+1002	Atme durch, denk an deinen Tag und tippe auf die Karte.
+1003	Vergangenheit, Gegenwart und Zukunft
+1005	▶ Werbung ansehen und heute freischalten
+1006	Werbung wird geladen…
+1008	UMGEKEHRT
+1009	Denk in Ruhe an deine Frage und tippe auf die Karte.
+1010	Noch eine Frage stellen
+1011	Quarz
+1012	Gold
+1013	Ozean
+1014	EEEE, d. MMMM
+1015	Gestern
+1019	Deine Menschen heute
+1020	Guten Morgen
+1021	Guten Tag
+1022	Guten Abend
+1023	In der Story teilen
+1024	Mein Horoskop teilen
+1025	↑ Hinzufügen
+1027	Testen ›
+1028	Deine Premium-Woche gratis
+1029	Heute ist der letzte Tag: Genieß alles ohne Werbung.
+1030	Du hast noch {0} Tage mit allem freigeschaltet und ohne Werbung.
+1031	Die Sterne werden gelesen…
+1032	Dein Horoskop jeden Morgen
+1033	Wir benachrichtigen dich mit deiner Vorhersage, Vollmonden, Neumonden und Rückläufigkeiten.
+1034	Aktivieren
+1035	Jetzt nicht
+1036	Deine Schlüssel für heute
+1037	Affirmation
+1038	Sprich sie morgens laut aus.
+1039	Tun und lassen
+1040	Dein Glück
+1041	Zahl
+1042	Partner: {0} {1}
+1044	Mond in {0} {1}
+1045	Der Mond berührt heute keine Schlüsselpunkte deines Horoskops: ein ruhiger Tag, um in deinem Tempo voranzukommen.
+1046	{0} {1} rückläufig bis {2}.{3}.
+1047	{0} {1} wird in {2} Tagen rückläufig
+1048	↑ Aszendent in {0}
+1049	Mehr lesen ›
+1050	Mondphase
+1051	{0} % beleuchtet
+1052	Öffne Signo, um dein Horoskop zu sehen
+1053	Sprache
+1054	Kostenloses Konto simulieren (nur Debug)
+1055	Deine Woche in Karten
+1056	Städtedaten: GeoNames (CC BY 4.0)
+1058	↓ Umgekehrt
+1059	↑ Aufrecht
+1060	Umgekehrt
+1061	Ihre Botschaft
+1062	Wenn sie aufrecht läge
+1063	Wenn sie umgekehrt läge
+1064	Du kannst diesen Schritt überspringen und es später im Profil ergänzen.
+1065	Dein Ritual für heute
+1066	Lies dein Horoskop
+1067	Decke deine Karte auf
+1068	Schreib in dein Tagebuch
+1069	Ritual geschafft. Bis morgen!
+1070	Die Übereinstimmung ist der Durchschnitt aus Leidenschaft, Kommunikation und Vertrauen.
+1071	Tippe, um in über 30.000 Städten weltweit zu suchen.
+1072	Wie sollen wir dich ansprechen?
+1073	Bitte wähle einen anderen Namen.
+1074	Frau
+1075	Mann
+1076	Nicht-binär
+1077	Keine Angabe
+1078	Wir schreiben deine persönliche Deutung. Das kann ein paar Sekunden dauern…
+1079	Der Server braucht länger als sonst. Versuch es gleich noch einmal.
+1080	Erneut versuchen
+1081	Zuneigung
+1082	{0} schickt dir Zuneigung
+1083	Glück
+1084	{0} wünscht dir Glück
+1085	Ruhe
+1086	{0} schickt dir Ruhe
+1087	Energie
+1088	{0} schickt dir Energie
+1089	Umarmung
+1090	{0} schickt dir eine Umarmung
+1091	Ein perfekter Tag für euch
+1092	Heute stimmt es zwischen euch
+1093	Ein Tag für kleine Anpassungen
+1094	Heute versteht ihr euch schwerer
+1095	Mit dem Mond in {0} will man sich bewegen: Schlagt etwas Aktives vor.
+1096	Mit dem Mond in {0} wirkt das Einfache: ein Essen oder ein Spaziergang zu zweit.
+1097	Mit dem Mond in {0} bringt Reden euch näher: Ein Anruf ist mehr wert als zehn Nachrichten.
+1098	Mit dem Mond in {0} heißt es zuhören: Frag, wie es wirklich geht.
+1099	Freunde
+1100	Vibes und Karten von deinen Freunden
+1101	Angemeldet
+1102	Anmeldung fehlgeschlagen. Versuch es noch einmal.
+1103	Abgemeldet
+1104	Konto gelöscht
+1105	{0} ist jetzt in deinen Freunden
+1106	Diesen Code gibt es nicht oder er ist abgelaufen.
+1107	Das ist dein eigener Code.
+1108	{0} an {1} geschickt
+1109	Senden fehlgeschlagen. Versuch es noch einmal.
+1110	Deine Tageskarte ist unterwegs zu {0}
+1111	Freunde auf Signo
+1112	Eure Verbindung, jeden Tag
+1113	Melde dich mit Google an, um Freunde hinzuzufügen, zu sehen, wie ihr euch jeden Tag versteht, und euch Vibes und Tarotkarten zu schicken.
+1114	Mit Google anmelden
+1115	Deine Freunde
+1116	Neue Nachricht
+1117	Einladen
+1118	Heute mit {0}
+1119	Mond in {0}
+1120	Aszendent {0}
+1121	Schick einen Vibe
+1123	Für dich
+1124	{0} schickt dir die Tageskarte: {1}
+1125	{0} (umgekehrt)
+1126	jetzt
+1127	vor {0} Min.
+1128	vor {0} Std.
+1129	vor {0} T.
+1130	Lade einen Freund ein
+1131	Teile deinen Link. Sobald er geöffnet wird, seht ihr euch unter Partner.
+1132	Meinen Link teilen
+1133	Sieh dir unsere tägliche Verbindung auf Signo an: {0}
+1134	Hast du einen Code bekommen?
+1135	Freundschaftseinladung
+1136	Die Person mit dem Code {0} als Freund hinzufügen?
+1137	Melde dich mit Google an, um die Einladung {0} anzunehmen.
+1138	{0} aus deinen Freunden entfernen?
+1139	Ich habe ein Konto · Mit Google anmelden
+1141	Melde dich mit Google an und nutze eine Woche lang alles, ohne zu zahlen und ohne Karte.
+1142	Mit Google starten
+1143	Konto
+1144	Google-Konto verbunden
+1145	Dein Profil und deine Freunde sind gespeichert
+1146	Abmelden
+1147	Konto löschen
+1148	Löscht dein Konto, deine Freunde und Nachrichten
+1149	Profil sichern, Freunde hinzufügen und Premium 7 Tage gratis testen
+1150	Dein Konto löschen?
+1151	Dein gespeichertes Profil, deine Freunde und die Nachrichten werden von unserem Server gelöscht. Auf diesem Handy bleiben deine Daten.
+1152	Löschen
+1153	{0} hat dir die Tageskarte geschickt
+1154	Unter Partner öffnen
+1155	Premium 7 Tage gratis testen
+1156	Mit Google anmelden: ohne Zahlung, ohne Karte.
+1159	Einladungscode
+1161	Seht eure tägliche Verbindung und schickt euch Vibes.
+1162	Dein Horoskop, ohne die App zu öffnen
+1163	Füge das Widget deinem Startbildschirm hinzu.
+1164	Widget hinzufügen
+1165	Für immer
+1166	{0} · Einmalzahlung
+1167	Kein Abo: einmal zahlen, für immer behalten
+1168	Eine einzige Zahlung. Keine Verlängerung, keine weiteren Kosten.
+1169	Eine neue Version von Signo ist bereit
+1170	Später
+1171	Neu starten
+1172	Aktualisiere Signo, um weiterzumachen
+1173	Diese Version funktioniert nicht mehr. Lade die neue bei Google Play; deine Daten bleiben erhalten.
+1174	Aktualisieren
+1175	Deine Premium-Woche endet heute
+1177	Fragen
+1178	Mein ganzes Horoskop lesen
+1179	Mit Premium freischalten
+1180	Meine Tageskarte schicken
+1181	Notiere, wie es dir geht, und sieh, wie der Mond dich beeinflusst
+1182	Sieh, in welcher Mondphase es dir am besten geht
+1183	Dein Datum bleibt auf deinem Handy. Kein Konto nötig.
+1184	Du bist in deiner Gratiswoche
+1185	Mein Horoskop für heute, in Signo: {0}
+1186	Eine Karte, die dich heute begleitet.
+1188	Tippe auf die Karte, um sie umzudrehen
+1189	Glücksmoment: {0}:00–{1}:00
+1190	Drei Karten: was du hinter dir lässt, was du gerade erlebst und was kommt.
+1191	Schreib auf, was du diesen Monat anfangen willst, auch wenn es klein ist.
+1192	Ein guter Tag für ein erstes Mal: ein Kurs, ein Anruf, eine Idee.
+1193	Was du jetzt beginnst, kommt in Schwung: Schieb es nicht auf.
+1194	Bitte um Hilfe oder Infos: Heute bekommst du sie leicht.
+1195	Wenn etwas hakt, ändere das Wie, nicht das Was.
+1196	Ein bisschen mehr Einsatz heute macht später viel aus.
+1197	Prüf und verbessere, bevor du zeigst, woran du arbeitest.
+1198	Geduld: Was du gesät hast, ist fast so weit.
+1199	Alles wirkt klarer und fühlt sich stärker an. Atme durch, bevor du reagierst.
+1200	Eine gute Nacht, um rauszugehen, in den Himmel zu schauen oder deine Leute zu treffen.
+1201	Gib einen Gefallen zurück oder erzähl jemandem, was dir geholfen hat.
+1202	Lass den Monat Revue passieren: Was lief gut, was würdest du nicht wiederholen?
+1203	Schließ Offenes ab, bevor du Neues anfängst.
+1204	Ein guter Tag, um Nein zu sagen zu dem, was zu viel ist.
+1205	Mach langsamer: mehr schlafen, weniger von dir verlangen.
+1206	Putzen, ausmisten, Platz schaffen: Mach Raum für das, was kommt.
+1207	Einen ganzen Monat ohne Pause. Dafür schenken wir dir eine Woche Signo Premium, alles freigeschaltet und ohne Werbung.
+1208	Starke Serie. Alle 7 Tage am Stück gibt es eine Belohnung, nach 30 Tagen eine ganze Woche.
+1209	Tippe auf einen Planeten oder ein Zeichen im Rad
+1210	Heutigen Himmel ausblenden
+1211	Heutigen Himmel zeigen
+1212	Heute steht die Sonne in {0} und der Mond in {1}. Die blauen Punkte zeigen, wo sie gerade in deinem Horoskop stehen.
+1213	Zum Kalender hinzufügen
+1214	Auf diesem Handy ist keine Kalender-App
+1215	Serien-Belohnungen ansehen
+1216	{0} Tage am Stück
+1217	Morgen bekommst du eine Woche Premium.
+1218	Noch {0} Tage bis zu einer Woche Premium.
+1219	Morgen bekommst du einen Tag Premium.
+1220	Noch {0} Tage bis zu einem Tag Premium.
+1221	Alle 7 Tage am Stück: ein Tag Premium gratis.
+1222	Nach 30 Tagen: eine ganze Woche Premium.
+1223	Öffne Signo einfach einmal am Tag. Lässt du einen Tag aus, beginnt die Serie von vorn.
+1224	Verstanden
+1225	Melde dich an, um Freunde hinzuzufügen, eure tägliche Verbindung zu sehen und euch Vibes und Tarotkarten zu schicken.
+1226	Anmelden
+1227	Melde dich an, um die Einladung {0} anzunehmen.
+1228	Speichere dein Profil und füge Freunde hinzu. Die App funktioniert auch ohne Konto.
+1229	Mit Apple fortfahren
+1230	Mit Google fortfahren
+1231	Ich habe ein Konto · Anmelden
+1232	Melde dich an und nutze eine Woche lang alles, ohne zu zahlen oder eine Karte anzugeben.
+1233	Kostenlos starten
+1234	Danke, dass du Signo unterstützt. Dein Abo verwaltest du in den Einstellungen unter deinem Apple Account, Abonnements.
+1235	Prüfe deine Verbindung und ob Käufe auf diesem iPhone erlaubt sind.
+1236	Verlängert sich automatisch, wenn du nicht mindestens 24 Stunden vorher in deinem Apple Account kündigst.
+1237	Nutzungsbedingungen
+1238	Datenschutz
+1239	Konto verbunden
+1240	Halte den Home-Bildschirm gedrückt, tippe oben auf +, suche Signo und füge das Widget hinzu.
+1241	Melde dich an: ohne Zahlung, ohne Karte.
+1242	1 Tag in Folge
+1243	{0} Tage in Folge
+1244	Erster Tag deiner Serie
+1245	🔥 Öffne die App heute und hol dir eine Woche Premium für deine Serie.
+1246	🔥 Öffne die App heute und hol dir einen Tag Premium für deine Serie.
+1247	🔥 {0} Tage in Folge: Öffne die App heute, damit deine Serie bleibt.
+1248	Deine Serie lohnt sich
+1249	Komm jeden Tag: Nach 7 Tagen in Folge bekommst du einen Tag Premium, nach 30 eine ganze Woche.
+1250	Meine Serie
+1251	{0} von {1} Tagen
+1252	Deine Serie von {0} Tagen ist gerissen
+1253	Dein Rekord von {0} Tagen bleibt.
+1254	Heute beginnt eine neue: Komm jeden Tag und schau, wie weit du kommst.
+1255	Heute beginnt eine neue: Nach 7 Tagen in Folge bekommst du wieder einen Tag Premium.
+1256	Neu starten
+1257	Nutze auf allen Handys dieselbe Option, um dasselbe Konto zu haben.
+1258	Mit wem willst du euren Tag sehen?
+1259	Füge jemanden unter Partner hinzu
+1260	Welches Zeichen willst du sehen?
+1261	Partner öffnen
+1262	Deine Tageskarte wartet
+1263	Zahl {0} · {1}
+1264	Mit Premium verfügbar
+1265	Mehr im Widget mit Premium
+1266	Öffne heute die App, sonst ist sie weg
+1267	Mond heute
+1268	Ihr zwei heute
+1269	Halte das Widget gedrückt und wähle jemanden
+1270	Halte das Widget gedrückt und wähle ein Zeichen
+1271	Füge Freunde aus deinen Kontakten, per @Benutzername oder mit deinem QR hinzu: Ihr seht jeden Tag eure Verbindung und könnt euch Vibes und Karten schicken.
+1272	{0} Freundschaftsanfragen
+1273	Anfrage an {0} gesendet
+1274	Prüfe die Nummer
+1275	Zu viele Versuche. Versuch es später.
+1276	SMS konnte nicht gesendet werden. Versuch es erneut.
+1277	Der Code stimmt nicht
+1278	Fertig: Deine Kontakte können dich jetzt finden
+1279	Nummer entfernt
+1280	Freunde hinzufügen
+1281	Finde deine Leute und seht jeden Tag eure Verbindung.
+1282	Möchten mit dir befreundet sein
+1283	Nach @Benutzername suchen
+1284	Noch niemand mit diesem Namen.
+1285	Vielleicht kennst du
+1286	1 gemeinsamer Freund
+1287	{0} gemeinsame Freunde
+1288	Ablehnen
+1289	Gesendet
+1290	Aus deinen Kontakten
+1291	Ohne Erlaubnis können wir nicht in deine Kontakte schauen. Du kannst sie jederzeit geben.
+1292	Sieh, wer in deinen Kontakten schon Signo nutzt, und lade den Rest ein.
+1293	Die Nummern werden verschlüsselt verglichen und deine Kontakte nicht gespeichert.
+1294	In meinen Kontakten suchen
+1295	Noch nutzt keiner deiner Kontakte Signo. Lade sie ein!
+1296	Schon bei Signo
+1297	Lade sie zu Signo ein
+1298	Mehr anzeigen
+1299	Dein QR-Code
+1300	Wenn ihr zusammen seid: einfach mit der Handykamera scannen.
+1301	QR-Code deiner Einladung
+1302	Damit man dich findet
+1303	Dein Benutzername
+1304	Wähle einen, damit man dich sucht
+1305	Wählen
+1306	Deine Nummer
+1307	Hinzugefügt: Wer dich in den Kontakten hat, sieht dich
+1308	Füge sie hinzu, damit deine Kontakte dich finden
+1309	Hi! Komm zu Signo und sieh jeden Tag unsere Verbindung: {0}
+1310	{0} einladen
+1311	Andere Apps
+1312	Damit kann man dich auf Signo suchen. 3 bis 20 Buchstaben, Zahlen, Punkte oder Unterstriche.
+1313	Dieser Name ist vergeben
+1314	Dieser Name geht nicht. Versuch einen anderen.
+1315	Deine Handynummer
+1316	Wir schicken dir eine SMS mit einem Code. Wir speichern nur die verschlüsselte Nummer, damit deine Kontakte dich finden.
+1317	Code senden
+1318	Code eingeben
+1319	Per SMS an {0} gesendet.
+1320	Nummer ändern
+1321	Bestätigen
+1322	Rosenquarz
+1323	Zieht Liebe und Zärtlichkeit an – auch dir selbst gegenüber.
+1324	Trag ihn nah am Herzen oder in der linken Tasche.
+1325	Beruhigt den Geist und schärft deine Intuition.
+1326	Leg ihn auf deinen Nachttisch und berühre ihn vor dem Schlafen.
+1327	Citrin
+1328	Bringt Selbstvertrauen, Freude und Fülle.
+1329	Leg ihn zu deinem Geldbeutel oder auf deinen Schreibtisch.
+1330	Nazar-Auge
+1331	Schützt vor Neid und schlechten Vibes.
+1332	Trag es gut sichtbar: am Handgelenk, an der Tasche oder am Schlüssel.
+1333	Vierblättriges Kleeblatt
+1334	Bringt Glück im Unerwarteten.
+1335	Sag heute Ja zu einem kleinen Vorschlag, auf den du Lust hast.
+1336	Schlüssel
+1337	Öffnet Türen und neue Chancen.
+1338	Nimm einen Schlüssel, den du benutzt, und denk an das, was du öffnen willst.
+1339	Feder
+1340	Hilft dir, loszulassen und die Dinge leicht zu nehmen.
+1341	Bewahre eine Feder auf oder zeichne sie in deinen Kalender.
+1342	Muschel
+1343	Hilft dir, mit deinen Gefühlen im Fluss zu sein.
+1344	Halt sie ans Ohr oder stell dir eine Minute lang das Meer vor.
+1345	Goldmünze
+1346	Ruft Wohlstand und gut eingesetztes Geld herbei.
+1347	Leg eine Münze extra in deinen Geldbeutel und gib sie heute nicht aus.
+1348	Stern
+1349	Führt dich, wenn du nicht weißt, welchen Weg du nehmen sollst.
+1350	Such dir heute Nacht einen Stern und bitte um Klarheit.
+1351	Mondsichel
+1352	Verbindet dich mit deinen Zyklen und deiner Intuition.
+1353	Trag etwas Silbernes oder schau vor dem Schlafen zum Mond.
+1354	Gibt Energie, Lebenskraft und Lust zu strahlen.
+1355	Gönn dir morgens fünf Minuten Sonne.
+1356	Tigerauge
+1357	Gibt Mut, dich zu entscheiden und zu handeln.
+1358	Drück es vor einem wichtigen Gespräch in der Hand.
+1359	Hilft, ehrlich und ruhig zu sprechen.
+1360	Trag etwas Türkises oder hab ihn beim Reden in der Nähe.
+1361	Obsidian
+1362	Schützt dich und hilft dir, Grenzen zu setzen.
+1363	Leg ihn neben die Haustür, wenn du heimkommst.
+1364	Jade
+1365	Bringt Körper und Geist ins Gleichgewicht und stärkt deine Gesundheit.
+1366	Trag sie tagsüber direkt auf der Haut.
+1367	Spirituell
+1368	Zünde eine rosa Kerze an und denk eine Minute an die Liebe, die du dir wünschst.
+1369	Schick jemandem eine liebe Nachricht, ohne etwas zu erwarten.
+1370	Sag einem lieben Menschen, was du an ihm bewunderst.
+1371	Schreib drei Dinge auf, die du den Menschen gibst, die du liebst.
+1372	Lade jemanden auf einen Kaffee oder ein entspanntes Telefonat ein.
+1373	Umarme jemanden, den du liebst, ganz lange.
+1374	Denk vor dem Schlafen an einen schönen Moment mit einem besonderen Menschen.
+1375	Hör ein Lied, das dich an jemanden erinnert, und schick es ihm.
+1376	Such dir eine offene Aufgabe aus und erledige sie vor Mittag.
+1377	Räum fünf Minuten lang deinen Arbeits- oder Lernplatz auf.
+1378	Schreib eine neue Idee auf, auch wenn sie klein wirkt.
+1379	Danke jemandem für etwas Konkretes, das er für dich getan hat.
+1380	Konzentrier dich 25 Minuten am Stück, ohne aufs Handy zu schauen.
+1381	Prüf eine Ausgabe, die du diesen Monat streichen könntest.
+1382	Nimm dir zehn Minuten, um etwas zu lernen, das dich interessiert.
+1383	Schreib vor Feierabend deine drei Prioritäten für morgen auf.
+1384	Trink gleich nach dem Aufstehen ein Glas Wasser.
+1385	Geh fünfzehn Minuten spazieren, ohne Kopfhörer.
+1386	Atme vor dem Essen fünfmal langsam durch.
+1387	Verbring etwas Zeit draußen und achte auf drei schöne Dinge.
+1388	Geh eine halbe Stunde früher ins Bett als gestern.
+1389	Dehn dich fünf Minuten lang.
+1390	Iss heute ein Stück Obst oder Gemüse mehr.
+1391	Lass dein Handy heute Nacht außerhalb des Schlafzimmers.
+1392	Schreib eine Absicht für heute auf und lies sie laut vor.
+1393	Schau heute Abend zum Mond und lass eine Sorge los.
+1394	Schreib drei Dinge auf, für die du heute dankbar bist.
+1395	Trag dein Amulett des Tages als Erinnerung bei dir.
+1396	Frag dich, was du wirklich brauchst, und hör auf die erste Antwort.
+1397	Öffne zehn Minuten die Fenster, um die Energie deines Zuhauses zu erneuern.
+1398	Verzeih einen kleinen Ärger und lass ihn los.
+1399	Gieß eine Pflanze oder kümmere dich achtsam um etwas Lebendiges.
+1400	Du hast {0} blockiert
+1401	Danke. Wir prüfen das, und du wirst {0} nicht mehr sehen.
+1416	Weitere Optionen
+1417	Blockieren
+1418	Melden
+1419	{0} blockieren?
+1420	Ihr seht euch auf Signo nicht mehr und seid keine Freunde mehr, falls ihr es wart.
+1421	Spam oder Werbung
+1422	Unpassender Name oder Verhalten
+1423	Fake-Profil
+1424	Wirkt minderjährig
+1425	Anderer Grund
+1426	{0} melden
+1428	Vorschlag senden
+1429	Sag uns, was du verbessern würdest
+1430	Danke!
+1431	Ist angekommen. Wir lesen jeden Vorschlag, um Signo besser zu machen.
+1432	Was sollen wir verbessern oder hinzufügen? Es ist anonym.
+1433	Schreib deinen Vorschlag
+1434	Wird gesendet …
+1435	Senden
+1436	Challenge des Tages
+1437	✓ Geschafft. Morgen gibt's die nächste!
+1438	✓ Geschafft · schon {0}
+1439	Mach es heute und hak es ab.
+1440	{0} Challenges geschafft
+1441	Erledigt
+1442	Amulett des Tages
+1443	Wir prüfen das, und die Person wird außerdem blockiert.
+1444	App-Stile
+1445	Farbige Himmel im Stil Nacht
+1446	Jahresprognose, günstige Tage, mehr Stile und keine Werbung
+1447	App-Stil
+1448	Ändere das ganze Aussehen von Signo
+1449	Mehr Stile mit Premium
+1450	Azulejo
+1451	Sternwarte
+1452	Papier
+1453	Monats- und Jahresprognose, günstige Tage für den ganzen Monat, 3 Fragen pro Tag, mehr Stile und keine Werbung.
+1454	Dein Konto hat noch keine Daten. Gib deine ein, dann werden sie darin gespeichert.

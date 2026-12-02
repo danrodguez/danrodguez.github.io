@@ -1,0 +1,7 @@
+# Variants for users addressed in the feminine form; same ids as it.txt.
+328	Hai bisogno di sentirti vista e apprezzata. Ti esprimi con calore e generosità, e un gesto di riconoscimento ti cambia la giornata.
+454	Potresti sentirti osservata o giudicata. Non è il caso di preoccuparsi.
+520	Sei ferma perché non vuoi lasciar andare. Fai il passo.
+859	Scrivi ciò che vuoi ricordare di oggi, un'intenzione o qualcosa per cui sei grata…
+879	Quando sei nata?
+880	Quando sei nata, {0}?

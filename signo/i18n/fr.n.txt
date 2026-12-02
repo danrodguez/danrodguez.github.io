@@ -1,0 +1,6 @@
+# Variants for users addressed in the neutral form; same ids as fr.txt.
+328	Tu as besoin qu'on te voie et qu'on t'apprécie. Tu t'exprimes avec chaleur et générosité, et un geste de reconnaissance illumine ta journée.
+454	Tu peux avoir l'impression qu'on t'observe ou qu'on te juge. Ce n'est pas si grave.
+859	Écris ce que tu veux retenir d'aujourd'hui, une intention ou quelque chose pour lequel tu dis merci…
+879	Quelle est ta date de naissance ?
+880	Quelle est ta date de naissance, {0} ?

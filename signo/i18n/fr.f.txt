@@ -1,0 +1,6 @@
+# Variants for users addressed in the feminine form; same ids as fr.txt.
+328	Tu as besoin de te sentir vue et appréciée. Tu t'exprimes avec chaleur et générosité, et un geste de reconnaissance illumine ta journée.
+454	Tu peux te sentir observée ou jugée. Ce n'est pas si grave.
+859	Écris ce que tu veux retenir d'aujourd'hui, une intention ou quelque chose dont tu es reconnaissante…
+879	Quand es-tu née ?
+880	Quand es-tu née, {0} ?

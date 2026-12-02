@@ -1,0 +1,4 @@
+# Variants for users addressed in the neutral form; same ids as es.txt.
+328	Necesitas que te vean y te valoren. Te expresas con calidez y generosidad, y un gesto de reconocimiento te cambia el día.
+454	Puede que sientas que te observan o te juzgan. No es para tanto.
+520	Te has quedado en pausa por no querer soltar. Da el paso.
