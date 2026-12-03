@@ -1,0 +1,16 @@
+{
+  "name": "Caduca: caducidades y garantías",
+  "short_name": "Caduca",
+  "description": "Apunta cuándo caduca la comida, las medicinas, el DNI, una garantía o una suscripción y te avisamos antes.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1B3A2D",
+  "theme_color": "#1B3A2D",
+  "lang": "es",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

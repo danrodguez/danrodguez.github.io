@@ -4,29 +4,86 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Apps de Daniel Rodríguez Páramos</title>
+<meta name="description" content="Apps para Android, iOS y web de Daniel Rodríguez Páramos: Signo, Cumple, Turnos, Caduca, Mascotas e Inventario.">
 <style>
-  body { font-family: -apple-system, system-ui, sans-serif; max-width: 640px; margin: 0 auto; padding: 48px 20px; color: #221B3A; background: #F4F0FF; line-height: 1.6; }
-  h1 { font-size: 2rem; margin-bottom: 4px; }
-  .app { background: #fff; border-radius: 20px; padding: 20px 22px; margin-top: 18px; }
-  .app h2 { margin: 0 0 4px; font-size: 1.25rem; }
-  a { color: #7A5CFA; }
-  .muted { color: #6E6688; }
+  :root { --ink: #1B1D2A; --muted: #626779; --paper: #F5F5F2; --card: #FFFFFF; --line: #E4E4DE; --link: #2F5BD8; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #ECEDF2; --muted: #A3A7B5; --paper: #121318; --card: #1C1E26; --line: #2A2D38; --link: #8DA9FF; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, "Segoe UI", system-ui, sans-serif; color: var(--ink); background: var(--paper); line-height: 1.55; }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 20px 72px; }
+  h1 { font-size: 2.4rem; line-height: 1.1; margin: 0 0 10px; letter-spacing: -0.02em; }
+  .intro { color: var(--muted); margin: 0 0 36px; max-width: 60ch; }
+  .apps { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; }
+  .app { display: grid; grid-template-columns: 64px 1fr; gap: 14px; align-items: start; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 16px; }
+  .app img { width: 64px; height: 64px; border-radius: 15px; }
+  .app h2 { margin: 0; font-size: 1.15rem; }
+  .app p { margin: 2px 0 8px; color: var(--muted); font-size: 0.95rem; }
+  .links { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 0.92rem; }
+  a { color: var(--link); text-decoration: none; }
+  a:hover, a:focus-visible { text-decoration: underline; }
+  a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 4px; }
+  footer { margin-top: 40px; color: var(--muted); font-size: 0.9rem; }
 </style>
 </head>
 <body>
+<main>
 <h1>Apps</h1>
-<p class="muted">Daniel Rodríguez Páramos · Málaga</p>
+<p class="intro">Hechas por Daniel Rodríguez Páramos, desarrollador Android en Málaga. Todas funcionan en Android, iPhone y aquí mismo en el navegador, con el mismo código en Kotlin Multiplatform.</p>
 
-<div class="app">
-  <h2>Cumple</h2>
-  <p>Cumpleaños, avisos e ideas de regalo.</p>
-  <p><a href="cumple/">Abrir la versión web</a> · <a href="cumple/privacidad.html">Política de privacidad</a></p>
+<div class="apps">
+  <section class="app">
+    <img src="signo/icon-192.png" alt="">
+    <div>
+      <h2>Signo</h2>
+      <p>Horóscopo diario, carta astral, tarot y afinidad con tus amigos.</p>
+      <div class="links"><a href="https://play.google.com/store/apps/details?id=com.danielrp.signo">Google Play</a><a href="signo/">Abrir en la web</a></div>
+    </div>
+  </section>
+  <section class="app">
+    <img src="cumple/icon-192.png" alt="">
+    <div>
+      <h2>Cumple</h2>
+      <p>Cumpleaños, avisos a tiempo e ideas de regalo para cada persona.</p>
+      <div class="links"><a href="cumple/">Abrir en la web</a><a href="cumple/privacidad.html">Privacidad</a></div>
+    </div>
+  </section>
+  <section class="app">
+    <img src="turnos/icon-192.png" alt="">
+    <div>
+      <h2>Turnos</h2>
+      <p>Calendario de turnos rotativos, cambios de día, horas y sueldo del mes.</p>
+      <div class="links"><a href="turnos/">Abrir en la web</a><a href="turnos/privacidad.html">Privacidad</a></div>
+    </div>
+  </section>
+  <section class="app">
+    <img src="caduca/icon-192.png" alt="">
+    <div>
+      <h2>Caduca</h2>
+      <p>Caducidades de comida, medicinas y documentos, garantías y suscripciones.</p>
+      <div class="links"><a href="caduca/">Abrir en la web</a><a href="caduca/privacidad.html">Privacidad</a></div>
+    </div>
+  </section>
+  <section class="app">
+    <img src="mascotas/icon-192.png" alt="">
+    <div>
+      <h2>Mascotas</h2>
+      <p>Vacunas, desparasitaciones, veterinario y peso de tus mascotas.</p>
+      <div class="links"><a href="mascotas/">Abrir en la web</a><a href="mascotas/privacidad.html">Privacidad</a></div>
+    </div>
+  </section>
+  <section class="app">
+    <img src="inventario/icon-192.png" alt="">
+    <div>
+      <h2>Inventario</h2>
+      <p>Dónde está cada cosa de casa, lo que prestas y la lista para el seguro.</p>
+      <div class="links"><a href="inventario/">Abrir en la web</a><a href="inventario/privacidad.html">Privacidad</a></div>
+    </div>
+  </section>
 </div>
 
-<div class="app">
-  <h2>Signo</h2>
-  <p>Horóscopo, carta natal y afinidad con amigos.</p>
-  <p><a href="signo/">Abrir la versión web</a></p>
-</div>
+<footer><a href="https://github.com/danrodguez">GitHub</a></footer>
+</main>
 </body>
 </html>

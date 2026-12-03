@@ -1,0 +1,16 @@
+{
+  "name": "Mascotas: calendario de turnos",
+  "short_name": "Mascotas",
+  "description": "Calendario de turnos rotativos: mañana, tarde y noche, cambios de día, horas del mes y avisos antes de cada turno.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#2B2D5C",
+  "theme_color": "#2B2D5C",
+  "lang": "es",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
