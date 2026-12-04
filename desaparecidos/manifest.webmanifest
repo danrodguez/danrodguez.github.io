@@ -1,0 +1,16 @@
+{
+  "name": "Desaparecidos: personas y mascotas que se buscan",
+  "short_name": "Desaparecidos",
+  "description": "Avisos de personas y mascotas desaparecidas cerca de ti: foto, dónde se vio por última vez, contacto y «lo he visto». Los avisos de personas se revisan antes de publicarse.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1B2A3A",
+  "theme_color": "#1B2A3A",
+  "lang": "es",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
