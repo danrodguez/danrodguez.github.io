@@ -1,7 +1,7 @@
 {
-  "name": "Wifi Invitados: tu wifi para invitados con QR",
+  "name": "Cobertura Wifi: dónde llega bien el wifi en tu casa",
   "short_name": "Wifi",
-  "description": "Comparte tu wifi con un código QR que se escanea con la cámara, da pases con hora de fin a cada invitado y recibe un aviso al terminar para cambiar la contraseña.",
+  "description": "Mide la velocidad y la latencia del wifi habitación por habitación, mira dónde llega mal y qué hacer: repetidor, banda de 5 GHz o cambiar el router de sitio.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
