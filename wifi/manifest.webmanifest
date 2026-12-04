@@ -1,0 +1,16 @@
+{
+  "name": "Wifi Invitados: tu wifi para invitados con QR",
+  "short_name": "Wifi",
+  "description": "Comparte tu wifi con un código QR que se escanea con la cámara, da pases con hora de fin a cada invitado y recibe un aviso al terminar para cambiar la contraseña.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#12324A",
+  "theme_color": "#12324A",
+  "lang": "es",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
