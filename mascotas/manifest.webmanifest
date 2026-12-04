@@ -1,7 +1,7 @@
 {
-  "name": "Mascotas: calendario de turnos",
+  "name": "Mascotas: vacunas, cuidados y peso",
   "short_name": "Mascotas",
-  "description": "Calendario de turnos rotativos: mañana, tarde y noche, cambios de día, horas del mes y avisos antes de cada turno.",
+  "description": "Vacunas, desparasitaciones, visitas al veterinario y el peso de tu mascota, con un aviso antes de cada cosa.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
