@@ -1,7 +1,7 @@
 {
-  "name": "Inventario: calendario de turnos",
+  "name": "Inventario: dónde está cada cosa",
   "short_name": "Inventario",
-  "description": "Calendario de turnos rotativos: mañana, tarde y noche, cambios de día, horas del mes y avisos antes de cada turno.",
+  "description": "Apunta qué guardas en cada habitación, caja o armario, encuéntralo en un segundo, controla lo que prestas y ten la lista para el seguro.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
