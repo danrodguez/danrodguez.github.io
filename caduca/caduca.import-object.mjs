@@ -1,7 +1,7 @@
 
-import * as Li9za2lrby5tanM from './skiko.mjs?v=63774fff4a';
+import * as Li9za2lrby5tanM from './skiko.mjs?v=c83c466610';
 import * as QGpzLWpvZGEvY29yZQ from '@js-joda/core';
-import * as d2FzbTpqcy1zdHJpbmc from './caduca.js-builtins.mjs?v=63774fff4a';
+import * as d2FzbTpqcy1zdHJpbmc from './caduca.js-builtins.mjs?v=c83c466610';
 
 const wasmJsTag = WebAssembly.JSTag;
 const wasmTag = wasmJsTag ?? new WebAssembly.Tag({ parameters: ['externref'] });
@@ -199,10 +199,17 @@ const js_code = {
                 setTimeout(function () { throw error }, 0);
             }
          },
+    'org.khronos.webgl.getMethodImplForUint8Array' : (obj, index) => obj[index],
     'org.khronos.webgl.getMethodImplForInt8Array' : (obj, index) => obj[index],
+    'org.khronos.webgl.slice_$external_fun' : (_this, p0, p1, isDefault0) => _this.slice(p0, isDefault0 ? undefined : p1, ),
+    'org.khronos.webgl.Uint8Array_$external_fun' : (p0, p1, p2, isDefault0, isDefault1) => new Uint8Array(p0, isDefault0 ? undefined : p1, isDefault1 ? undefined : p2, ),
+    'org.khronos.webgl.length_$external_prop_getter' : (_this) => _this.length,
+    'org.khronos.webgl.buffer_$external_prop_getter' : (_this) => _this.buffer,
+    'org.khronos.webgl.byteOffset_$external_prop_getter' : (_this) => _this.byteOffset,
+    'org.khronos.webgl.byteLength_$external_prop_getter' : (_this) => _this.byteLength,
     'org.khronos.webgl.Int8Array_$external_fun' : (p0) => new Int8Array(p0),
     'org.khronos.webgl.Int8Array_$external_fun_1' : (p0, p1, p2, isDefault0, isDefault1) => new Int8Array(p0, isDefault0 ? undefined : p1, isDefault1 ? undefined : p2, ),
-    'org.khronos.webgl.length_$external_prop_getter' : (_this) => _this.length,
+    'org.khronos.webgl.length_$external_prop_getter_1' : (_this) => _this.length,
     'org.w3c.dom.clipboard.clipboardData_$external_prop_getter' : (_this) => _this.clipboardData,
     'org.w3c.dom.clipboard.ClipboardEvent_$external_class_instanceof' : (x) => x instanceof ClipboardEvent,
     'org.w3c.dom.css.cursor_$external_prop_setter' : (_this, v) => _this.cursor = v,
@@ -269,8 +276,8 @@ const js_code = {
     'org.w3c.dom.events.data_$external_prop_getter' : (_this) => _this.data,
     'org.w3c.dom.events.CompositionEvent_$external_class_instanceof' : (x) => x instanceof CompositionEvent,
     'org.w3c.dom.events.CompositionEvent_$external_class_get' : () => CompositionEvent,
-    'org.w3c.dom.ShadowRootInit' : (mode) => ({ mode: mode }),
     'org.w3c.dom.AddEventListenerOptions_js_code' : (passive, once, capture) => ({ passive: passive, once: once, capture: capture }),
+    'org.w3c.dom.ShadowRootInit' : (mode) => ({ mode: mode }),
     'org.w3c.dom.tabIndex_$external_prop_setter' : (_this, v) => _this.tabIndex = v,
     'org.w3c.dom.innerText_$external_prop_setter' : (_this, v) => _this.innerText = v,
     'org.w3c.dom.click_$external_fun' : (_this, ) => _this.click(),
@@ -328,13 +335,25 @@ const js_code = {
     'org.w3c.dom.DragEvent_$external_class_instanceof' : (x) => x instanceof DragEvent,
     'org.w3c.dom.DragEvent_$external_class_get' : () => DragEvent,
     'org.w3c.dom.add_$external_fun' : (_this, p0) => _this.add(...p0),
+    'org.w3c.dom.readyState_$external_prop_getter' : (_this) => _this.readyState,
+    'org.w3c.dom.protocol_$external_prop_getter' : (_this) => _this.protocol,
+    'org.w3c.dom.binaryType_$external_prop_setter' : (_this, v) => _this.binaryType = v,
+    'org.w3c.dom.close_$external_fun' : (_this, p0, p1, isDefault0, isDefault1) => _this.close(isDefault0 ? undefined : p0, isDefault1 ? undefined : p1, ),
+    'org.w3c.dom.send_$external_fun' : (_this, p0) => _this.send(p0),
+    'org.w3c.dom.send_$external_fun_1' : (_this, p0) => _this.send(p0),
+    'org.w3c.dom.OPEN_$external_prop_getter' : (_this) => _this.OPEN,
+    'org.w3c.dom.Companion_$external_object_getInstance' : () => WebSocket,
+    'org.w3c.dom.data_$external_prop_getter' : (_this) => _this.data,
+    'org.w3c.dom.code_$external_prop_getter' : (_this) => _this.code,
+    'org.w3c.dom.reason_$external_prop_getter' : (_this) => _this.reason,
+    'org.w3c.dom.Companion_$external_object_getInstance_1' : () => ({}),
     'org.w3c.dom.userAgent_$external_prop_getter' : (_this) => _this.userAgent,
     'org.w3c.dom.language_$external_prop_getter' : (_this) => _this.language,
     'org.w3c.dom.fetch_$external_fun' : (_this, p0, p1, isDefault0) => _this.fetch(p0, isDefault0 ? undefined : p1, ),
     'org.w3c.dom.top_$external_prop_getter' : (_this) => _this.top,
     'org.w3c.dom.left_$external_prop_getter' : (_this) => _this.left,
     'org.w3c.dom.remove_$external_fun' : (_this, ) => _this.remove(),
-    'org.w3c.dom.Companion_$external_object_getInstance' : () => ({}),
+    'org.w3c.dom.Companion_$external_object_getInstance_2' : () => ({}),
     'org.w3c.dom.key_$external_prop_getter' : (_this) => _this.key,
     'org.w3c.dom.StorageEvent_$external_class_instanceof' : (x) => x instanceof StorageEvent,
     'org.w3c.dom.getItem_$external_fun' : (_this, p0) => _this.getItem(p0),
@@ -345,7 +364,13 @@ const js_code = {
     'org.w3c.dom.pointerevents.pressure_$external_prop_getter' : (_this) => _this.pressure,
     'org.w3c.dom.pointerevents.PointerEvent_$external_class_instanceof' : (x) => x instanceof PointerEvent,
     'org.w3c.dom.pointerevents.PointerEvent_$external_class_get' : () => PointerEvent,
+    'org.w3c.fetch.status_$external_prop_getter' : (_this) => _this.status,
+    'org.w3c.fetch.statusText_$external_prop_getter' : (_this) => _this.statusText,
+    'org.w3c.fetch.headers_$external_prop_getter' : (_this) => _this.headers,
+    'org.w3c.fetch.body_$external_prop_getter' : (_this) => _this.body,
     'org.w3c.fetch.arrayBuffer_$external_fun' : (_this, ) => _this.arrayBuffer(),
+    'org.w3c.fetch.get_$external_fun' : (_this, p0) => _this.get(p0),
+    'org.w3c.fetch.Companion_$external_object_getInstance' : () => ({}),
     'org.w3c.performance.now_$external_fun' : (_this, ) => _this.now(),
     'org.w3c.performance.performance_$external_prop_getter' : (_this) => _this.performance,
     'kotlinx.browser.window_$external_prop_getter' : () => window,
@@ -563,6 +588,81 @@ const js_code = {
     'androidx.compose.material3.internal.get_$external_fun' : (_this, p0) => _this.get(p0),
     'androidx.navigation.compose.internal.WeakRef_$external_fun' : (p0) => new WeakRef(p0),
     'androidx.navigation.compose.internal.deref_$external_fun' : (_this, ) => _this.deref(),
+    'kotlinx.io.node.sep_$external_prop_getter' : (_this) => _this.sep,
+    'kotlinx.io.getPlatformName' : 
+        () => (typeof navigator !== "undefined" && navigator.platform) || "unknown"
+    ,
+    'kotlinx.io.node.loadBuffer' : ((module) => () => module)(((typeof process !== 'undefined') && (process.release.name === 'node')) ? await import(/* webpackIgnore: true */'node:buffer') : null),
+    'kotlinx.io.node.loadOs' : ((module) => () => module)(((typeof process !== 'undefined') && (process.release.name === 'node')) ? await import(/* webpackIgnore: true */'node:os') : null),
+    'kotlinx.io.node.loadPath' : ((module) => () => module)(((typeof process !== 'undefined') && (process.release.name === 'node')) ? await import(/* webpackIgnore: true */'node:path') : null),
+    'kotlinx.io.node.loadFs' : ((module) => () => module)(((typeof process !== 'undefined') && (process.release.name === 'node')) ? await import(/* webpackIgnore: true */'node:fs') : null),
+    'io.ktor.utils.io.js.decode' : (decoder, buffer) => { try { return decoder.decode(buffer) } catch(e) { return null } },
+    'io.ktor.utils.io.js.tryCreateTextDecoder' : (encoding, fatal) => { try { return new TextDecoder(encoding, { fatal: fatal }) } catch(e) { return null } },
+    'io.ktor.utils.io.charsets.toJsArrayImpl' : (x) => new Int8Array(x),
+    'io.ktor.util.date.Date_$external_fun' : () => new Date(),
+    'io.ktor.util.date.Date_$external_fun_1' : (p0) => new Date(p0),
+    'io.ktor.util.date.getTime_$external_fun' : (_this, ) => _this.getTime(),
+    'io.ktor.util.date.getUTCDate_$external_fun' : (_this, ) => _this.getUTCDate(),
+    'io.ktor.util.date.getUTCDay_$external_fun' : (_this, ) => _this.getUTCDay(),
+    'io.ktor.util.date.getUTCFullYear_$external_fun' : (_this, ) => _this.getUTCFullYear(),
+    'io.ktor.util.date.getUTCHours_$external_fun' : (_this, ) => _this.getUTCHours(),
+    'io.ktor.util.date.getUTCMinutes_$external_fun' : (_this, ) => _this.getUTCMinutes(),
+    'io.ktor.util.date.getUTCMonth_$external_fun' : (_this, ) => _this.getUTCMonth(),
+    'io.ktor.util.date.getUTCSeconds_$external_fun' : (_this, ) => _this.getUTCSeconds(),
+    'io.ktor.util.hasNodeApi' : () => 
+    (typeof process !== 'undefined' 
+        && process.versions != null 
+        && process.versions.node != null) ||
+    (typeof window !== 'undefined' 
+        && typeof window.process !== 'undefined' 
+        && window.process.versions != null 
+        && window.process.versions.node != null)
+    ,
+    'io.ktor.util.logging.getKtorLogLevel' : () => process ? process.env.KTOR_LOG_LEVEL : null,
+    'io.ktor.util.logging.warn_$external_fun' : (_this, p0) => _this.warn(p0),
+    'io.ktor.util.logging.debug_$external_fun' : (_this, p0) => _this.debug(p0),
+    'io.ktor.util.logging.console_$external_prop_getter' : () => console,
+    'io.ktor.http.locationOrigin' : () => function() {
+        var tmpLocation = null
+        if (typeof window !== 'undefined') {
+          tmpLocation = window.location
+        } else if (typeof self !== 'undefined') {
+          tmpLocation = self.location
+        }
+        var origin = ""
+        if (tmpLocation) {
+          origin = tmpLocation.origin
+        }
+        return origin && origin != "null" ? origin : "http://localhost"    
+    }(),
+    'io.ktor.client.engine.js.createBrowserWebSocket' : (urlString_capturingHack, protocols) => new WebSocket(urlString_capturingHack, protocols),
+    'io.ktor.client.engine.js.createWebSocketNodeJs' : (socketCtor, urlString_capturingHack, headers_capturingHack, protocols) => new socketCtor(urlString_capturingHack, protocols, { headers: headers_capturingHack }),
+    'io.ktor.client.engine.js.getKeys' : (headers) => Array.from(headers.keys()),
+    'io.ktor.client.engine.js.compatibility.abortControllerCtorBrowser' : () => AbortController,
+    'io.ktor.client.fetch.body_$external_prop_setter' : (_this, v) => _this.body = v,
+    'io.ktor.client.fetch.headers_$external_prop_setter' : (_this, v) => _this.headers = v,
+    'io.ktor.client.fetch.method_$external_prop_setter' : (_this, v) => _this.method = v,
+    'io.ktor.client.fetch.redirect_$external_prop_setter' : (_this, v) => _this.redirect = v,
+    'io.ktor.client.fetch.signal_$external_prop_setter' : (_this, v) => _this.signal = v,
+    'io.ktor.client.fetch.fetch_$external_fun' : (p0, p1, isDefault0) => fetch(p0, isDefault0 ? undefined : p1, ),
+    'io.ktor.client.fetch.signal_$external_prop_getter' : (_this) => _this.signal,
+    'io.ktor.client.fetch.abort_$external_fun' : (_this, ) => _this.abort(),
+    'io.ktor.client.fetch.getReader_$external_fun' : (_this, ) => _this.getReader(),
+    'io.ktor.client.fetch.cancel_$external_fun' : (_this, p0, isDefault0) => _this.cancel(isDefault0 ? undefined : p0, ),
+    'io.ktor.client.fetch.read_$external_fun' : (_this, ) => _this.read(),
+    'io.ktor.client.fetch.done_$external_prop_getter' : (_this) => _this.done,
+    'io.ktor.client.fetch.value_$external_prop_getter' : (_this) => _this.value,
+    'io.ktor.client.plugins.websocket.tryGetEventDataAsString' : (data) => typeof(data) === 'string' ? data : null,
+    'io.ktor.client.plugins.websocket.tryGetEventDataAsArrayBuffer' : (data) => data instanceof ArrayBuffer ? data : null,
+    'io.ktor.client.utils.makeJsObject' : () => { return {}; },
+    'io.ktor.client.utils.makeImport' : (name) => import(name),
+    'io.ktor.client.utils.makeJsCall' : (func, arg) => func.apply(null, arg),
+    'io.ktor.client.utils.jsObjectAssign' : () => Object.assign,
+    'io.ktor.client.utils.makeJsNew' : (ctor) => new ctor(),
+    'io.ktor.client.utils.getObjectField' : (obj, name) => obj[name],
+    'io.ktor.client.utils.setObjectField' : (obj, name, value) => obj[name]=value,
+    'io.ktor.client.utils.eventAsString' : (event) => JSON.stringify(event, ['message', 'target', 'type', 'isTrusted']),
+    'io.ktor.client.utils.toJsArrayImpl' : (x) => new Uint8Array(x),
     'androidx.datastore.core.okio.getArrayBufferFromBlob' : (blob) => blob.arrayBuffer(),
     'androidx.datastore.core.okio.getInt8' : (array, index) => array[index],
     'androidx.datastore.core.okio.setInt8' : (array, index, value) => array[index] = value,
@@ -587,6 +687,25 @@ const js_code = {
     'com.danielrp.caduca.platform.pushHistoryEntry' : () => { history.pushState({ signo: true }, '') },
     'com.danielrp.caduca.platform.historyBack' : () => { history.back() },
     'com.danielrp.caduca.platform.afterFrame' : (callback) => { setTimeout(function () { callback(); }, 50) },
+    'com.danielrp.caduca.web.appUrl' : () => location.origin + location.pathname,
+    'com.danielrp.caduca.web.randomToken' : () => Array.from(crypto.getRandomValues(new Uint8Array(16)), function (b) { return b.toString(16).padStart(2, '0'); }).join(''),
+    'com.danielrp.caduca.web.saveState' : (app, state) => { sessionStorage.setItem(app + '.oauth', state) },
+    'com.danielrp.caduca.web.goToGoogle' : (clientId, redirect, state, nonce) => { {
+            var p = new URLSearchParams({
+                client_id: clientId, redirect_uri: redirect, response_type: 'id_token', scope: 'openid email profile',
+                state: state, nonce: nonce, prompt: 'select_account'
+            });
+            location.assign('https://accounts.google.com/o/oauth2/v2/auth?' + p.toString());
+        } },
+    'com.danielrp.caduca.web.redirectToken' : (app) => {
+        var hash = new URLSearchParams(location.hash.slice(1));
+        if (!hash.has('id_token') && !hash.has('error')) return '';
+        var expected = sessionStorage.getItem(app + '.oauth');
+        sessionStorage.removeItem(app + '.oauth');
+        history.replaceState(null, '', location.pathname + location.search);
+        var token = hash.get('id_token');
+        return token && expected && hash.get('state') === expected ? token : '';
+    },
     'com.danielrp.caduca.web.fetchJs' : (path) => fetch(path),
     'com.danielrp.caduca.web.responseOk' : (response) => response.ok,
     'com.danielrp.caduca.web.responseBytes' : (response) => response.arrayBuffer().then(function (b) { return new Uint8Array(b); }),
