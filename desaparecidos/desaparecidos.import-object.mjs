@@ -1,7 +1,7 @@
 
-import * as Li9za2lrby5tanM from './skiko.mjs?v=9dac0eeb63';
+import * as Li9za2lrby5tanM from './skiko.mjs?v=c4a8d71bc3';
 import * as QGpzLWpvZGEvY29yZQ from '@js-joda/core';
-import * as d2FzbTpqcy1zdHJpbmc from './desaparecidos.js-builtins.mjs?v=9dac0eeb63';
+import * as d2FzbTpqcy1zdHJpbmc from './desaparecidos.js-builtins.mjs?v=c4a8d71bc3';
 
 const wasmJsTag = WebAssembly.JSTag;
 const wasmTag = wasmJsTag ?? new WebAssembly.Tag({ parameters: ['externref'] });
@@ -746,7 +746,8 @@ const js_code = {
             input.click();
         } },
     'com.danielrp.desaparecidos.web.shareText' : (text) => { { if (navigator.share) navigator.share({ text: text }).catch(function () {}); else if (navigator.clipboard) navigator.clipboard.writeText(text); } },
-    'com.danielrp.desaparecidos.web.openUrlJs' : (url) => { window.open(url, '_blank', 'noopener') }
+    'com.danielrp.desaparecidos.web.openUrlJs' : (url) => { window.open(url, '_blank', 'noopener') },
+    'com.danielrp.desaparecidos.web.downloadFile' : (name, mime, content) => { { var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([content], { type: mime })); a.download = name; document.body.appendChild(a); a.click(); a.remove(); } }
 }
 
 const StringConstantsProxy = new Proxy({}, {
