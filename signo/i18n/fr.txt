@@ -1382,6 +1382,10 @@
 1452	Papier
 1453	Prévisions mensuelles et annuelles, jours favorables du mois entier, 3 questions par jour, plus de styles et sans pub.
 1454	Votre compte n'a pas encore de données. Remplissez les vôtres et elles y seront enregistrées.
+1455	🎂 Fête ses {0} ans aujourd’hui
+1456	🎂 C’est son anniversaire aujourd’hui
+1457	🎂 Anniversaire demain
+1458	🎂 Anniversaire dans {0} jours
 1470	Passez à Premium dans l'appli
 1471	Les achats ne sont pas disponibles sur le web. Téléchargez Signo sur votre téléphone pour passer à Premium.
 1472	Télécharger sur Google Play

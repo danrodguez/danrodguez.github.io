@@ -1382,6 +1382,10 @@
 1452	Papel
 1453	Previsión mensual y anual, días favorables de todo el mes, 3 preguntas al día, más estilos y sin anuncios.
 1454	Tu cuenta aún no tiene datos guardados. Rellena los tuyos y se guardarán en ella.
+1455	🎂 Hoy cumple {0}
+1456	🎂 Hoy es su cumpleaños
+1457	🎂 Mañana es su cumpleaños
+1458	🎂 Su cumpleaños es en {0} días
 1470	Hazte Premium en la app
 1471	En la web no se puede comprar. Descarga Signo en tu móvil para hacerte Premium.
 1472	Descargar en Google Play

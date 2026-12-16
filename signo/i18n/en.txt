@@ -1382,6 +1382,10 @@
 1452	Paper
 1453	Monthly and yearly forecast, best days for the whole month, 3 questions a day, more styles and no ads.
 1454	Your account has no saved details yet. Fill in yours and they'll be saved to it.
+1455	🎂 Turns {0} today
+1456	🎂 It’s their birthday today
+1457	🎂 Birthday tomorrow
+1458	🎂 Birthday in {0} days
 1470	Get Premium in the app
 1471	Purchases aren't available on the web. Download Signo on your phone to get Premium.
 1472	Get it on Google Play
