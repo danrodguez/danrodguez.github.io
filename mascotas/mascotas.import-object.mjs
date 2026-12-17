@@ -1,7 +1,7 @@
 
-import * as Li9za2lrby5tanM from './skiko.mjs?v=dcaa88fa95';
+import * as Li9za2lrby5tanM from './skiko.mjs?v=810d8719d2';
 import * as QGpzLWpvZGEvY29yZQ from '@js-joda/core';
-import * as d2FzbTpqcy1zdHJpbmc from './mascotas.js-builtins.mjs?v=dcaa88fa95';
+import * as d2FzbTpqcy1zdHJpbmc from './mascotas.js-builtins.mjs?v=810d8719d2';
 
 const wasmJsTag = WebAssembly.JSTag;
 const wasmTag = wasmJsTag ?? new WebAssembly.Tag({ parameters: ['externref'] });
@@ -714,7 +714,8 @@ const js_code = {
     'com.danielrp.mascotas.web.onVisible' : (callback) => { document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') callback(); }) },
     'com.danielrp.mascotas.web.hideSplash' : () => { { var s = document.getElementById('splash'); if (s) s.remove(); } },
     'com.danielrp.mascotas.web.shareText' : (text) => { { if (navigator.share) navigator.share({ text: text }).catch(function () {}); else if (navigator.clipboard) navigator.clipboard.writeText(text); } },
-    'com.danielrp.mascotas.web.openUrlJs' : (url) => { window.open(url, '_blank', 'noopener') }
+    'com.danielrp.mascotas.web.openUrlJs' : (url) => { window.open(url, '_blank', 'noopener') },
+    'com.danielrp.mascotas.web.downloadFile' : (name, mime, content) => { { var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([content], { type: mime })); a.download = name; document.body.appendChild(a); a.click(); a.remove(); } }
 }
 
 const StringConstantsProxy = new Proxy({}, {
