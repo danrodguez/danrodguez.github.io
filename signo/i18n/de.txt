@@ -1382,6 +1382,10 @@
 1452	Papier
 1453	Monats- und Jahresprognose, günstige Tage für den ganzen Monat, 3 Fragen pro Tag, mehr Stile und keine Werbung.
 1454	Dein Konto hat noch keine Daten. Gib deine ein, dann werden sie darin gespeichert.
+1455	🎂 Wird heute {0}
+1456	🎂 Hat heute Geburtstag
+1457	🎂 Morgen Geburtstag
+1458	🎂 Geburtstag in {0} Tagen
 1470	Premium in der App holen
 1471	Im Web kann man nichts kaufen. Lade Signo auf dein Handy, um Premium zu holen.
 1472	Bei Google Play laden

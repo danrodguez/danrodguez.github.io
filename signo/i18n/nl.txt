@@ -1382,6 +1382,10 @@
 1452	Papier
 1453	Maand- en jaarvoorspelling, gunstige dagen van de hele maand, 3 vragen per dag, meer stijlen en geen advertenties.
 1454	Je account heeft nog geen gegevens. Vul de jouwe in en ze worden erin opgeslagen.
+1455	🎂 Wordt vandaag {0}
+1456	🎂 Vandaag jarig
+1457	🎂 Morgen jarig
+1458	🎂 Over {0} dagen jarig
 1470	Word Premium in de app
 1471	Op het web kun je niets kopen. Download Signo op je telefoon om Premium te nemen.
 1472	Download via Google Play
