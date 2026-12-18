@@ -2,7 +2,7 @@ import base64, json, pathlib
 
 D = pathlib.Path('/tmp/claude-0/sc')
 FONTS = pathlib.Path('/home/user/Signo/iosApp/Fonts')
-ICON = pathlib.Path('/home/user/danrodguez.github.io/store/signo/v4/icono-play-512.png')
+ICON = pathlib.Path('/home/user/danrodguez.github.io/store/signo/v5/icono-play-512.png')
 OFF = json.loads((D / 'off.json').read_text())
 LANGS = ['es', 'en', 'pt', 'fr', 'de', 'it', 'nl', 'tr', 'id']
 
