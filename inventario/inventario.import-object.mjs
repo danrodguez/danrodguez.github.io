@@ -1,7 +1,7 @@
 
-import * as Li9za2lrby5tanM from './skiko.mjs?v=14bfc0dccc';
+import * as Li9za2lrby5tanM from './skiko.mjs?v=4f99e24d4f';
 import * as QGpzLWpvZGEvY29yZQ from '@js-joda/core';
-import * as d2FzbTpqcy1zdHJpbmc from './inventario.js-builtins.mjs?v=14bfc0dccc';
+import * as d2FzbTpqcy1zdHJpbmc from './inventario.js-builtins.mjs?v=4f99e24d4f';
 
 const wasmJsTag = WebAssembly.JSTag;
 const wasmTag = wasmJsTag ?? new WebAssembly.Tag({ parameters: ['externref'] });
