@@ -1390,3 +1390,7 @@
 1471	Sul web non si può acquistare. Scarica Signo sul telefono per passare a Premium.
 1472	Scarica su Google Play
 1473	Automatico
+1474	Avvisami ogni mattina
+1475	Il tuo oroscopo del giorno al risveglio. Puoi toglierlo quando vuoi.
+1476	{0}, la tua settimana: {1}
+1477	I tuoi giorni migliori: {0}

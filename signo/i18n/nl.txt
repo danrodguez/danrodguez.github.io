@@ -1390,3 +1390,7 @@
 1471	Op het web kun je niets kopen. Download Signo op je telefoon om Premium te nemen.
 1472	Download via Google Play
 1473	Automatisch
+1474	Elke ochtend een melding
+1475	Je dagelijkse horoscoop als je wakker wordt. Altijd uit te zetten.
+1476	{0}, jouw week: {1}
+1477	Je beste dagen: {0}

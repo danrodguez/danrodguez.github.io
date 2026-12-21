@@ -1390,3 +1390,7 @@
 1471	Les achats ne sont pas disponibles sur le web. Téléchargez Signo sur votre téléphone pour passer à Premium.
 1472	Télécharger sur Google Play
 1473	Automatique
+1474	Me prévenir chaque matin
+1475	Ton horoscope du jour au réveil. Tu peux le désactiver quand tu veux.
+1476	{0}, ta semaine : {1}
+1477	Tes meilleurs jours : {0}

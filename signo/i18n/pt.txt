@@ -1390,3 +1390,7 @@
 1471	Não é possível comprar na web. Baixe o Signo no seu celular para ser Premium.
 1472	Baixar no Google Play
 1473	Automático
+1474	Me avise toda manhã
+1475	Seu horóscopo do dia ao acordar. Você pode desativar quando quiser.
+1476	{0}, sua semana: {1}
+1477	Seus melhores dias: {0}

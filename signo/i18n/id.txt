@@ -1390,3 +1390,7 @@
 1471	Pembelian tidak tersedia di web. Unduh Signo di ponselmu untuk mendapatkan Premium.
 1472	Unduh di Google Play
 1473	Otomatis
+1474	Ingatkan aku setiap pagi
+1475	Horoskop harianmu saat bangun. Bisa dimatikan kapan saja.
+1476	{0}, minggumu: {1}
+1477	Hari terbaikmu: {0}
