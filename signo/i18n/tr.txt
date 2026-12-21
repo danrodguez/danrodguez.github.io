@@ -1390,3 +1390,7 @@
 1471	Web'de satın alma yapılamaz. Premium için Signo'yu telefonuna indir.
 1472	Google Play'den indir
 1473	Otomatik
+1474	Her sabah bana haber ver
+1475	Uyanınca günlük burç yorumun. İstediğin zaman kapatabilirsin.
+1476	{0}, haftan: {1}
+1477	En iyi günlerin: {0}

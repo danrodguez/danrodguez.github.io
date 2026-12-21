@@ -1390,3 +1390,7 @@
 1471	Im Web kann man nichts kaufen. Lade Signo auf dein Handy, um Premium zu holen.
 1472	Bei Google Play laden
 1473	Automatisch
+1474	Jeden Morgen erinnern
+1475	Dein Tageshoroskop beim Aufwachen. Jederzeit abschaltbar.
+1476	{0}, deine Woche: {1}
+1477	Deine besten Tage: {0}
