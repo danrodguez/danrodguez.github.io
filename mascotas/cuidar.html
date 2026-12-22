@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2B2D5C">
+<title>Mascotas</title>
+<link rel="icon" href="favicon.png">
+<style>
+  @font-face { font-family: Display; src: url(fonts/display-800.ttf); font-weight: 800; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.5 -apple-system, system-ui, sans-serif; color: #2B2D5C; background: #FFF6EC; }
+  main { max-width: 560px; margin: 0 auto; padding: 28px 18px 48px; }
+  header { display: flex; gap: 14px; align-items: center; margin-bottom: 20px; }
+  .emoji { font-size: 56px; line-height: 1; }
+  h1 { font: 800 30px/1.15 Display, system-ui, sans-serif; margin: 0; overflow-wrap: anywhere; }
+  .about { color: #555B75; font-size: 15px; }
+  section { background: #fff; border: 2px solid #2B2D5C; border-radius: 20px; padding: 16px 18px; margin-bottom: 14px; }
+  h2 { font: 800 19px/1.2 Display, system-ui, sans-serif; margin: 0 0 10px; }
+  p { margin: 0; overflow-wrap: anywhere; white-space: pre-line; }
+  .day { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+  .day b { font-size: 17px; text-align: center; flex: 1; }
+  .day button { width: 48px; height: 48px; border-radius: 24px; border: 2px solid #2B2D5C; background: #fff; color: #2B2D5C; font-size: 22px; cursor: pointer; }
+  label.dose { display: flex; align-items: center; gap: 12px; min-height: 52px; border-top: 1px solid #EEE3D6; cursor: pointer; }
+  label.dose:first-of-type { border-top: 0; }
+  label.dose input { width: 26px; height: 26px; accent-color: #2B2D5C; flex: none; }
+  label.dose.done span { text-decoration: line-through; color: #8A8FA6; }
+  .time { font-weight: 700; min-width: 54px; }
+  .none { color: #6B7088; }
+  ul { margin: 0; padding: 0; list-style: none; }
+  li { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; border-top: 1px solid #EEE3D6; }
+  li:first-child { border-top: 0; }
+  li .when { color: #555B75; white-space: nowrap; }
+  .old { background: #FFE2C2; border-radius: 14px; padding: 12px 14px; margin-bottom: 14px; font-size: 15px; }
+  footer { font-size: 13px; color: #6B7088; margin-top: 24px; }
+  .error { background: #fff; border-radius: 18px; padding: 16px; }
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+const T = {
+  es: { title: 'Cuidar a {0}', today: 'Hoy', doses: 'Tomas', noDoses: 'Hoy no le toca nada.', food: 'Comida', vet: 'Veterinario', urgent: 'En caso de urgencia', notes: 'Notas', next: 'Próximos cuidados', weight: 'Peso: {0}',
+        old: 'Este enlace es del {0}. Si ha cambiado algo, pide uno nuevo.', marks: 'Las tomas que marques se guardan solo en este móvil.', made: 'Hecho con la app Mascotas.', bad: 'Este enlace no está completo. Pide a quien te lo mandó que lo comparta otra vez.', prev: 'Día anterior', nextDay: 'Día siguiente' },
+  en: { title: 'Looking after {0}', today: 'Today', doses: 'Doses', noDoses: 'Nothing due today.', food: 'Food', vet: 'Vet', urgent: 'In an emergency', notes: 'Notes', next: 'Coming up', weight: 'Weight: {0}',
+        old: 'This link is from {0}. If anything has changed, ask for a new one.', marks: 'The doses you tick are saved on this phone only.', made: 'Made with the Mascotas app.', bad: "This link isn't complete. Ask whoever sent it to share it again.", prev: 'Previous day', nextDay: 'Next day' },
+  pt: { title: 'Cuidar de {0}', today: 'Hoje', doses: 'Doses', noDoses: 'Hoje não há nada.', food: 'Comida', vet: 'Veterinário', urgent: 'Em caso de urgência', notes: 'Notas', next: 'Próximos cuidados', weight: 'Peso: {0}',
+        old: 'Este link é de {0}. Se algo mudou, pede um novo.', marks: 'As doses que marcares ficam só neste telemóvel.', made: 'Feito com a app Mascotas.', bad: 'Este link não está completo. Pede a quem to enviou que o partilhe outra vez.', prev: 'Dia anterior', nextDay: 'Dia seguinte' },
+  fr: { title: 'Garder {0}', today: "Aujourd'hui", doses: 'Prises', noDoses: "Rien à faire aujourd'hui.", food: 'Nourriture', vet: 'Vétérinaire', urgent: "En cas d'urgence", notes: 'Notes', next: 'Soins à venir', weight: 'Poids : {0}',
+        old: 'Ce lien date du {0}. Si quelque chose a changé, demandes-en un nouveau.', marks: 'Les prises cochées restent sur ce téléphone.', made: "Fait avec l'app Mascotas.", bad: "Ce lien est incomplet. Demande à la personne qui l'a envoyé de le partager à nouveau.", prev: 'Jour précédent', nextDay: 'Jour suivant' },
+  de: { title: '{0} betreuen', today: 'Heute', doses: 'Gaben', noDoses: 'Heute steht nichts an.', food: 'Futter', vet: 'Tierarzt', urgent: 'Im Notfall', notes: 'Notizen', next: 'Demnächst', weight: 'Gewicht: {0}',
+        old: 'Dieser Link ist vom {0}. Wenn sich etwas geändert hat, frag nach einem neuen.', marks: 'Abgehakte Gaben bleiben nur auf diesem Handy.', made: 'Erstellt mit der App Mascotas.', bad: 'Dieser Link ist unvollständig. Bitte um einen neuen.', prev: 'Vorheriger Tag', nextDay: 'Nächster Tag' },
+  it: { title: 'Accudire {0}', today: 'Oggi', doses: 'Dosi', noDoses: 'Oggi non c’è nulla.', food: 'Cibo', vet: 'Veterinario', urgent: 'In caso di emergenza', notes: 'Note', next: 'Prossime cure', weight: 'Peso: {0}',
+        old: 'Questo link è del {0}. Se è cambiato qualcosa, chiedine uno nuovo.', marks: 'Le dosi che spunti restano solo su questo telefono.', made: "Fatto con l'app Mascotas.", bad: 'Questo link non è completo. Chiedi a chi te l’ha mandato di condividerlo di nuovo.', prev: 'Giorno prima', nextDay: 'Giorno dopo' },
+  nl: { title: 'Zorgen voor {0}', today: 'Vandaag', doses: 'Doses', noDoses: 'Vandaag niets.', food: 'Eten', vet: 'Dierenarts', urgent: 'In noodgevallen', notes: 'Notities', next: 'Binnenkort', weight: 'Gewicht: {0}',
+        old: 'Deze link is van {0}. Is er iets veranderd, vraag dan een nieuwe.', marks: 'Afgevinkte doses blijven alleen op deze telefoon.', made: 'Gemaakt met de app Mascotas.', bad: 'Deze link is niet compleet. Vraag de afzender hem opnieuw te delen.', prev: 'Vorige dag', nextDay: 'Volgende dag' },
+  tr: { title: '{0} bakımı', today: 'Bugün', doses: 'Dozlar', noDoses: 'Bugün bir şey yok.', food: 'Mama', vet: 'Veteriner', urgent: 'Acil durumda', notes: 'Notlar', next: 'Yaklaşanlar', weight: 'Kilo: {0}',
+        old: 'Bu bağlantı {0} tarihli. Bir şey değiştiyse yenisini iste.', marks: 'İşaretlediğin dozlar yalnızca bu telefonda kalır.', made: 'Mascotas uygulamasıyla yapıldı.', bad: 'Bu bağlantı eksik. Gönderen kişiden tekrar paylaşmasını iste.', prev: 'Önceki gün', nextDay: 'Sonraki gün' },
+  id: { title: 'Merawat {0}', today: 'Hari ini', doses: 'Dosis', noDoses: 'Hari ini tidak ada.', food: 'Makanan', vet: 'Dokter hewan', urgent: 'Jika darurat', notes: 'Catatan', next: 'Berikutnya', weight: 'Berat: {0}',
+        old: 'Tautan ini dari {0}. Kalau ada yang berubah, minta yang baru.', marks: 'Dosis yang kamu centang hanya tersimpan di ponsel ini.', made: 'Dibuat dengan aplikasi Mascotas.', bad: 'Tautan ini tidak lengkap. Minta pengirimnya membagikannya lagi.', prev: 'Hari sebelumnya', nextDay: 'Hari berikutnya' },
+};
+const lang = (navigator.language || 'es').slice(0, 2).toLowerCase();
+const t = T[lang] || T.en;
+document.documentElement.lang = T[lang] ? lang : 'en';
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const fill = (s, v) => s.replace('{0}', v);
+const app = document.getElementById('app');
+
+function read() {
+  try {
+    const b64 = location.hash.replace(/^#d=/, '').replace(/-/g, '+').replace(/_/g, '/');
+    const bytes = Uint8Array.from(atob(b64 + '==='.slice((b64.length + 3) % 4)), (c) => c.charCodeAt(0));
+    const data = JSON.parse(new TextDecoder().decode(bytes));
+    return data && data.n && data.s ? data : null;
+  } catch (e) { return null; }
+}
+
+const iso = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+const parse = (s) => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
+const days = (a, b) => Math.round((parse(b) - parse(a)) / 86400000);
+const long = (s) => parse(s).toLocaleDateString(document.documentElement.lang, { weekday: 'long', day: 'numeric', month: 'long' });
+const short = (s) => parse(s).toLocaleDateString(document.documentElement.lang, { day: 'numeric', month: 'short' });
+
+const data = read();
+let shown = iso(new Date());
+
+function dosesOn(day) {
+  return (data.d || []).filter((d) => {
+    const k = Math.max(1, d.k || 1);
+    const gap = days(d.s, day);
+    return gap >= 0 && gap % k === 0;
+  }).flatMap((d) => d.t.map((time) => ({ name: d.n, time })))
+    .sort((a, b) => a.time.localeCompare(b.time));
+}
+
+const key = (day, dose) => `cuidar:${data.n}:${day}:${dose.name}:${dose.time}`;
+
+function render() {
+  if (!data) { app.innerHTML = `<div class="emoji">🐾</div><p class="error">${esc(t.bad)}</p>`; return; }
+  document.title = fill(t.title, data.n);
+  const today = iso(new Date());
+  const list = dosesOn(shown);
+  const dayName = shown === today ? `${t.today} · ${short(shown)}` : long(shown);
+  const doses = list.length ? list.map((d) => {
+    const done = localStorage.getItem(key(shown, d)) === '1';
+    return `<label class="dose${done ? ' done' : ''}"><input type="checkbox" data-key="${esc(key(shown, d))}"${done ? ' checked' : ''}><span class="time">${esc(d.time)}</span><span>${esc(d.name)}</span></label>`;
+  }).join('') : `<p class="none">${esc(t.noDoses)}</p>`;
+  const cares = (data.c || []).filter((c) => c.d >= today);
+  const old = days(data.s, today) > 45;
+  app.innerHTML = `
+    <header><div class="emoji">${esc(data.e || '🐾')}</div><div><h1>${esc(fill(t.title, data.n))}</h1>
+      <div class="about">${esc([data.b, data.w ? fill(t.weight, data.w) : ''].filter(Boolean).join(' · '))}</div></div></header>
+    ${old ? `<div class="old">${esc(fill(t.old, short(data.s)))}</div>` : ''}
+    ${(data.d || []).length ? `<section><h2>${esc(t.doses)}</h2>
+      <div class="day"><button id="prev" aria-label="${esc(t.prev)}">‹</button><b>${esc(dayName)}</b><button id="next" aria-label="${esc(t.nextDay)}">›</button></div>
+      ${doses}</section>` : ''}
+    ${data.f ? `<section><h2>🍽️ ${esc(t.food)}</h2><p>${esc(data.f)}</p></section>` : ''}
+    ${data.u ? `<section><h2>🚨 ${esc(t.urgent)}</h2><p>${esc(data.u)}</p></section>` : ''}
+    ${data.v ? `<section><h2>🏥 ${esc(t.vet)}</h2><p>${esc(data.v)}</p></section>` : ''}
+    ${cares.length ? `<section><h2>📅 ${esc(t.next)}</h2><ul>${cares.map((c) => `<li><span>${esc(c.e)} ${esc(c.n)}</span><span class="when">${esc(short(c.d))}</span></li>`).join('')}</ul></section>` : ''}
+    ${data.x ? `<section><h2>📝 ${esc(t.notes)}</h2><p>${esc(data.x)}</p></section>` : ''}
+    <footer>${(data.d || []).length ? esc(t.marks) + ' ' : ''}${esc(t.made)}</footer>`;
+  const move = (n) => { const d = parse(shown); d.setDate(d.getDate() + n); shown = iso(d); render(); };
+  document.getElementById('prev')?.addEventListener('click', () => move(-1));
+  document.getElementById('next')?.addEventListener('click', () => move(1));
+  app.querySelectorAll('input[data-key]').forEach((box) => box.addEventListener('change', () => {
+    if (box.checked) localStorage.setItem(box.dataset.key, '1'); else localStorage.removeItem(box.dataset.key);
+    box.closest('label').classList.toggle('done', box.checked);
+  }));
+}
+
+render();
+window.addEventListener('hashchange', () => location.reload());
+</script>
+</body>
+</html>
