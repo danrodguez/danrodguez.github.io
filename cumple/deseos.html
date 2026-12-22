@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#221B3A">
+<title>Cumple</title>
+<link rel="icon" href="favicon.png">
+<style>
+  @font-face { font-family: Display; src: url(fonts/display-800.ttf); font-weight: 800; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.5 -apple-system, system-ui, sans-serif; color: #221B3A; background: #FBF6EE; }
+  main { max-width: 560px; margin: 0 auto; padding: 28px 18px 48px; }
+  h1 { font: 800 32px/1.15 Display, Georgia, serif; margin: 8px 0 6px; overflow-wrap: anywhere; }
+  .lead { color: #5B5470; margin: 0 0 20px; }
+  .card { background: #fff; border: 1px solid #E6DDF0; border-radius: 18px; padding: 16px; margin-bottom: 12px; }
+  .wish { display: flex; gap: 12px; align-items: center; }
+  .wish .what { flex: 1; min-width: 0; }
+  .wish b { display: block; overflow-wrap: anywhere; }
+  .meta { color: #6B6480; font-size: 14px; }
+  .meta a { color: #6B3FD1; }
+  button { font: inherit; font-weight: 700; border-radius: 24px; min-height: 48px; padding: 0 18px; cursor: pointer; border: 2px solid #221B3A; }
+  .give { background: #221B3A; color: #fff; }
+  .undo { background: #fff; color: #221B3A; }
+  .taken { color: #6B6480; font-size: 14px; text-align: right; max-width: 40%; }
+  .mine { border-color: #2E8B57; background: #F1FAF4; }
+  .mine .state { color: #2E8B57; font-weight: 700; font-size: 14px; }
+  .reserved { opacity: .6; }
+  .gate { text-align: center; }
+  .gate .big { font-size: 56px; }
+  .gate p { margin: 8px 0 20px; }
+  .gate button { width: 100%; margin-bottom: 10px; }
+  label { display: block; font-weight: 700; margin-bottom: 6px; }
+  input { width: 100%; font: inherit; padding: 12px 14px; border: 2px solid #CFC5E0; border-radius: 14px; margin-bottom: 12px; }
+  .notice { background: #FFF1C9; border-radius: 14px; padding: 12px 14px; margin-bottom: 12px; }
+  .error { background: #FFE1E1; border-radius: 14px; padding: 12px 14px; margin-bottom: 12px; }
+  footer { font-size: 13px; color: #6B6480; margin-top: 24px; }
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+const API = 'https://cuentas.danielrp.workers.dev';
+const T = {
+  es: { title: 'Lista de deseos', titled: 'Lista de deseos: {0}', lead: 'Reserva lo que vayas a regalar para que nadie lo repita. Quien hizo la lista no ve qué está reservado ni por quién.',
+        gateTitle: '¿Es tu lista?', gate: 'Si la lista es tuya, mejor no sigas: verías lo que te van a regalar.', gateGo: 'Voy a regalar algo', give: 'Lo regalo yo', undo: 'Deshacer',
+        mineState: '✓ Lo regalas tú', taken: 'Reservado por {0}', takenNoName: 'Ya reservado', shop: 'Ver en la tienda', nameLabel: 'Tu nombre (lo ven los demás, no quien cumple)',
+        namePh: 'Tía Rosa', empty: 'La lista está vacía por ahora.', gone: '«{0}», que ibas a regalar, ya no está en la lista: no hace falta que lo compres.',
+        notFound: 'Esta lista ya no existe o el enlace está incompleto.', net: 'No se ha podido conectar. Inténtalo de nuevo.', race: 'Alguien acaba de reservarlo.', made: 'Hecho con la app Cumple. Tus reservas se recuerdan en este navegador.' },
+  en: { title: 'Wish list', titled: 'Wish list: {0}', lead: "Reserve what you're going to give so nobody repeats it. The person who made the list doesn't see what's reserved or by whom.",
+        gateTitle: 'Is this your list?', gate: "If it's your list, better stop here: you'd see what you're getting.", gateGo: "I'm giving a gift", give: "I'll give this", undo: 'Undo',
+        mineState: "✓ You're giving this", taken: 'Reserved by {0}', takenNoName: 'Already reserved', shop: 'See in shop', nameLabel: "Your name (others see it, the birthday person doesn't)",
+        namePh: 'Aunt Rose', empty: 'The list is empty for now.', gone: '“{0}”, which you were giving, is no longer on the list: no need to buy it.',
+        notFound: "This list no longer exists or the link isn't complete.", net: "Couldn't connect. Try again.", race: 'Someone just reserved it.', made: 'Made with the Cumple app. Your reservations are remembered in this browser.' },
+  pt: { title: 'Lista de desejos', titled: 'Lista de desejos: {0}', lead: 'Reserva o que vais oferecer para ninguém repetir. Quem fez a lista não vê o que está reservado nem por quem.',
+        gateTitle: 'A lista é tua?', gate: 'Se a lista é tua, é melhor não continuares: verias o que te vão oferecer.', gateGo: 'Vou oferecer algo', give: 'Ofereço eu', undo: 'Desfazer',
+        mineState: '✓ Ofereces tu', taken: 'Reservado por {0}', takenNoName: 'Já reservado', shop: 'Ver na loja', nameLabel: 'O teu nome (os outros veem, quem faz anos não)',
+        namePh: 'Tia Rosa', empty: 'A lista está vazia por agora.', gone: '«{0}», que ias oferecer, já não está na lista: não precisas de o comprar.',
+        notFound: 'Esta lista já não existe ou o link está incompleto.', net: 'Não foi possível ligar. Tenta de novo.', race: 'Alguém acabou de o reservar.', made: 'Feito com a app Cumple. As tuas reservas ficam neste navegador.' },
+  fr: { title: "Liste d'envies", titled: "Liste d'envies : {0}", lead: "Réserve ce que tu vas offrir pour que personne ne l'offre en double. La personne qui a fait la liste ne voit ni ce qui est réservé ni par qui.",
+        gateTitle: "C'est ta liste ?", gate: "Si c'est ta liste, mieux vaut t'arrêter : tu verrais ce qu'on va t'offrir.", gateGo: "Je vais offrir quelque chose", give: "Je l'offre", undo: 'Annuler',
+        mineState: "✓ C'est toi qui l'offres", taken: 'Réservé par {0}', takenNoName: 'Déjà réservé', shop: 'Voir en boutique', nameLabel: "Ton prénom (les autres le voient, pas la personne fêtée)",
+        namePh: 'Tante Rose', empty: 'La liste est vide pour le moment.', gone: '« {0} », que tu allais offrir, n’est plus sur la liste : inutile de l’acheter.',
+        notFound: "Cette liste n'existe plus ou le lien est incomplet.", net: 'Connexion impossible. Réessaie.', race: "Quelqu'un vient de le réserver.", made: "Fait avec l'app Cumple. Tes réservations sont gardées dans ce navigateur." },
+  de: { title: 'Wunschliste', titled: 'Wunschliste: {0}', lead: 'Reserviere, was du schenkst, damit nichts doppelt kommt. Wer die Liste gemacht hat, sieht nicht, was reserviert ist und von wem.',
+        gateTitle: 'Ist das deine Liste?', gate: 'Wenn es deine Liste ist, hör lieber hier auf: Sonst siehst du deine Geschenke.', gateGo: 'Ich schenke etwas', give: 'Schenke ich', undo: 'Rückgängig',
+        mineState: '✓ Du schenkst das', taken: 'Reserviert von {0}', takenNoName: 'Schon reserviert', shop: 'Im Shop ansehen', nameLabel: 'Dein Name (sehen die anderen, nicht das Geburtstagskind)',
+        namePh: 'Tante Rosa', empty: 'Die Liste ist noch leer.', gone: '„{0}“, das du schenken wolltest, steht nicht mehr auf der Liste: Du musst es nicht kaufen.',
+        notFound: 'Diese Liste gibt es nicht mehr oder der Link ist unvollständig.', net: 'Keine Verbindung. Versuch es noch einmal.', race: 'Jemand hat es gerade reserviert.', made: 'Erstellt mit der App Cumple. Deine Reservierungen merkt sich dieser Browser.' },
+  it: { title: 'Lista dei desideri', titled: 'Lista dei desideri: {0}', lead: 'Prenota cosa regalerai così nessuno lo ripete. Chi ha fatto la lista non vede cosa è prenotato né da chi.',
+        gateTitle: 'È la tua lista?', gate: 'Se la lista è tua, meglio fermarti: vedresti cosa ti regaleranno.', gateGo: 'Faccio un regalo', give: 'Lo regalo io', undo: 'Annulla',
+        mineState: '✓ Lo regali tu', taken: 'Prenotato da {0}', takenNoName: 'Già prenotato', shop: 'Vedi nel negozio', nameLabel: 'Il tuo nome (lo vedono gli altri, non il festeggiato)',
+        namePh: 'Zia Rosa', empty: 'Per ora la lista è vuota.', gone: '«{0}», che volevi regalare, non è più nella lista: non serve comprarlo.',
+        notFound: 'Questa lista non esiste più o il link è incompleto.', net: 'Impossibile connettersi. Riprova.', race: "Qualcuno l'ha appena prenotato.", made: "Fatto con l'app Cumple. Le tue prenotazioni restano in questo browser." },
+  nl: { title: 'Verlanglijst', titled: 'Verlanglijst: {0}', lead: 'Reserveer wat je geeft, zodat niemand hetzelfde geeft. Wie de lijst maakte, ziet niet wat gereserveerd is of door wie.',
+        gateTitle: 'Is dit jouw lijst?', gate: 'Is de lijst van jou, stop dan liever: je zou zien wat je krijgt.', gateGo: 'Ik geef iets', give: 'Geef ik', undo: 'Ongedaan maken',
+        mineState: '✓ Jij geeft dit', taken: 'Gereserveerd door {0}', takenNoName: 'Al gereserveerd', shop: 'Bekijk in winkel', nameLabel: 'Je naam (anderen zien hem, de jarige niet)',
+        namePh: 'Tante Roos', empty: 'De lijst is nog leeg.', gone: '“{0}”, dat je zou geven, staat niet meer op de lijst: je hoeft het niet te kopen.',
+        notFound: 'Deze lijst bestaat niet meer of de link is onvolledig.', net: 'Geen verbinding. Probeer het opnieuw.', race: 'Iemand heeft het net gereserveerd.', made: 'Gemaakt met de app Cumple. Je reserveringen blijven in deze browser.' },
+  tr: { title: 'Dilek listesi', titled: 'Dilek listesi: {0}', lead: 'Kimse aynısını almasın diye alacağın şeyi ayır. Listeyi yapan kişi neyin, kimin tarafından ayrıldığını görmez.',
+        gateTitle: 'Bu senin listen mi?', gate: 'Liste seninse burada dur: yoksa sana ne alınacağını görürsün.', gateGo: 'Hediye alacağım', give: 'Bunu ben alırım', undo: 'Geri al',
+        mineState: '✓ Bunu sen alıyorsun', taken: '{0} ayırdı', takenNoName: 'Zaten ayrıldı', shop: 'Mağazada gör', nameLabel: 'Adın (diğerleri görür, doğum günü olan görmez)',
+        namePh: 'Gül teyze', empty: 'Liste şimdilik boş.', gone: 'Alacağın “{0}” artık listede yok: almana gerek yok.',
+        notFound: 'Bu liste artık yok ya da bağlantı eksik.', net: 'Bağlanılamadı. Tekrar dene.', race: 'Biri az önce ayırdı.', made: 'Cumple uygulamasıyla yapıldı. Ayırdıkların bu tarayıcıda hatırlanır.' },
+  id: { title: 'Daftar keinginan', titled: 'Daftar keinginan: {0}', lead: 'Pesan yang akan kamu berikan agar tidak ada yang sama. Pembuat daftar tidak melihat apa yang dipesan atau oleh siapa.',
+        gateTitle: 'Ini daftarmu?', gate: 'Kalau ini daftarmu, sebaiknya berhenti: kamu akan melihat hadiahmu.', gateGo: 'Aku akan memberi hadiah', give: 'Aku yang beri', undo: 'Batalkan',
+        mineState: '✓ Kamu yang memberi', taken: 'Dipesan oleh {0}', takenNoName: 'Sudah dipesan', shop: 'Lihat di toko', nameLabel: 'Namamu (dilihat yang lain, bukan yang berulang tahun)',
+        namePh: 'Tante Rosa', empty: 'Daftar masih kosong.', gone: '“{0}”, yang akan kamu berikan, sudah tidak ada di daftar: tidak perlu dibeli.',
+        notFound: 'Daftar ini sudah tidak ada atau tautannya tidak lengkap.', net: 'Tidak dapat terhubung. Coba lagi.', race: 'Seseorang baru saja memesannya.', made: 'Dibuat dengan aplikasi Cumple. Pesananmu diingat di browser ini.' },
+};
+const lang = (navigator.language || 'es').slice(0, 2).toLowerCase();
+const t = T[lang] || T.en;
+document.documentElement.lang = T[lang] ? lang : 'en';
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const fill = (s, v) => s.replace('{0}', v);
+const app = document.getElementById('app');
+const id = location.hash.slice(1).replace(/[^A-Za-z0-9_-]/g, '');
+const store = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { return null; } };
+
+function browserKey() {
+  let key = store('deseos:key');
+  if (!key || !/^[A-Za-z0-9_-]{16,64}$/.test(key)) {
+    const bytes = crypto.getRandomValues(new Uint8Array(24));
+    key = btoa(String.fromCharCode(...bytes)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+    store('deseos:key', key);
+  }
+  return key;
+}
+const key = browserKey();
+const mineKey = `deseos:${id}:mine`;
+const readMine = () => { try { return JSON.parse(store(mineKey) || '{}'); } catch (e) { return {}; } };
+let list = null;
+let message = '';
+
+async function load() {
+  try {
+    const r = await fetch(`${API}/v1/wishes/${id}?key=${key}`);
+    if (r.status === 404) { list = 'gone'; return; }
+    if (!r.ok) throw new Error();
+    list = await r.json();
+    const mine = readMine();
+    const ids = new Set(list.items.map((i) => i.id));
+    const gone = Object.entries(mine).filter(([wish]) => !ids.has(wish));
+    if (gone.length) message = gone.map(([, text]) => fill(t.gone, text)).join(' ');
+    const now = {};
+    list.items.filter((i) => i.mine).forEach((i) => { now[i.id] = i.text; });
+    store(mineKey, JSON.stringify(now));
+  } catch (e) { list = 'error'; }
+}
+
+async function reserve(item, undo) {
+  const name = document.getElementById('name')?.value.trim() || '';
+  if (name) store('deseos:name', name);
+  try {
+    const r = await fetch(`${API}/v1/wishes/${id}/${encodeURIComponent(item)}`, {
+      method: undo ? 'DELETE' : 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ key, name }),
+    });
+    message = r.status === 409 ? t.race : r.ok || r.status === 404 ? '' : t.net;
+  } catch (e) { message = t.net; }
+  await load();
+  render();
+}
+
+function render() {
+  if (!id || list === 'gone') { app.innerHTML = `<h1>🎁</h1><p class="error">${esc(t.notFound)}</p>`; return; }
+  if (list === 'error') { app.innerHTML = `<h1>🎁</h1><p class="error">${esc(t.net)}</p>`; return; }
+  if (!list) return;
+  const title = list.title ? fill(t.titled, list.title) : t.title;
+  document.title = title;
+  if (store(`deseos:${id}:ok`) !== '1') {
+    app.innerHTML = `<div class="card gate"><div class="big">🎁</div><h1>${esc(t.gateTitle)}</h1><p>${esc(t.gate)}</p>
+      <button class="give" id="go">${esc(t.gateGo)}</button></div>`;
+    document.getElementById('go').onclick = () => { store(`deseos:${id}:ok`, '1'); render(); };
+    return;
+  }
+  const rows = list.items.map((i) => {
+    const link = i.link ? `<a href="${esc(i.link)}" target="_blank" rel="noopener nofollow">${esc(t.shop)}</a>` : '';
+    const meta = [esc(i.price), link].filter(Boolean).join(' · ');
+    const action = i.mine
+      ? `<div><div class="state">${esc(t.mineState)}</div><button class="undo" data-undo="${esc(i.id)}">${esc(t.undo)}</button></div>`
+      : i.reserved ? `<div class="taken">${esc(i.name ? fill(t.taken, i.name) : t.takenNoName)}</div>`
+      : `<button class="give" data-give="${esc(i.id)}">${esc(t.give)}</button>`;
+    return `<div class="card wish${i.mine ? ' mine' : i.reserved ? ' reserved' : ''}"><div class="what"><b>${esc(i.text)}</b>${meta ? `<div class="meta">${meta}</div>` : ''}</div>${action}</div>`;
+  }).join('');
+  app.innerHTML = `
+    <div style="font-size:44px">🎁</div>
+    <h1>${esc(title)}</h1>
+    <p class="lead">${esc(t.lead)}</p>
+    ${message ? `<p class="notice">${esc(message)}</p>` : ''}
+    ${list.items.some((i) => !i.reserved) ? `<label for="name">${esc(t.nameLabel)}</label><input id="name" maxlength="40" autocomplete="given-name" placeholder="${esc(t.namePh)}" value="${esc(store('deseos:name') || '')}">` : ''}
+    ${rows || `<p class="card">${esc(t.empty)}</p>`}
+    <footer>${esc(t.made)}</footer>`;
+  app.querySelectorAll('[data-give]').forEach((b) => b.onclick = () => { b.disabled = true; reserve(b.dataset.give, false); });
+  app.querySelectorAll('[data-undo]').forEach((b) => b.onclick = () => { b.disabled = true; reserve(b.dataset.undo, true); });
+}
+
+load().then(render);
+</script>
+</body>
+</html>
