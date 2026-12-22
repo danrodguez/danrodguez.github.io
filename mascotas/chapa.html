@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2B2D5C">
+<title>Mascotas</title>
+<link rel="icon" href="favicon.png">
+<style>
+  @font-face { font-family: Display; src: url(fonts/display-800.ttf); font-weight: 800; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.5 -apple-system, system-ui, sans-serif; color: #2B2D5C; background: #FFF6EC; }
+  main { max-width: 520px; margin: 0 auto; padding: 32px 20px 48px; }
+  .emoji { font-size: 72px; line-height: 1; }
+  h1 { font: 800 34px/1.15 Display, system-ui, sans-serif; margin: 12px 0 8px; overflow-wrap: anywhere; }
+  .lead { font-size: 19px; margin: 0 0 24px; }
+  .note { background: #fff; border: 2px solid #2B2D5C; border-radius: 18px; padding: 14px 16px; margin: 0 0 24px; font-size: 18px; overflow-wrap: anywhere; }
+  .btn { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; border-radius: 28px; font-weight: 700; font-size: 18px;
+         text-decoration: none; margin-bottom: 12px; border: 2px solid #2B2D5C; }
+  .call { background: #2B2D5C; color: #fff; }
+  .chat { background: #fff; color: #2B2D5C; }
+  .number { text-align: center; font-size: 20px; font-weight: 700; letter-spacing: .5px; margin: 4px 0 24px; }
+  .tips { font-size: 15px; color: #555B75; padding-left: 20px; }
+  footer { font-size: 13px; color: #6B7088; margin-top: 32px; }
+  footer a { color: inherit; }
+  .print h1 { font-size: 28px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8mm; align-items: flex-end; margin: 24px 0; }
+  .tag { border: 0.4mm dashed #999; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; background: #fff; color: #000; text-align: center; }
+  .tag.square { border-radius: 3mm; }
+  .tag svg { display: block; }
+  .tag b { font-family: Display, system-ui, sans-serif; line-height: 1.05; }
+  .tag span { line-height: 1.1; }
+  .sizes { font-size: 14px; color: #555B75; }
+  button.btn { width: 100%; background: #2B2D5C; color: #fff; cursor: pointer; font: inherit; font-weight: 700; }
+  .error { background: #fff; border-radius: 18px; padding: 16px; }
+  @media print {
+    body { background: #fff; }
+    .noprint { display: none !important; }
+    main { max-width: none; padding: 0; }
+  }
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script src="qrcode.js"></script>
+<script>
+const T = {
+  es: { hi: 'Hola, me llamo {0}', lead: 'Si me has encontrado, avisa a mi familia, por favor. Te lo agradecerán mucho.', call: 'Llamar', chat: 'Escribir por WhatsApp',
+        tips: ['Quédate con {0} en un sitio tranquilo si puedes.', 'Dale agua, pero no comida si no sabes si puede comerla.', 'Si no contestan, un veterinario puede leer su microchip.'],
+        made: 'Chapa hecha con la app Mascotas.', bad: 'Este enlace no está completo. Si has encontrado una mascota, un veterinario puede leer su microchip.',
+        ptitle: 'Chapa con QR para el collar de {0}', phelp: 'Imprímela, recórtala del tamaño que mejor le vaya a la chapa o al collar y plastifícala o cúbrela con cinta transparente. Pruébala con la cámara de tu móvil antes de ponerla.',
+        print: 'Imprimir', scan: '¿Me he perdido? Escanéame', preview: 'Ver lo que verá quien la escanee', sizes: 'Tamaños: 25, 32 y 40 mm.' },
+  en: { hi: 'Hi, my name is {0}', lead: "If you've found me, please let my family know. They'll be very grateful.", call: 'Call', chat: 'Message on WhatsApp',
+        tips: ['Keep {0} somewhere calm if you can.', "Give water, but no food if you don't know what it can eat.", "If nobody answers, a vet can read its microchip."],
+        made: 'Tag made with the Mascotas app.', bad: "This link isn't complete. If you've found a pet, a vet can read its microchip.",
+        ptitle: "QR tag for {0}'s collar", phelp: 'Print it, cut it out at the size that best fits the tag or collar, and laminate it or cover it with clear tape. Test it with your phone camera before putting it on.',
+        print: 'Print', scan: 'Lost? Scan me', preview: 'See what the finder will see', sizes: 'Sizes: 25, 32 and 40 mm.' },
+  pt: { hi: 'Olá, chamo-me {0}', lead: 'Se me encontraste, avisa a minha família, por favor. Vão agradecer-te muito.', call: 'Ligar', chat: 'Escrever por WhatsApp',
+        tips: ['Fica com {0} num sítio calmo se puderes.', 'Dá-lhe água, mas não comida se não sabes se pode comer.', 'Se não atenderem, um veterinário pode ler o microchip.'],
+        made: 'Chapa feita com a app Mascotas.', bad: 'Este link não está completo. Se encontraste um animal, um veterinário pode ler o microchip.',
+        ptitle: 'Chapa com QR para a coleira de {0}', phelp: 'Imprime-a, recorta-a no tamanho que melhor servir e plastifica-a ou cobre-a com fita transparente. Testa-a com a câmara do telemóvel antes de a pôr.',
+        print: 'Imprimir', scan: 'Perdi-me? Lê-me', preview: 'Ver o que verá quem a ler', sizes: 'Tamanhos: 25, 32 e 40 mm.' },
+  fr: { hi: "Bonjour, je m'appelle {0}", lead: "Si tu m'as trouvé, préviens ma famille s'il te plaît. Elle t'en sera très reconnaissante.", call: 'Appeler', chat: 'Écrire sur WhatsApp',
+        tips: ['Garde {0} dans un endroit calme si tu peux.', "Donne-lui de l'eau, mais pas de nourriture si tu ne sais pas ce qu'il peut manger.", 'Si personne ne répond, un vétérinaire peut lire sa puce.'],
+        made: "Médaille faite avec l'app Mascotas.", bad: "Ce lien est incomplet. Si tu as trouvé un animal, un vétérinaire peut lire sa puce.",
+        ptitle: 'Médaille QR pour le collier de {0}', phelp: "Imprime-la, découpe-la à la taille qui convient et plastifie-la ou couvre-la de ruban transparent. Teste-la avec l'appareil photo de ton téléphone avant de la mettre.",
+        print: 'Imprimer', scan: 'Perdu ? Scanne-moi', preview: 'Voir ce que verra la personne qui scanne', sizes: 'Tailles : 25, 32 et 40 mm.' },
+  de: { hi: 'Hallo, ich heiße {0}', lead: 'Wenn du mich gefunden hast, sag bitte meiner Familie Bescheid. Sie wird dir sehr dankbar sein.', call: 'Anrufen', chat: 'Per WhatsApp schreiben',
+        tips: ['Behalte {0} wenn möglich an einem ruhigen Ort.', 'Gib Wasser, aber kein Futter, wenn du nicht weißt, was es fressen darf.', 'Wenn niemand antwortet, kann ein Tierarzt den Chip lesen.'],
+        made: 'Marke erstellt mit der App Mascotas.', bad: 'Dieser Link ist unvollständig. Wenn du ein Tier gefunden hast, kann ein Tierarzt den Chip lesen.',
+        ptitle: 'QR-Marke für das Halsband von {0}', phelp: 'Drucke sie aus, schneide sie in der passenden Größe aus und laminiere sie oder klebe Klebeband darüber. Teste sie vorher mit der Handykamera.',
+        print: 'Drucken', scan: 'Verlaufen? Scan mich', preview: 'Ansehen, was der Finder sieht', sizes: 'Größen: 25, 32 und 40 mm.' },
+  it: { hi: 'Ciao, mi chiamo {0}', lead: 'Se mi hai trovato, avvisa la mia famiglia, per favore. Te ne sarà molto grata.', call: 'Chiama', chat: 'Scrivi su WhatsApp',
+        tips: ['Tieni {0} in un posto tranquillo se puoi.', "Dagli acqua, ma non cibo se non sai cosa può mangiare.", 'Se non rispondono, un veterinario può leggere il microchip.'],
+        made: "Medaglietta fatta con l'app Mascotas.", bad: 'Questo link non è completo. Se hai trovato un animale, un veterinario può leggere il microchip.',
+        ptitle: 'Medaglietta QR per il collare di {0}', phelp: 'Stampala, ritagliala nella misura più adatta e plastificala o coprila con nastro trasparente. Provala con la fotocamera del telefono prima di metterla.',
+        print: 'Stampa', scan: 'Mi sono perso? Scansionami', preview: 'Vedi cosa vedrà chi la scansiona', sizes: 'Misure: 25, 32 e 40 mm.' },
+  nl: { hi: 'Hoi, ik heet {0}', lead: 'Heb je me gevonden? Laat het mijn familie alsjeblieft weten. Ze zullen je heel dankbaar zijn.', call: 'Bellen', chat: 'Appen via WhatsApp',
+        tips: ['Houd {0} als het kan op een rustige plek.', 'Geef water, maar geen eten als je niet weet wat het mag.', 'Neemt niemand op, dan kan een dierenarts de chip lezen.'],
+        made: 'Penning gemaakt met de app Mascotas.', bad: 'Deze link is niet compleet. Heb je een dier gevonden, dan kan een dierenarts de chip lezen.',
+        ptitle: 'QR-penning voor de halsband van {0}', phelp: 'Print hem, knip hem uit in de maat die het best past en lamineer hem of plak er doorzichtig plakband over. Test hem eerst met je telefooncamera.',
+        print: 'Printen', scan: 'Verdwaald? Scan mij', preview: 'Bekijk wat de vinder ziet', sizes: 'Maten: 25, 32 en 40 mm.' },
+  tr: { hi: 'Merhaba, benim adım {0}', lead: 'Beni bulduysan lütfen aileme haber ver. Sana çok minnettar olacaklar.', call: 'Ara', chat: "WhatsApp'tan yaz",
+        tips: ['Mümkünse {0} ile sakin bir yerde kal.', 'Su ver ama ne yiyebileceğini bilmiyorsan yemek verme.', 'Kimse açmazsa bir veteriner mikroçipini okuyabilir.'],
+        made: 'Künye Mascotas uygulamasıyla yapıldı.', bad: 'Bu bağlantı eksik. Bir hayvan bulduysan bir veteriner mikroçipini okuyabilir.',
+        ptitle: '{0} tasması için QR künye', phelp: 'Yazdır, en uygun boyutta kes ve lamine et ya da şeffaf bantla kapla. Takmadan önce telefon kamerasıyla dene.',
+        print: 'Yazdır', scan: 'Kayboldum mu? Tara beni', preview: 'Tarayan kişinin göreceğini gör', sizes: 'Boyutlar: 25, 32 ve 40 mm.' },
+  id: { hi: 'Halo, namaku {0}', lead: 'Kalau kamu menemukanku, tolong kabari keluargaku. Mereka akan sangat berterima kasih.', call: 'Telepon', chat: 'Kirim pesan WhatsApp',
+        tips: ['Jaga {0} di tempat yang tenang kalau bisa.', 'Beri air, tapi jangan makanan kalau tidak tahu apa yang boleh dimakan.', 'Kalau tidak diangkat, dokter hewan bisa membaca mikrocipnya.'],
+        made: 'Tag dibuat dengan aplikasi Mascotas.', bad: 'Tautan ini tidak lengkap. Kalau kamu menemukan hewan, dokter hewan bisa membaca mikrocipnya.',
+        ptitle: 'Tag QR untuk kalung {0}', phelp: 'Cetak, gunting sesuai ukuran yang paling pas, lalu laminasi atau tutup dengan selotip bening. Coba dulu dengan kamera ponselmu sebelum dipasang.',
+        print: 'Cetak', scan: 'Tersesat? Pindai aku', preview: 'Lihat apa yang dilihat penemu', sizes: 'Ukuran: 25, 32 dan 40 mm.' },
+};
+const lang = (navigator.language || 'es').slice(0, 2).toLowerCase();
+const t = T[lang] || T.en;
+document.documentElement.lang = T[lang] ? lang : 'en';
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const fill = (s, v) => s.replace('{0}', v);
+
+const hash = location.hash.slice(1).split('&');
+const printing = hash[0] === 'imprimir';
+const params = new URLSearchParams(hash.filter((p) => p !== 'imprimir').join('&'));
+const name = (params.get('n') || '').slice(0, 40);
+const emoji = (params.get('e') || '🐾').slice(0, 4);
+const phone = (params.get('t') || '').replace(/[^\d+]/g, '').slice(0, 16);
+const note = (params.get('m') || '').slice(0, 80);
+const app = document.getElementById('app');
+const finderLink = location.origin + location.pathname + '#' + hash.filter((p) => p !== 'imprimir').join('&');
+
+function finder() {
+  if (!name || phone.replace('+', '').length < 6) {
+    app.innerHTML = `<div class="emoji">🐾</div><p class="error">${esc(t.bad)}</p>`;
+    return;
+  }
+  document.title = fill(t.hi, name);
+  const digits = phone.replace('+', '');
+  app.innerHTML = `
+    <div class="emoji">${esc(emoji)}</div>
+    <h1>${esc(fill(t.hi, name))}</h1>
+    <p class="lead">${esc(t.lead)}</p>
+    ${note ? `<p class="note">${esc(note)}</p>` : ''}
+    <a class="btn call" href="tel:${esc(phone)}">📞 ${esc(t.call)}</a>
+    ${phone.startsWith('+') ? `<a class="btn chat" href="https://wa.me/${esc(digits)}">💬 ${esc(t.chat)}</a>` : ''}
+    <div class="number">${esc(phone)}</div>
+    <ul class="tips">${t.tips.map((x) => `<li>${esc(fill(x, name))}</li>`).join('')}</ul>
+    <footer>${esc(t.made)}</footer>`;
+}
+
+function qrSvg(text, mm) {
+  const qr = qrcode(0, 'M');
+  qr.addData(text);
+  qr.make();
+  const n = qr.getModuleCount();
+  let path = '';
+  for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (qr.isDark(r, c)) path += `M${c} ${r}h1v1h-1z`;
+  return `<svg viewBox="-1 -1 ${n + 2} ${n + 2}" style="width:${mm}mm;height:${mm}mm" shape-rendering="crispEdges"><rect x="-1" y="-1" width="${n + 2}" height="${n + 2}" fill="#fff"/><path d="${path}" fill="#000"/></svg>`;
+}
+
+function print() {
+  if (!name || phone.replace('+', '').length < 6) { finder(); return; }
+  document.title = fill(t.ptitle, name);
+  const tag = (mm, round) => {
+    const q = round ? mm * 0.62 : mm * 0.72;
+    return `<div class="tag${round ? '' : ' square'}" style="width:${mm}mm;height:${round ? mm : mm * 1.25}mm">
+      ${qrSvg(finderLink, q)}
+      <b style="font-size:${mm / 7}mm">${esc(name)}</b>
+      ${round ? '' : `<span style="font-size:${mm / 13}mm">${esc(t.scan)}</span>`}</div>`;
+  };
+  app.className = 'print';
+  app.innerHTML = `
+    <h1 class="noprint">${esc(fill(t.ptitle, name))}</h1>
+    <p class="noprint">${esc(t.phelp)}</p>
+    <div class="tags">${tag(25, true)}${tag(32, true)}${tag(40, true)}${tag(32, false)}${tag(40, false)}</div>
+    <p class="sizes noprint">${esc(t.sizes)}</p>
+    <button class="btn noprint" onclick="window.print()">🖨️ ${esc(t.print)}</button>
+    <a class="btn chat noprint" href="${esc(finderLink)}">${esc(t.preview)}</a>`;
+}
+
+printing ? print() : finder();
+window.addEventListener('hashchange', () => location.reload());
+</script>
+</body>
+</html>
