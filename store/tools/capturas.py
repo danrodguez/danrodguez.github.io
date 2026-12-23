@@ -2,6 +2,7 @@
 
 Entrada: pantallas de ScreensTest (STORE_LANG=es|en) en <trabajo>/<Repo>/app/build/screenshots/store/<idioma>/.
 Uso: python3 capturas.py <trabajo> [apps separadas por comas] [cartas]
+Las fotos de ejemplo están en store/tools/fotos (variable STORE_PHOTOS de ScreensTest).
 Con «cartas» solo escribe las tarjetas que encuentra en cada pantalla, para elegir la que se agranda.
 """
 import base64, io, json, pathlib, subprocess, sys, tempfile
