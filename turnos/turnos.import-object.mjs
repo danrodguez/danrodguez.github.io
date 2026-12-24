@@ -1,7 +1,7 @@
 
-import * as Li9za2lrby5tanM from './skiko.mjs?v=3edd41d9a0';
+import * as Li9za2lrby5tanM from './skiko.mjs?v=dcb5886230';
 import * as QGpzLWpvZGEvY29yZQ from '@js-joda/core';
-import * as d2FzbTpqcy1zdHJpbmc from './turnos.js-builtins.mjs?v=3edd41d9a0';
+import * as d2FzbTpqcy1zdHJpbmc from './turnos.js-builtins.mjs?v=dcb5886230';
 
 const wasmJsTag = WebAssembly.JSTag;
 const wasmTag = wasmJsTag ?? new WebAssembly.Tag({ parameters: ['externref'] });
@@ -689,6 +689,21 @@ const js_code = {
     'com.danielrp.turnos.platform.afterFrame' : (callback) => { setTimeout(function () { callback(); }, 50) },
     'com.danielrp.turnos.web.appUrl' : () => location.origin + location.pathname,
     'com.danielrp.turnos.web.randomToken' : () => Array.from(crypto.getRandomValues(new Uint8Array(16)), function (b) { return b.toString(16).padStart(2, '0'); }).join(''),
+    'com.danielrp.turnos.web.goTo' : (url) => { location.assign(url) },
+    'com.danielrp.turnos.web.saveVerifier' : (app, verifier) => { sessionStorage.setItem(app + '.apple', verifier) },
+    'com.danielrp.turnos.web.takeVerifier' : (app) => {
+        var v = sessionStorage.getItem(app + '.apple') || '';
+        sessionStorage.removeItem(app + '.apple');
+        return v;
+    },
+    'com.danielrp.turnos.web.appleToken' : () => {
+        var hash = new URLSearchParams(location.hash.slice(1));
+        if (!hash.has('apple') && !hash.has('apple_error')) return '';
+        window.__appleName = hash.get('name') || '';
+        history.replaceState(null, '', location.pathname + location.search);
+        return hash.get('apple') || '';
+    },
+    'com.danielrp.turnos.web.appleName' : () => window.__appleName || '',
     'com.danielrp.turnos.web.saveState' : (app, state) => { sessionStorage.setItem(app + '.oauth', state) },
     'com.danielrp.turnos.web.goToGoogle' : (clientId, redirect, state, nonce) => { {
             var p = new URLSearchParams({
