@@ -1,7 +1,7 @@
 
-import * as Li9za2lrby5tanM from './skiko.mjs?v=a01402d29c';
+import * as Li9za2lrby5tanM from './skiko.mjs?v=04b39c7b61';
 import * as QGpzLWpvZGEvY29yZQ from '@js-joda/core';
-import * as d2FzbTpqcy1zdHJpbmc from './wifi.js-builtins.mjs?v=a01402d29c';
+import * as d2FzbTpqcy1zdHJpbmc from './wifi.js-builtins.mjs?v=04b39c7b61';
 
 const wasmJsTag = WebAssembly.JSTag;
 const wasmTag = wasmJsTag ?? new WebAssembly.Tag({ parameters: ['externref'] });
