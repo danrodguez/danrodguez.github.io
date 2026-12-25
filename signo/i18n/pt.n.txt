@@ -3,3 +3,4 @@
 454	Talvez você sinta que te observam ou te julgam. Não é para tanto.
 520	Você parou no lugar por não querer soltar. Dê o passo.
 859	Escreva o que quiser lembrar de hoje, uma intenção ou algo que você agradece…
+1505	{0}, hoje você está com muita energia

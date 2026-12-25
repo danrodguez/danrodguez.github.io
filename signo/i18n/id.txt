@@ -796,7 +796,6 @@
 829	Belajar astrologi
 830	Zodiak, planet, dan rumah dijelaskan dengan mudah
 831	Buka semuanya dengan Premium
-832	Ramalan tahunan, pertanyaan tanpa batas, dan tanpa iklan
 833	Hari ini di langit
 834	Besok di langit
 835	Ramalan · {0}
@@ -808,10 +807,6 @@
 841	Pekerjaan dan uang
 842	Hari-hari terbaikmu
 843	Saatnya bersinar
-844	Minggu ini energi bergerak mendukungmu di pekerjaan, meski hatimu meminta ketenangan 
-845	dan obrolan yang tulus. Di pertengahan minggu datang kabar yang mengubah rencanamu.
-846	Ramalan mingguan dan bulanan
-847	Cinta, pekerjaan, kesejahteraan, dan hari-hari terbaikmu, ditulis setiap minggu dan setiap bulan untuk {0}.
 848	Panduan
 849	Semua yang kamu lihat di Signo, dijelaskan dalam dua menit.
 850	Lihat penjelasan
@@ -919,8 +914,6 @@
 956	Kode
 957	Tutup
 958	Tukarkan
-959	Ubah datamu?
-960	Kamu akan memasukkan nama dan tanggal lahirmu lagi.
 961	Pencapaianmu
 962	{0} dari {1} tercapai
 963	Tema aplikasi
@@ -1394,3 +1387,56 @@
 1475	Horoskop harianmu saat bangun. Bisa dimatikan kapan saja.
 1476	{0}, minggumu: {1}
 1477	Hari terbaikmu: {0}
+1478	Tanggalmu tetap di peramban ini. Tidak perlu akun.
+1479	Hari ini sesukamu
+1480	Pilih apa yang ingin kamu lihat di Hari ini. Horoskop harian selalu ada.
+1481	Atur Hari ini
+1482	Dalam {0} hari
+1483	{0}-MU DI SIGNO
+1484	hari beruntun
+1485	hari di jurnalmu
+1486	tantangan selesai
+1487	suasana hatimu yang biasa
+1488	Bagikan tahunku
+1489	Tahun astralmu
+1490	Tahun astralmu · Premium
+1491	Dari {0} {1} sampai {0} {2}
+1492	Dari ulang tahun ke ulang tahun: suasana tahunmu, cinta, pekerjaan, dan bulan-bulan penting, dari langit nyata dua belas bulan itu.
+1493	Baca tahun astralku
+1494	 · terbalik
+1495	Disalin
+1496	Laporkan jawaban Signo
+1497	tercapai
+1498	Harimu dan ramalanmu
+1499	Tulis bagaimana harimu selama beberapa hari dan lihat berapa yang cocok dengan ramalanmu.
+1500	Dalam 30 hari terakhir, {0} dari {1} cocok dengan ramalanmu.
+1501	cocok dengan ramalanmu
+1502	tidak cocok dengan ramalanmu
+1503	{0}, hari ini cintamu bersinar
+1504	{0}, hari ini pekerjaanmu bersinar
+1505	{0}, hari ini kamu penuh energi
+1506	{0}, hari ini santai saja
+1507	Mingguku di Signo: {0}
+1508	Mingguku di Signo: {0} · {1} dari {2} hari cocok dengan horoskopku
+1509	Minggumu
+1510	Bagikan mingguku
+1511	Hari 2: kamu cocok dengan siapa?
+1512	Lihat kecocokanmu dengan orang yang kamu kenal.
+1513	Lihat kecocokan
+1514	Hari 3: tanya tarot
+1515	Ajukan pertanyaan ya atau tidak dan ambil satu kartu.
+1516	Hari 4: jurnalmu
+1517	Catat bagaimana harimu dan lihat apakah cocok dengan horoskopmu.
+1518	Tulis
+1519	Hari 5: peta kelahiranmu
+1520	Matahari hanyalah awal: lihat Bulan dan ascendant-mu.
+1521	Lihat petaku
+1522	Tanya tarot
+1523	✨ Hari ini kamu dan {0} sefrekuensi. Kirim pesan.
+1524	Ramalan bulanan dan tahunan, {0} pertanyaan sehari, dan tanpa iklan
+1525	Energi bergerak mendukungmu di pekerjaan, meski hatimu meminta ketenangan dan obrolan yang tulus. Datang kabar yang mengubah rencanamu.
+1526	Bulan dan tahunmu
+1527	Cinta, pekerjaan, kesejahteraan, dan hari-hari terbaikmu bulan dan tahun ini, ditulis untuk {0}. Ramalan mingguan gratis.
+1528	Hapus {0}
+1529	Bulan sebelumnya
+1530	Bulan berikutnya

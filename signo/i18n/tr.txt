@@ -796,7 +796,6 @@
 829	Astroloji öğren
 830	Burçlar, gezegenler ve evler kolayca anlatılıyor
 831	Premium ile her şeyi aç
-832	Yıllık tahmin, sınırsız soru ve reklamsız
 833	Bugün gökyüzünde
 834	Yarın gökyüzünde
 835	Tahmin · {0}
@@ -808,10 +807,6 @@
 841	İş ve para
 842	En iyi günlerin
 843	Parlama zamanı
-844	Bu hafta iş tarafında enerji senin lehine akıyor, kalbin sakinlik istese de 
-845	ve içten sohbetler. Hafta ortasında planlarını değiştiren bir haber geliyor.
-846	Haftalık ve aylık tahmin
-847	Aşk, iş, iyi oluş ve en iyi günlerin; {0} için her hafta ve her ay yazılır.
 848	Rehber
 849	Signo'da gördüğün her şey, iki dakikada anlatılıyor.
 850	Açıklamayı gör
@@ -919,8 +914,6 @@
 956	Kod
 957	Kapat
 958	Kullan
-959	Bilgilerin değiştirilsin mi?
-960	Adını ve doğum tarihini yeniden gireceksin.
 961	Başarıların
 962	{1} başarıdan {0} tanesi kazanıldı
 963	Uygulama teması
@@ -1394,3 +1387,56 @@
 1475	Uyanınca günlük burç yorumun. İstediğin zaman kapatabilirsin.
 1476	{0}, haftan: {1}
 1477	En iyi günlerin: {0}
+1478	Tarihin bu tarayıcıda kalır. Hesap gerekmez.
+1479	Bugün senin tarzında
+1480	Bugün'de ne görmek istediğini seç. Günlük burç yorumu her zaman orada.
+1481	Bugün'ü düzenle
+1482	{0} gün sonra
+1483	SIGNO'DA {0} YILIN
+1484	gün seri
+1485	günlüğünde gün
+1486	tamamlanan görev
+1487	en sık ruh halin
+1488	Yılımı paylaş
+1489	Astrolojik yılın
+1490	Astrolojik yılın · Premium
+1491	{0} {1} – {0} {2}
+1492	Doğum gününden doğum gününe: yılının havası, aşk, iş ve önemli aylar, o on iki ayın gerçek gökyüzüyle.
+1493	Astrolojik yılımı oku
+1494	 · ters
+1495	Kopyalandı
+1496	Signo yanıtını bildir
+1497	kazanıldı
+1498	Günün ve yorumun
+1499	Birkaç gün nasıl geçtiğini yaz, kaçının burcunla örtüştüğünü gör.
+1500	Son 30 günde {1} günün {0} tanesi burcunla örtüştü.
+1501	yorumunla örtüştü
+1502	yorumunla örtüşmedi
+1503	{0}, bugün aşkın parlıyor
+1504	{0}, bugün işin parlıyor
+1505	{0}, bugün enerjin yüksek
+1506	{0}, bugün sakin ol
+1507	Signo'da haftam: {0}
+1508	Signo'da haftam: {0} · {2} günün {1} tanesi burcumla örtüştü
+1509	Haftan
+1510	Haftamı paylaş
+1511	2. gün: Kiminle uyumlusun?
+1512	Tanıdığın biriyle uyumuna bak.
+1513	Uyumu gör
+1514	3. gün: Tarota sor
+1515	Evet ya da hayır sorusu sor ve bir kart çek.
+1516	4. gün: Günlüğün
+1517	Bugünün nasıl geçtiğini yaz, burcunla örtüşüyor mu bak.
+1518	Yaz
+1519	5. gün: Doğum haritan
+1520	Güneşin sadece başlangıç: Ayına ve yükselenine bak.
+1521	Haritamı gör
+1522	Tarota sor
+1523	✨ Bugün {0} ile aynı dalga boyundasınız. Bir mesaj at.
+1524	Aylık ve yıllık tahmin, günde {0} soru ve reklamsız
+1525	İş tarafında enerji senin lehine akıyor, kalbin ise sakinlik ve içten sohbetler istiyor. Planlarını değiştiren bir haber geliyor.
+1526	Ayın ve yılın
+1527	Aşk, iş, iyi oluş ve ayın ve yılın en iyi günleri, {0} için yazıldı. Haftalık tahmin ücretsiz.
+1528	{0} kişisini kaldır
+1529	Önceki ay
+1530	Sonraki ay

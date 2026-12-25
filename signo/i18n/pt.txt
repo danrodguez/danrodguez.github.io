@@ -796,7 +796,6 @@
 829	Aprenda astrologia
 830	Signos, planetas e casas explicados de um jeito fácil
 831	Desbloqueie tudo com Premium
-832	Previsão do ano, perguntas ilimitadas e sem anúncios
 833	Hoje no céu
 834	Amanhã no céu
 835	Previsão · {0}
@@ -808,10 +807,6 @@
 841	Trabalho e dinheiro
 842	Seus melhores dias
 843	Uma fase para brilhar
-844	Esta semana a energia se move a seu favor no lado profissional, embora o coração peça calma 
-845	e conversas sinceras. No meio da semana chega uma notícia que muda seus planos.
-846	Previsão semanal e mensal
-847	Amor, trabalho, bem-estar e seus melhores dias, escritos toda semana e todo mês para {0}.
 848	Guia
 849	Tudo o que você vê no Signo, explicado em dois minutos.
 850	Ver explicação
@@ -919,8 +914,6 @@
 956	Código
 957	Fechar
 958	Resgatar
-959	Mudar seus dados?
-960	Você vai digitar de novo seu nome e sua data de nascimento.
 961	Suas conquistas
 962	{0} de {1} conquistadas
 963	Tema do app
@@ -1394,3 +1387,56 @@
 1475	Seu horóscopo do dia ao acordar. Você pode desativar quando quiser.
 1476	{0}, sua semana: {1}
 1477	Seus melhores dias: {0}
+1478	Sua data fica neste navegador. Não precisa de conta.
+1479	Hoje do seu jeito
+1480	Escolha o que quer ver em Hoje. O horóscopo do dia sempre aparece.
+1481	Ajustar Hoje
+1482	Em {0} dias
+1483	SEU {0} NO SIGNO
+1484	dias seguidos
+1485	dias no seu diário
+1486	desafios cumpridos
+1487	seu humor mais comum
+1488	Compartilhar meu ano
+1489	Seu ano astral
+1490	Seu ano astral · Premium
+1491	De {0} de {1} a {0} de {2}
+1492	De aniversário a aniversário: o tom do seu ano, amor, trabalho e os meses-chave, com o céu real desses doze meses.
+1493	Ler meu ano astral
+1494	 · invertida
+1495	Copiado
+1496	Denunciar resposta do Signo
+1497	conquistado
+1498	Seu dia e sua leitura
+1499	Escreva como foram alguns dias e veja quantos combinam com o que dizia seu horóscopo.
+1500	Nos últimos 30 dias, {0} de {1} combinaram com seu horóscopo.
+1501	combinou com sua leitura
+1502	não combinou com sua leitura
+1503	{0}, hoje o amor brilha para você
+1504	{0}, hoje o trabalho brilha para você
+1505	{0}, hoje você está cheio de energia
+1506	{0}, hoje é dia de ir com calma
+1507	Minha semana no Signo: {0}
+1508	Minha semana no Signo: {0} · {1} de {2} dias bateram com meu horóscopo
+1509	Sua semana
+1510	Compartilhar minha semana
+1511	Dia 2: com quem você combina?
+1512	Veja sua compatibilidade com alguém que você conhece.
+1513	Ver compatibilidade
+1514	Dia 3: pergunte ao tarô
+1515	Faça uma pergunta de sim ou não e tire uma carta.
+1516	Dia 4: seu diário
+1517	Anote como foi seu dia e veja se bate com seu horóscopo.
+1518	Escrever
+1519	Dia 5: seu mapa astral
+1520	Seu Sol é só o começo: veja sua Lua e seu ascendente.
+1521	Ver meu mapa
+1522	Pergunte ao tarô
+1523	✨ Hoje você e {0} estão na mesma sintonia. Mande uma mensagem.
+1524	Previsão do mês e do ano, {0} perguntas por dia e sem anúncios
+1525	A energia se move a seu favor no lado profissional, embora o coração peça calma e conversas sinceras. Chega uma notícia que muda seus planos.
+1526	Seu mês e seu ano
+1527	Amor, trabalho, bem-estar e seus melhores dias do mês e do ano, escritos para {0}. A semana é grátis.
+1528	Remover {0}
+1529	Mês anterior
+1530	Próximo mês

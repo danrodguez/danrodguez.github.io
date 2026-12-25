@@ -1,7 +1,7 @@
 
-import * as Li9za2lrby5tanM from './skiko.mjs?v=24ab86478e';
+import * as Li9za2lrby5tanM from './skiko.mjs?v=5c3a2bb330';
 import * as QGpzLWpvZGEvY29yZQ from '@js-joda/core';
-import * as d2FzbTpqcy1zdHJpbmc from './desaparecidos.js-builtins.mjs?v=24ab86478e';
+import * as d2FzbTpqcy1zdHJpbmc from './desaparecidos.js-builtins.mjs?v=5c3a2bb330';
 
 const wasmJsTag = WebAssembly.JSTag;
 const wasmTag = wasmJsTag ?? new WebAssembly.Tag({ parameters: ['externref'] });
@@ -687,6 +687,21 @@ const js_code = {
     'com.danielrp.desaparecidos.platform.afterFrame' : (callback) => { setTimeout(function () { callback(); }, 50) },
     'com.danielrp.desaparecidos.web.appUrl' : () => location.origin + location.pathname,
     'com.danielrp.desaparecidos.web.randomToken' : () => Array.from(crypto.getRandomValues(new Uint8Array(16)), function (b) { return b.toString(16).padStart(2, '0'); }).join(''),
+    'com.danielrp.desaparecidos.web.goTo' : (url) => { location.assign(url) },
+    'com.danielrp.desaparecidos.web.saveVerifier' : (app, verifier) => { sessionStorage.setItem(app + '.apple', verifier) },
+    'com.danielrp.desaparecidos.web.takeVerifier' : (app) => {
+        var v = sessionStorage.getItem(app + '.apple') || '';
+        sessionStorage.removeItem(app + '.apple');
+        return v;
+    },
+    'com.danielrp.desaparecidos.web.appleToken' : () => {
+        var hash = new URLSearchParams(location.hash.slice(1));
+        if (!hash.has('apple') && !hash.has('apple_error')) return '';
+        window.__appleName = hash.get('name') || '';
+        history.replaceState(null, '', location.pathname + location.search);
+        return hash.get('apple') || '';
+    },
+    'com.danielrp.desaparecidos.web.appleName' : () => window.__appleName || '',
     'com.danielrp.desaparecidos.web.saveState' : (app, state) => { sessionStorage.setItem(app + '.oauth', state) },
     'com.danielrp.desaparecidos.web.goToGoogle' : (clientId, redirect, state, nonce) => { {
             var p = new URLSearchParams({
@@ -711,6 +726,7 @@ const js_code = {
     'com.danielrp.desaparecidos.web.byteAt' : (bytes, index) => bytes[index],
     'com.danielrp.desaparecidos.web.onVisible' : (callback) => { document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') callback(); }) },
     'com.danielrp.desaparecidos.web.sharedReport' : () => (function () { var m = /[#&]r=([A-Za-z0-9_-]+)/.exec(location.hash); if (!m) return ''; history.replaceState(null, '', location.pathname); return m[1]; })(),
+    'com.danielrp.desaparecidos.web.lostPetLink' : () => (function () { var h = location.hash.slice(1); if (h.indexOf('perdida') !== 0) return ''; var p = new URLSearchParams(h.slice(7)); var o = {}; ['n', 's', 'a', 'x', 'd'].forEach(function (k) { if (p.has(k)) o[k] = p.get(k); }); history.replaceState(null, '', location.pathname); return JSON.stringify(o); })(),
     'com.danielrp.desaparecidos.web.hideSplash' : () => { { var s = document.getElementById('splash'); if (s) s.remove(); } },
     'com.danielrp.desaparecidos.web.geolocate' : (ok, fail) => { {
             if (!navigator.geolocation) fail();

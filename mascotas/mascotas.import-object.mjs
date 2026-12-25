@@ -1,7 +1,7 @@
 
-import * as Li9za2lrby5tanM from './skiko.mjs?v=3e323ba4ca';
+import * as Li9za2lrby5tanM from './skiko.mjs?v=d03e96868c';
 import * as QGpzLWpvZGEvY29yZQ from '@js-joda/core';
-import * as d2FzbTpqcy1zdHJpbmc from './mascotas.js-builtins.mjs?v=3e323ba4ca';
+import * as d2FzbTpqcy1zdHJpbmc from './mascotas.js-builtins.mjs?v=d03e96868c';
 
 const wasmJsTag = WebAssembly.JSTag;
 const wasmTag = wasmJsTag ?? new WebAssembly.Tag({ parameters: ['externref'] });
@@ -689,6 +689,21 @@ const js_code = {
     'com.danielrp.mascotas.platform.afterFrame' : (callback) => { setTimeout(function () { callback(); }, 50) },
     'com.danielrp.mascotas.web.appUrl' : () => location.origin + location.pathname,
     'com.danielrp.mascotas.web.randomToken' : () => Array.from(crypto.getRandomValues(new Uint8Array(16)), function (b) { return b.toString(16).padStart(2, '0'); }).join(''),
+    'com.danielrp.mascotas.web.goTo' : (url) => { location.assign(url) },
+    'com.danielrp.mascotas.web.saveVerifier' : (app, verifier) => { sessionStorage.setItem(app + '.apple', verifier) },
+    'com.danielrp.mascotas.web.takeVerifier' : (app) => {
+        var v = sessionStorage.getItem(app + '.apple') || '';
+        sessionStorage.removeItem(app + '.apple');
+        return v;
+    },
+    'com.danielrp.mascotas.web.appleToken' : () => {
+        var hash = new URLSearchParams(location.hash.slice(1));
+        if (!hash.has('apple') && !hash.has('apple_error')) return '';
+        window.__appleName = hash.get('name') || '';
+        history.replaceState(null, '', location.pathname + location.search);
+        return hash.get('apple') || '';
+    },
+    'com.danielrp.mascotas.web.appleName' : () => window.__appleName || '',
     'com.danielrp.mascotas.web.saveState' : (app, state) => { sessionStorage.setItem(app + '.oauth', state) },
     'com.danielrp.mascotas.web.goToGoogle' : (clientId, redirect, state, nonce) => { {
             var p = new URLSearchParams({
@@ -715,7 +730,20 @@ const js_code = {
     'com.danielrp.mascotas.web.hideSplash' : () => { { var s = document.getElementById('splash'); if (s) s.remove(); } },
     'com.danielrp.mascotas.web.shareText' : (text) => { { if (navigator.share) navigator.share({ text: text }).catch(function () {}); else if (navigator.clipboard) navigator.clipboard.writeText(text); } },
     'com.danielrp.mascotas.web.openUrlJs' : (url) => { window.open(url, '_blank', 'noopener') },
-    'com.danielrp.mascotas.web.downloadFile' : (name, mime, content) => { { var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([content], { type: mime })); a.download = name; document.body.appendChild(a); a.click(); a.remove(); } }
+    'com.danielrp.mascotas.web.downloadFile' : (name, mime, content) => { { var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([content], { type: mime })); a.download = name; document.body.appendChild(a); a.click(); a.remove(); } },
+    'com.danielrp.mascotas.web.canListen' : () => !!(window.SpeechRecognition || window.webkitSpeechRecognition),
+    'com.danielrp.mascotas.web.listenJs' : (lang, done) => { {
+            var R = window.SpeechRecognition || window.webkitSpeechRecognition;
+            var r = new R();
+            r.lang = lang;
+            r.interimResults = false;
+            r.maxAlternatives = 1;
+            var said = '';
+            r.onresult = function (e) { said = e.results[0][0].transcript || ''; };
+            r.onend = function () { done(said); };
+            r.onerror = function () { };
+            try { r.start(); } catch (e) { done(''); }
+        } }
 }
 
 const StringConstantsProxy = new Proxy({}, {

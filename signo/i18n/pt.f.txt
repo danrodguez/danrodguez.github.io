@@ -3,3 +3,4 @@
 454	Talvez você se sinta observada ou julgada. Não é para tanto.
 520	Você está estagnada por não querer soltar. Dê o passo.
 859	Escreva o que quiser lembrar de hoje, uma intenção ou algo pelo qual você é grata…
+1505	{0}, hoje você está cheia de energia

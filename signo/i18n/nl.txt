@@ -796,7 +796,6 @@
 829	Leer astrologie
 830	Tekens, planeten en huizen eenvoudig uitgelegd
 831	Ontgrendel alles met Premium
-832	Jaarvoorspelling, onbeperkt vragen en geen advertenties
 833	Vandaag aan de hemel
 834	Morgen aan de hemel
 835	Voorspelling · {0}
@@ -808,10 +807,6 @@
 841	Werk en geld
 842	Je beste dagen
 843	Een tijd om te stralen
-844	Deze week beweegt de energie in je voordeel op het werk, hoewel je hart om rust vraagt 
-845	en eerlijke gesprekken. Halverwege de week komt er nieuws dat je plannen verandert.
-846	Week- en maandvoorspelling
-847	Liefde, werk, welzijn en je beste dagen, elke week en elke maand geschreven voor {0}.
 848	Gids
 849	Alles wat je in Signo ziet, uitgelegd in twee minuten.
 850	Uitleg bekijken
@@ -919,8 +914,6 @@
 956	Code
 957	Sluiten
 958	Inwisselen
-959	Je gegevens wijzigen?
-960	Je voert je naam en geboortedatum opnieuw in.
 961	Je prestaties
 962	{0} van {1} behaald
 963	App-thema
@@ -1394,3 +1387,56 @@
 1475	Je dagelijkse horoscoop als je wakker wordt. Altijd uit te zetten.
 1476	{0}, jouw week: {1}
 1477	Je beste dagen: {0}
+1478	Je datum blijft in deze browser. Geen account nodig.
+1479	Vandaag zoals jij wilt
+1480	Kies wat je in Vandaag wilt zien. De dagelijkse horoscoop staat er altijd.
+1481	Vandaag aanpassen
+1482	Over {0} dagen
+1483	JOUW {0} IN SIGNO
+1484	dagen op rij
+1485	dagen in je dagboek
+1486	uitdagingen gehaald
+1487	je meest voorkomende stemming
+1488	Mijn jaar delen
+1489	Jouw astrologische jaar
+1490	Jouw astrologische jaar · Premium
+1491	Van {0} {1} tot {0} {2}
+1492	Van verjaardag tot verjaardag: de toon van je jaar, liefde, werk en de belangrijkste maanden, met de echte hemel van die twaalf maanden.
+1493	Mijn astrologische jaar lezen
+1494	 · omgekeerd
+1495	Gekopieerd
+1496	Signo-antwoord melden
+1497	behaald
+1498	Je dag en je lezing
+1499	Schrijf een paar dagen hoe het ging en zie hoeveel er kloppen met je horoscoop.
+1500	De afgelopen 30 dagen klopten er {0} van {1} met je horoscoop.
+1501	klopte met je lezing
+1502	klopte niet met je lezing
+1503	{0}, vandaag straalt de liefde
+1504	{0}, vandaag straalt je werk
+1505	{0}, vandaag zit je vol energie
+1506	{0}, doe het vandaag rustig aan
+1507	Mijn week in Signo: {0}
+1508	Mijn week in Signo: {0} · {1} van {2} dagen klopten met mijn horoscoop
+1509	Jouw week
+1510	Mijn week delen
+1511	Dag 2: met wie klik je?
+1512	Bekijk je match met iemand die je kent.
+1513	Match bekijken
+1514	Dag 3: vraag het de tarot
+1515	Stel een ja-nee-vraag en trek een kaart.
+1516	Dag 4: je dagboek
+1517	Schrijf op hoe je dag was en kijk of het klopt met je horoscoop.
+1518	Schrijven
+1519	Dag 5: je geboortehoroscoop
+1520	Je zon is pas het begin: bekijk je maan en ascendant.
+1521	Mijn horoscoop bekijken
+1522	Vraag het de tarot
+1523	✨ Jij en {0} zitten vandaag op dezelfde golflengte. Stuur een berichtje.
+1524	Maand- en jaarvoorspelling, {0} vragen per dag en geen advertenties
+1525	De energie beweegt in je voordeel op het werk, hoewel je hart om rust en eerlijke gesprekken vraagt. Er komt nieuws dat je plannen verandert.
+1526	Je maand en je jaar
+1527	Liefde, werk, welzijn en je beste dagen van de maand en het jaar, geschreven voor {0}. De week is gratis.
+1528	{0} verwijderen
+1529	Vorige maand
+1530	Volgende maand

@@ -796,7 +796,6 @@
 829	Astrologie lernen
 830	Zeichen, Planeten und Häuser einfach erklärt
 831	Alles mit Premium freischalten
-832	Jahresprognose, unbegrenzte Fragen und keine Werbung
 833	Heute am Himmel
 834	Morgen am Himmel
 835	Prognose · {0}
@@ -808,10 +807,6 @@
 841	Arbeit und Geld
 842	Deine besten Tage
 843	Eine Zeit zum Strahlen
-844	Diese Woche bewegt sich die Energie beruflich zu deinen Gunsten, auch wenn dein Herz nach Ruhe 
-845	und ehrlichen Gesprächen verlangt. Mitte der Woche kommt eine Nachricht, die deine Pläne ändert.
-846	Wochen- und Monatsprognose
-847	Liebe, Arbeit, Wohlbefinden und deine besten Tage, jede Woche und jeden Monat neu geschrieben für {0}.
 848	Ratgeber
 849	Alles, was du in Signo siehst, in zwei Minuten erklärt.
 850	Erklärung ansehen
@@ -919,8 +914,6 @@
 956	Code
 957	Schließen
 958	Einlösen
-959	Deine Daten ändern?
-960	Du gibst deinen Namen und dein Geburtsdatum erneut ein.
 961	Deine Erfolge
 962	{0} von {1} erreicht
 963	App-Design
@@ -1394,3 +1387,56 @@
 1475	Dein Tageshoroskop beim Aufwachen. Jederzeit abschaltbar.
 1476	{0}, deine Woche: {1}
 1477	Deine besten Tage: {0}
+1478	Dein Datum bleibt in diesem Browser. Kein Konto nötig.
+1479	Heute nach deinem Geschmack
+1480	Wähle, was du unter Heute sehen willst. Das Tageshoroskop ist immer da.
+1481	Heute anpassen
+1482	In {0} Tagen
+1483	DEIN {0} IN SIGNO
+1484	Tage in Folge
+1485	Tage im Tagebuch
+1486	Challenges geschafft
+1487	deine häufigste Stimmung
+1488	Mein Jahr teilen
+1489	Dein astrales Jahr
+1490	Dein astrales Jahr · Premium
+1491	Von {0} {1} bis {0} {2}
+1492	Von Geburtstag zu Geburtstag: die Stimmung deines Jahres, Liebe, Arbeit und die wichtigsten Monate, nach dem echten Himmel dieser zwölf Monate.
+1493	Mein astrales Jahr lesen
+1494	 · umgekehrt
+1495	Kopiert
+1496	Signo-Antwort melden
+1497	erreicht
+1498	Dein Tag und deine Deutung
+1499	Schreib ein paar Tage lang, wie es lief, und sieh, wie viele zu deinem Horoskop passen.
+1500	In den letzten 30 Tagen passten {0} von {1} zu deinem Horoskop.
+1501	passte zu deiner Deutung
+1502	passte nicht zu deiner Deutung
+1503	{0}, heute strahlt die Liebe
+1504	{0}, heute läuft es im Job
+1505	{0}, heute hast du Energie
+1506	{0}, heute lieber langsam
+1507	Meine Woche in Signo: {0}
+1508	Meine Woche in Signo: {0} · {1} von {2} Tagen passten zu meinem Horoskop
+1509	Deine Woche
+1510	Meine Woche teilen
+1511	Tag 2: Mit wem passt du?
+1512	Sieh dir deine Kompatibilität mit jemandem an, den du kennst.
+1513	Kompatibilität ansehen
+1514	Tag 3: Frag das Tarot
+1515	Stell eine Ja-Nein-Frage und zieh eine Karte.
+1516	Tag 4: Dein Tagebuch
+1517	Notiere, wie dein Tag war, und schau, ob er zum Horoskop passt.
+1518	Schreiben
+1519	Tag 5: Dein Geburtshoroskop
+1520	Deine Sonne ist erst der Anfang: Sieh dir Mond und Aszendent an.
+1521	Mein Horoskop ansehen
+1522	Frag das Tarot
+1523	✨ Heute seid du und {0} auf einer Wellenlänge. Schreib eine Nachricht.
+1524	Monats- und Jahresprognose, {0} Fragen am Tag und keine Werbung
+1525	Die Energie bewegt sich beruflich zu deinen Gunsten, auch wenn dein Herz nach Ruhe und ehrlichen Gesprächen verlangt. Eine Nachricht ändert deine Pläne.
+1526	Dein Monat und dein Jahr
+1527	Liebe, Arbeit, Wohlbefinden und deine besten Tage des Monats und des Jahres, geschrieben für {0}. Die Woche ist kostenlos.
+1528	{0} entfernen
+1529	Vorheriger Monat
+1530	Nächster Monat

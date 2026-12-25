@@ -796,7 +796,6 @@
 829	Apprendre l'astrologie
 830	Signes, planètes et maisons expliqués simplement
 831	Débloque tout avec Premium
-832	Prévisions de l'année, questions illimitées et sans pub
 833	Aujourd'hui dans le ciel
 834	Demain dans le ciel
 835	Prévisions · {0}
@@ -808,10 +807,6 @@
 841	Travail et argent
 842	Tes meilleurs jours
 843	Une période pour briller
-844	Cette semaine, l'énergie joue en ta faveur côté professionnel, même si ton cœur réclame du calme 
-845	et des conversations sincères. En milieu de semaine, une nouvelle change tes plans.
-846	Prévisions hebdomadaires et mensuelles
-847	Amour, travail, bien-être et tes meilleurs jours, écrits chaque semaine et chaque mois pour {0}.
 848	Guide
 849	Tout ce que tu vois dans Signo, expliqué en deux minutes.
 850	Voir l'explication
@@ -919,8 +914,6 @@
 956	Code
 957	Fermer
 958	Valider
-959	Modifier tes données ?
-960	Tu saisiras à nouveau ton prénom et ta date de naissance.
 961	Tes succès
 962	{0} sur {1} obtenus
 963	Thème de l'app
@@ -1394,3 +1387,56 @@
 1475	Ton horoscope du jour au réveil. Tu peux le désactiver quand tu veux.
 1476	{0}, ta semaine : {1}
 1477	Tes meilleurs jours : {0}
+1478	Votre date reste dans ce navigateur. Pas besoin de compte.
+1479	Aujourd'hui à votre goût
+1480	Choisissez ce que vous voulez voir dans Aujourd'hui. L'horoscope du jour est toujours là.
+1481	Personnaliser Aujourd'hui
+1482	Dans {0} jours
+1483	VOTRE {0} DANS SIGNO
+1484	jours d'affilée
+1485	jours dans votre journal
+1486	défis relevés
+1487	votre humeur habituelle
+1488	Partager mon année
+1489	Ton année astrale
+1490	Ton année astrale · Premium
+1491	De {0} {1} à {0} {2}
+1492	D'anniversaire à anniversaire : le ton de ton année, l'amour, le travail et les mois clés, avec le vrai ciel de ces douze mois.
+1493	Lire mon année astrale
+1494	 · inversée
+1495	Copié
+1496	Signaler une réponse de Signo
+1497	obtenu
+1498	Votre journée et votre lecture
+1499	Notez comment se passent quelques jours et voyez combien correspondent à votre horoscope.
+1500	Ces 30 derniers jours, {0} sur {1} correspondaient à votre horoscope.
+1501	correspondait à votre lecture
+1502	ne correspondait pas à votre lecture
+1503	{0}, l’amour brille pour toi aujourd’hui
+1504	{0}, ton travail brille aujourd’hui
+1505	{0}, tu as de l’énergie aujourd’hui
+1506	{0}, aujourd’hui, vas-y doucement
+1507	Ma semaine sur Signo : {0}
+1508	Ma semaine sur Signo : {0} · {1} jours sur {2} collaient à mon horoscope
+1509	Ta semaine
+1510	Partager ma semaine
+1511	Jour 2 : avec qui tu t’entends ?
+1512	Regarde ta compatibilité avec quelqu’un que tu connais.
+1513	Voir la compatibilité
+1514	Jour 3 : interroge le tarot
+1515	Pose une question oui ou non et tire une carte.
+1516	Jour 4 : ton journal
+1517	Note comment s’est passée ta journée et vois si elle colle à ton horoscope.
+1518	Écrire
+1519	Jour 5 : ton thème natal
+1520	Ton Soleil n’est qu’un début : découvre ta Lune et ton ascendant.
+1521	Voir mon thème
+1522	Interroge le tarot
+1523	✨ Aujourd’hui, {0} et toi êtes sur la même longueur d’onde. Envoie un message.
+1524	Prévisions du mois et de l'année, {0} questions par jour et sans pub
+1525	L'énergie joue en ta faveur côté professionnel, même si ton cœur réclame du calme et des conversations sincères. Une nouvelle change tes plans.
+1526	Ton mois et ton année
+1527	Amour, travail, bien-être et tes meilleurs jours du mois et de l'année, écrits pour {0}. La semaine est gratuite.
+1528	Retirer {0}
+1529	Mois précédent
+1530	Mois suivant

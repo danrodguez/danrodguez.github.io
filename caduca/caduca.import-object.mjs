@@ -1,7 +1,7 @@
 
-import * as Li9za2lrby5tanM from './skiko.mjs?v=39f50ef76f';
+import * as Li9za2lrby5tanM from './skiko.mjs?v=a06657ee24';
 import * as QGpzLWpvZGEvY29yZQ from '@js-joda/core';
-import * as d2FzbTpqcy1zdHJpbmc from './caduca.js-builtins.mjs?v=39f50ef76f';
+import * as d2FzbTpqcy1zdHJpbmc from './caduca.js-builtins.mjs?v=a06657ee24';
 
 const wasmJsTag = WebAssembly.JSTag;
 const wasmTag = wasmJsTag ?? new WebAssembly.Tag({ parameters: ['externref'] });
@@ -291,6 +291,7 @@ const js_code = {
     'org.w3c.dom.setData_$external_fun' : (_this, p0, p1) => _this.setData(p0, p1),
     'org.w3c.dom.navigator_$external_prop_getter' : (_this) => _this.navigator,
     'org.w3c.dom.devicePixelRatio_$external_prop_getter' : (_this) => _this.devicePixelRatio,
+    'org.w3c.dom.open_$external_fun' : (_this, p0, p1, p2, isDefault0, isDefault1, isDefault2) => _this.open(isDefault0 ? undefined : p0, isDefault1 ? undefined : p1, isDefault2 ? undefined : p2, ),
     'org.w3c.dom.requestAnimationFrame_$external_fun' : (_this, p0) => _this.requestAnimationFrame(p0),
     'org.w3c.dom.matchMedia_$external_fun' : (_this, p0) => _this.matchMedia(p0),
     'org.w3c.dom.getComputedStyle_$external_fun' : (_this, p0, p1, isDefault0) => _this.getComputedStyle(p0, isDefault0 ? undefined : p1, ),
@@ -689,6 +690,21 @@ const js_code = {
     'com.danielrp.caduca.platform.afterFrame' : (callback) => { setTimeout(function () { callback(); }, 50) },
     'com.danielrp.caduca.web.appUrl' : () => location.origin + location.pathname,
     'com.danielrp.caduca.web.randomToken' : () => Array.from(crypto.getRandomValues(new Uint8Array(16)), function (b) { return b.toString(16).padStart(2, '0'); }).join(''),
+    'com.danielrp.caduca.web.goTo' : (url) => { location.assign(url) },
+    'com.danielrp.caduca.web.saveVerifier' : (app, verifier) => { sessionStorage.setItem(app + '.apple', verifier) },
+    'com.danielrp.caduca.web.takeVerifier' : (app) => {
+        var v = sessionStorage.getItem(app + '.apple') || '';
+        sessionStorage.removeItem(app + '.apple');
+        return v;
+    },
+    'com.danielrp.caduca.web.appleToken' : () => {
+        var hash = new URLSearchParams(location.hash.slice(1));
+        if (!hash.has('apple') && !hash.has('apple_error')) return '';
+        window.__appleName = hash.get('name') || '';
+        history.replaceState(null, '', location.pathname + location.search);
+        return hash.get('apple') || '';
+    },
+    'com.danielrp.caduca.web.appleName' : () => window.__appleName || '',
     'com.danielrp.caduca.web.saveState' : (app, state) => { sessionStorage.setItem(app + '.oauth', state) },
     'com.danielrp.caduca.web.goToGoogle' : (clientId, redirect, state, nonce) => { {
             var p = new URLSearchParams({
@@ -714,7 +730,20 @@ const js_code = {
     'com.danielrp.caduca.web.onVisible' : (callback) => { document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') callback(); }) },
     'com.danielrp.caduca.web.hideSplash' : () => { { var s = document.getElementById('splash'); if (s) s.remove(); } },
     'com.danielrp.caduca.web.shareText' : (text) => { { if (navigator.share) navigator.share({ text: text }).catch(function () {}); else if (navigator.clipboard) navigator.clipboard.writeText(text); } },
-    'com.danielrp.caduca.web.openUrlJs' : (url) => { window.open(url, '_blank', 'noopener') }
+    'com.danielrp.caduca.web.openUrlJs' : (url) => { window.open(url, '_blank', 'noopener') },
+    'com.danielrp.caduca.web.canListen' : () => !!(window.SpeechRecognition || window.webkitSpeechRecognition),
+    'com.danielrp.caduca.web.listenJs' : (lang, done) => { {
+            var R = window.SpeechRecognition || window.webkitSpeechRecognition;
+            var r = new R();
+            r.lang = lang;
+            r.interimResults = false;
+            r.maxAlternatives = 1;
+            var said = '';
+            r.onresult = function (e) { said = e.results[0][0].transcript || ''; };
+            r.onend = function () { done(said); };
+            r.onerror = function () { };
+            try { r.start(); } catch (e) { done(''); }
+        } }
 }
 
 const StringConstantsProxy = new Proxy({}, {

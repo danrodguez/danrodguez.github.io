@@ -796,7 +796,6 @@
 829	Learn astrology
 830	Signs, planets and houses made easy
 831	Unlock everything with Premium
-832	Yearly forecast, unlimited questions and no ads
 833	Today in the sky
 834	Tomorrow in the sky
 835	Forecast · {0}
@@ -808,10 +807,6 @@
 841	Work and money
 842	Your best days
 843	A time to shine
-844	This week the energy moves in your favor at work, although your heart asks for calm 
-845	and honest conversations. Midweek, some news arrives that changes your plans.
-846	Weekly and monthly forecast
-847	Love, work, wellbeing and your best days, written every week and every month for {0}.
 848	Guide
 849	Everything you see in Signo, explained in two minutes.
 850	See explanation
@@ -919,8 +914,6 @@
 956	Code
 957	Close
 958	Redeem
-959	Change your details?
-960	You'll enter your name and date of birth again.
 961	Your achievements
 962	{0} of {1} unlocked
 963	App theme
@@ -1394,3 +1387,56 @@
 1475	Your daily horoscope when you wake up. Turn it off any time.
 1476	{0}, your week: {1}
 1477	Your best days: {0}
+1478	Your date stays in this browser. No account needed.
+1479	Today your way
+1480	Choose what you want to see in Today. The daily horoscope is always there.
+1481	Customize Today
+1482	In {0} days
+1483	YOUR {0} IN SIGNO
+1484	days in a row
+1485	days in your journal
+1486	challenges done
+1487	your usual mood
+1488	Share my year
+1489	Your astral year
+1490	Your astral year · Premium
+1491	From {0} {1} to {0} {2}
+1492	Birthday to birthday: the tone of your year, love, work and the key months, from the real sky of those twelve months.
+1493	Read my astral year
+1494	 · reversed
+1495	Copied
+1496	Report a Signo answer
+1497	achieved
+1498	Your day and your reading
+1499	Write how a few days went and you’ll see how many match what your horoscope said.
+1500	In the last 30 days, {0} of {1} matched your horoscope.
+1501	matched your reading
+1502	didn’t match your reading
+1503	{0}, love shines for you today
+1504	{0}, work shines for you today
+1505	{0}, you’re full of energy today
+1506	{0}, take it easy today
+1507	My week on Signo: {0}
+1508	My week on Signo: {0} · {1} of {2} days matched my horoscope
+1509	Your week
+1510	Share my week
+1511	Day 2: who do you click with?
+1512	Check your compatibility with someone you know.
+1513	See compatibility
+1514	Day 3: ask the tarot
+1515	Ask a yes-or-no question and draw a card.
+1516	Day 4: your journal
+1517	Note how today went and see if it matches your horoscope.
+1518	Write
+1519	Day 5: your birth chart
+1520	Your Sun is just the start: see your Moon and rising sign.
+1521	See my chart
+1522	Ask the tarot
+1523	✨ You and {0} are on the same wave today. Send a message.
+1524	Monthly and yearly forecast, {0} questions a day and no ads
+1525	The energy moves in your favor at work, although your heart asks for calm and honest conversations. Some news arrives that changes your plans.
+1526	Your month and your year
+1527	Love, work, wellbeing and your best days of the month and the year, written for {0}. The weekly forecast is free.
+1528	Remove {0}
+1529	Previous month
+1530	Next month
