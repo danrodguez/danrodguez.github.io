@@ -1,7 +1,7 @@
 
-import * as Li9za2lrby5tanM from './skiko.mjs?v=7b04b2e550';
+import * as Li9za2lrby5tanM from './skiko.mjs?v=dfebc014a2';
 import * as QGpzLWpvZGEvY29yZQ from '@js-joda/core';
-import * as d2FzbTpqcy1zdHJpbmc from './cumple.js-builtins.mjs?v=7b04b2e550';
+import * as d2FzbTpqcy1zdHJpbmc from './cumple.js-builtins.mjs?v=dfebc014a2';
 
 const wasmJsTag = WebAssembly.JSTag;
 const wasmTag = wasmJsTag ?? new WebAssembly.Tag({ parameters: ['externref'] });
@@ -689,6 +689,21 @@ const js_code = {
     'com.danielrp.cumple.platform.afterFrame' : (callback) => { setTimeout(function () { callback(); }, 50) },
     'com.danielrp.cumple.web.appUrl' : () => location.origin + location.pathname,
     'com.danielrp.cumple.web.randomToken' : () => Array.from(crypto.getRandomValues(new Uint8Array(16)), function (b) { return b.toString(16).padStart(2, '0'); }).join(''),
+    'com.danielrp.cumple.web.goTo' : (url) => { location.assign(url) },
+    'com.danielrp.cumple.web.saveVerifier' : (app, verifier) => { sessionStorage.setItem(app + '.apple', verifier) },
+    'com.danielrp.cumple.web.takeVerifier' : (app) => {
+        var v = sessionStorage.getItem(app + '.apple') || '';
+        sessionStorage.removeItem(app + '.apple');
+        return v;
+    },
+    'com.danielrp.cumple.web.appleToken' : () => {
+        var hash = new URLSearchParams(location.hash.slice(1));
+        if (!hash.has('apple') && !hash.has('apple_error')) return '';
+        window.__appleName = hash.get('name') || '';
+        history.replaceState(null, '', location.pathname + location.search);
+        return hash.get('apple') || '';
+    },
+    'com.danielrp.cumple.web.appleName' : () => window.__appleName || '',
     'com.danielrp.cumple.web.saveState' : (app, state) => { sessionStorage.setItem(app + '.oauth', state) },
     'com.danielrp.cumple.web.goToGoogle' : (clientId, redirect, state, nonce) => { {
             var p = new URLSearchParams({
@@ -714,6 +729,19 @@ const js_code = {
     'com.danielrp.cumple.web.onVisible' : (callback) => { document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') callback(); }) },
     'com.danielrp.cumple.web.hideSplash' : () => { { var s = document.getElementById('splash'); if (s) s.remove(); } },
     'com.danielrp.cumple.web.shareText' : (text) => { { if (navigator.share) navigator.share({ text: text }).catch(function () {}); else if (navigator.clipboard) navigator.clipboard.writeText(text); } },
+    'com.danielrp.cumple.web.pickTextFile' : (done) => { {
+            var input = document.createElement('input');
+            input.type = 'file';
+            input.accept = '.ics,.ical,.ifb,.icalendar,text/calendar';
+            input.onchange = function () {
+                var file = input.files && input.files[0];
+                if (!file || file.size > 5000000) return;
+                var reader = new FileReader();
+                reader.onload = function () { done(String(reader.result)); };
+                reader.readAsText(file);
+            };
+            input.click();
+        } },
     'com.danielrp.cumple.web.openUrlJs' : (url) => { window.open(url, '_blank', 'noopener') }
 }
 

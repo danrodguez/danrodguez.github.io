@@ -1,7 +1,7 @@
 
-import * as Li9za2lrby5tanM from './skiko.mjs?v=63d01ab984';
+import * as Li9za2lrby5tanM from './skiko.mjs?v=b484af1cce';
 import * as QGpzLWpvZGEvY29yZQ from '@js-joda/core';
-import * as d2FzbTpqcy1zdHJpbmc from './wifi.js-builtins.mjs?v=63d01ab984';
+import * as d2FzbTpqcy1zdHJpbmc from './wifi.js-builtins.mjs?v=b484af1cce';
 
 const wasmJsTag = WebAssembly.JSTag;
 const wasmTag = wasmJsTag ?? new WebAssembly.Tag({ parameters: ['externref'] });
@@ -687,6 +687,21 @@ const js_code = {
     'com.danielrp.wifi.platform.afterFrame' : (callback) => { setTimeout(function () { callback(); }, 50) },
     'com.danielrp.wifi.web.appUrl' : () => location.origin + location.pathname,
     'com.danielrp.wifi.web.randomToken' : () => Array.from(crypto.getRandomValues(new Uint8Array(16)), function (b) { return b.toString(16).padStart(2, '0'); }).join(''),
+    'com.danielrp.wifi.web.goTo' : (url) => { location.assign(url) },
+    'com.danielrp.wifi.web.saveVerifier' : (app, verifier) => { sessionStorage.setItem(app + '.apple', verifier) },
+    'com.danielrp.wifi.web.takeVerifier' : (app) => {
+        var v = sessionStorage.getItem(app + '.apple') || '';
+        sessionStorage.removeItem(app + '.apple');
+        return v;
+    },
+    'com.danielrp.wifi.web.appleToken' : () => {
+        var hash = new URLSearchParams(location.hash.slice(1));
+        if (!hash.has('apple') && !hash.has('apple_error')) return '';
+        window.__appleName = hash.get('name') || '';
+        history.replaceState(null, '', location.pathname + location.search);
+        return hash.get('apple') || '';
+    },
+    'com.danielrp.wifi.web.appleName' : () => window.__appleName || '',
     'com.danielrp.wifi.web.saveState' : (app, state) => { sessionStorage.setItem(app + '.oauth', state) },
     'com.danielrp.wifi.web.goToGoogle' : (clientId, redirect, state, nonce) => { {
             var p = new URLSearchParams({
@@ -712,7 +727,8 @@ const js_code = {
     'com.danielrp.wifi.web.onVisible' : (callback) => { document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') callback(); }) },
     'com.danielrp.wifi.web.hideSplash' : () => { { var s = document.getElementById('splash'); if (s) s.remove(); } },
     'com.danielrp.wifi.web.shareText' : (text) => { { if (navigator.share) navigator.share({ text: text }).catch(function () {}); else if (navigator.clipboard) navigator.clipboard.writeText(text); } },
-    'com.danielrp.wifi.web.openUrlJs' : (url) => { window.open(url, '_blank', 'noopener') }
+    'com.danielrp.wifi.web.openUrlJs' : (url) => { window.open(url, '_blank', 'noopener') },
+    'com.danielrp.wifi.web.downloadFile' : (name, mime, content) => { { var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([content], { type: mime })); a.download = name; document.body.appendChild(a); a.click(); a.remove(); } }
 }
 
 const StringConstantsProxy = new Proxy({}, {

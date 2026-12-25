@@ -3,12 +3,12 @@
 try {
   const JSJoda = await import('@js-joda/core');
   globalThis.JSJoda = JSJoda;
-  await import('./js-joda-timezone.min.js?v=402d23496e');
+  await import('./js-joda-timezone.min.js?v=652c6c9f24');
   console.log('boot: tz ok');
-  await import('./menu.mjs?v=402d23496e');
+  await import('./menu.mjs?v=652c6c9f24');
   console.log('boot: app module ok');
   if (location.search.indexOf('debug') >= 0) {
-    const skiko = await import('./skiko.mjs?v=402d23496e');
+    const skiko = await import('./skiko.mjs?v=652c6c9f24');
     console.log('boot: skiko patched ' + String(skiko.skia_memGetChar).includes('finally'));
   }
 } catch (error) {

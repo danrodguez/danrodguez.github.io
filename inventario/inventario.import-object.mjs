@@ -1,7 +1,7 @@
 
-import * as Li9za2lrby5tanM from './skiko.mjs?v=284a1a5684';
+import * as Li9za2lrby5tanM from './skiko.mjs?v=75f1677d2d';
 import * as QGpzLWpvZGEvY29yZQ from '@js-joda/core';
-import * as d2FzbTpqcy1zdHJpbmc from './inventario.js-builtins.mjs?v=284a1a5684';
+import * as d2FzbTpqcy1zdHJpbmc from './inventario.js-builtins.mjs?v=75f1677d2d';
 
 const wasmJsTag = WebAssembly.JSTag;
 const wasmTag = wasmJsTag ?? new WebAssembly.Tag({ parameters: ['externref'] });
@@ -689,6 +689,21 @@ const js_code = {
     'com.danielrp.inventario.platform.afterFrame' : (callback) => { setTimeout(function () { callback(); }, 50) },
     'com.danielrp.inventario.web.appUrl' : () => location.origin + location.pathname,
     'com.danielrp.inventario.web.randomToken' : () => Array.from(crypto.getRandomValues(new Uint8Array(16)), function (b) { return b.toString(16).padStart(2, '0'); }).join(''),
+    'com.danielrp.inventario.web.goTo' : (url) => { location.assign(url) },
+    'com.danielrp.inventario.web.saveVerifier' : (app, verifier) => { sessionStorage.setItem(app + '.apple', verifier) },
+    'com.danielrp.inventario.web.takeVerifier' : (app) => {
+        var v = sessionStorage.getItem(app + '.apple') || '';
+        sessionStorage.removeItem(app + '.apple');
+        return v;
+    },
+    'com.danielrp.inventario.web.appleToken' : () => {
+        var hash = new URLSearchParams(location.hash.slice(1));
+        if (!hash.has('apple') && !hash.has('apple_error')) return '';
+        window.__appleName = hash.get('name') || '';
+        history.replaceState(null, '', location.pathname + location.search);
+        return hash.get('apple') || '';
+    },
+    'com.danielrp.inventario.web.appleName' : () => window.__appleName || '',
     'com.danielrp.inventario.web.saveState' : (app, state) => { sessionStorage.setItem(app + '.oauth', state) },
     'com.danielrp.inventario.web.goToGoogle' : (clientId, redirect, state, nonce) => { {
             var p = new URLSearchParams({
@@ -715,7 +730,20 @@ const js_code = {
     'com.danielrp.inventario.web.hideSplash' : () => { { var s = document.getElementById('splash'); if (s) s.remove(); } },
     'com.danielrp.inventario.web.shareText' : (text) => { { if (navigator.share) navigator.share({ text: text }).catch(function () {}); else if (navigator.clipboard) navigator.clipboard.writeText(text); } },
     'com.danielrp.inventario.web.openUrlJs' : (url) => { window.open(url, '_blank', 'noopener') },
-    'com.danielrp.inventario.web.downloadFile' : (name, mime, content) => { { var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([content], { type: mime })); a.download = name; document.body.appendChild(a); a.click(); a.remove(); } }
+    'com.danielrp.inventario.web.downloadFile' : (name, mime, content) => { { var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([content], { type: mime })); a.download = name; document.body.appendChild(a); a.click(); a.remove(); } },
+    'com.danielrp.inventario.web.canListen' : () => !!(window.SpeechRecognition || window.webkitSpeechRecognition),
+    'com.danielrp.inventario.web.listenJs' : (lang, done) => { {
+            var R = window.SpeechRecognition || window.webkitSpeechRecognition;
+            var r = new R();
+            r.lang = lang;
+            r.interimResults = false;
+            r.maxAlternatives = 1;
+            var said = '';
+            r.onresult = function (e) { said = e.results[0][0].transcript || ''; };
+            r.onend = function () { done(said); };
+            r.onerror = function () { };
+            try { r.start(); } catch (e) { done(''); }
+        } }
 }
 
 const StringConstantsProxy = new Proxy({}, {
