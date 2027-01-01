@@ -80,6 +80,8 @@ IOS = {
         2: ('i_peso', 0, (0, 0, 1240), '#1F8A70', '#FFFFFF', -2, ('¿Está en<br>su peso?', 'La gráfica, con Premium'), ('Are they at<br>a good weight?', 'Chart included in Premium')),
         3: ('i_ficha', 1900, 1, '#FFD9E3', '#2A2A5C', 2, ('Que no falte<br>el pienso', 'Aviso una semana antes'), ('Never run out<br>of food', 'A reminder a week ahead'))},
     'turnos': {
+        0: ('1_inicio', 0, {'es': (664, 1302), 'en': (664, 1302)}, '#FFB627', '#14213D', -2, ('Tu mes de turnos,<br>de un vistazo', 'Mañanas, tardes, noches y libres'), ('Your month of shifts<br>at a glance', 'Mornings, afternoons, nights, off')),
+        3: ('6_resumen', 0, 0, '#E76F51', '#FFFFFF', 2, ('Tus horas,<br>ya sumadas', 'Noches, festivos y horas extra'), ('Your hours,<br>added up', 'Nights, holidays and overtime')),
         2: ('i_hoy', 0, 0, '#14213D', '#FFFFFF', -2, ('Tu día,<br>lo primero', 'Ficha y apunta las horas extra'), ('Your day<br>comes first', 'Clock in and log overtime')),
         4: ('i_calendario', 0, 1, '#A8DCD1', '#14213D', -2, ('Tus turnos en<br>tu calendario', 'Y se actualizan solos'), ('Your shifts in<br>your calendar', 'And they update themselves'))},
     'wifi': {
@@ -218,10 +220,10 @@ def make_ios(app):
         for i, (name, (_, _, _, bg, ink, *_), (title, sub)) in enumerate(pads):
             im = screen(app, lang, name); paper = '#%02x%02x%02x' % im.getpixel((10, 60)); W, H = 2048, 2732
             page(css, W, H, f"""<div style='position:absolute;inset:0;background:{bg}'></div>{motif(a['motif'], W, H, ink)}
-<div style='position:absolute;left:150px;top:130px;color:{ink}'>
-<div data-fit=1748 style='font-weight:800;font-size:170px;line-height:1.04;letter-spacing:-1px;white-space:nowrap;width:1748px'>{title.replace('<br>', ' ')}</div>
-<div data-fit=1748 style='font-weight:600;font-size:76px;margin-top:30px;white-space:nowrap;width:1748px'>{sub}</div></div>
-<div style='position:absolute;left:150px;top:530px;width:1748px;height:2400px;border-radius:80px 80px 0 0;background:#0B0F18;padding:36px 36px 0;box-shadow:0 0 90px rgba(0,0,0,.25)'>
+<div style='position:absolute;left:150px;top:160px;color:{ink}'>
+<div data-fit=1748 style='font-weight:800;font-size:220px;line-height:1.04;letter-spacing:-2px;white-space:nowrap;width:1748px'>{title}</div>
+<div data-fit=1748 style='font-weight:600;font-size:92px;margin-top:40px;white-space:nowrap;width:1748px'>{sub}</div></div>
+<div style='position:absolute;left:150px;top:900px;width:1748px;height:2400px;border-radius:80px 80px 0 0;background:#0B0F18;padding:36px 36px 0;box-shadow:0 0 90px rgba(0,0,0,.25)'>
 <div style='border-radius:46px 46px 0 0;overflow:hidden;height:100%;background:{paper}'><img src='{uri(im)}' style='width:100%;display:block'></div></div>""",
                  STORE / app / lang / f'ipad-{i + 1}.png')
 
