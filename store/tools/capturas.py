@@ -70,6 +70,9 @@ APPS = {
 
 # App Store: cambia solo las capturas que en iPhone son distintas (sin escáner, fotos, etiquetas QR, señal ni despertador)
 IOS = {
+    'desaparecidos': {
+        1: ('t_aviso', 1040, {'es': (1967, 2333), 'en': (1895, 2261)}, '#C8372F', '#FFFFFF', 2, ('¿Lo has visto?<br>Avisa al momento', 'Le llega a quien lo busca'), ('Seen them?<br>Say so right away', 'It goes to whoever is looking')),
+        2: ('t_recorrido', 1080, {'es': (1322, 2250), 'en': (1490, 2418)}, '#1B2A3A', '#FFFFFF', -2, ('Cada pista,<br>en el mapa', 'Solo lo ve quien publicó el aviso'), ('Every sighting<br>on the map', 'Only whoever posted it can see it'))},
     'caduca': {1: ('i_cenas', 0, 0, '#1F5A43', '#FFFFFF', 2, ('¿Qué ceno<br>hoy?', 'Con lo que caduca antes'), ('What’s for<br>dinner?', 'With what expires first'))},
     'inventario': {
         2: ('i_habitacion', 0, 0, '#1F344E', '#FFFFFF', -2, ('Qué hay en<br>cada caja', 'Sin tener que abrirla'), ('What’s in<br>every box', 'Without opening it')),
@@ -91,6 +94,8 @@ IOS = {
         3: ('i_habitacion', 0, 1, '#FFB627', '#12324A', 2, ('Cada habitación,<br>con su nota', 'Y qué hacer para mejorarla'), ('Every room<br>gets a score', 'And how to improve it')),
         4: ('i_resultado', 0, -1, '#FF6B57', '#12324A', -2, ('¿Para qué<br>te da?', 'Series, videollamadas o juegos'), ('What is it<br>good for?', 'Series, video calls or games'))},
 }
+# el texto de debajo de la tarjeta nombra otra plataforma
+IOS_CUT = {('wifi', 1)}
 IPHONE = 'iphone' in sys.argv
 
 
@@ -204,6 +209,7 @@ def make_ios(app):
             im = screen(app, lang, name); title, sub = copy[l]
             if top: im = im.crop((0, top, im.width, im.height))
             pop, center = piece(im, which, lang)
+            if (app, i) in IOS_CUT: im = im.crop((0, 0, im.width, int(center + pop.height / 2)))
             W, H, y, inner = 1320, 2868, 760, 1068
             tall = 1230 * pop.height / pop.width
             lift = max(y + 150, min(y + 50 + center * inner / im.width - tall / 2, H - 90 - tall))
