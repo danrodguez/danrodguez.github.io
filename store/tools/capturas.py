@@ -2,6 +2,8 @@
 
 Entrada: pantallas de ScreensTest (STORE_LANG=es|en) en <trabajo>/<Repo>/app/build/screenshots/store/<idioma>/.
 Uso: python3 capturas.py <trabajo> [apps separadas por comas] [cartas]
+Con «iphone» escribe las de la App Store (store/<app>/{es,en}/iphone-N.png e ipad-N.png) con APPS_IOS: solo pantallas que
+existen en iPhone. Las pantallas i_* y p_* salen de store/tools/pantallas_iphone.py, que las añade a una copia de ScreensTest.
 Las fotos de ejemplo están en store/tools/fotos (variable STORE_PHOTOS de ScreensTest).
 Con «cartas» solo escribe las tarjetas que encuentra en cada pantalla, para elegir la que se agranda.
 """
@@ -65,6 +67,36 @@ APPS = {
         ('2_resultado', 0, -1, '#FF6B57', '#12324A', -2, ('Datos claros<br>para reclamar', 'Informe para tu compañía'), ('Clear figures<br>to complain with', 'A report for your provider')),
     ]),
 }
+
+# App Store: cambia solo las capturas que en iPhone son distintas (sin escáner, fotos, etiquetas QR, señal ni despertador)
+IOS = {
+    'desaparecidos': {
+        1: ('t_aviso', 1040, {'es': (1967, 2333), 'en': (1895, 2261)}, '#C8372F', '#FFFFFF', 2, ('¿Lo has visto?<br>Avisa al momento', 'Le llega a quien lo busca'), ('Seen them?<br>Say so right away', 'It goes to whoever is looking')),
+        2: ('t_recorrido', 1080, {'es': (1322, 2250), 'en': (1490, 2418)}, '#1B2A3A', '#FFFFFF', -2, ('Cada pista,<br>en el mapa', 'Solo lo ve quien publicó el aviso'), ('Every sighting<br>on the map', 'Only whoever posted it can see it'))},
+    'caduca': {1: ('i_cenas', 0, 0, '#1F5A43', '#FFFFFF', 2, ('¿Qué ceno<br>hoy?', 'Con lo que caduca antes'), ('What’s for<br>dinner?', 'With what expires first'))},
+    'inventario': {
+        2: ('i_habitacion', 0, 0, '#1F344E', '#FFFFFF', -2, ('Qué hay en<br>cada caja', 'Sin tener que abrirla'), ('What’s in<br>every box', 'Without opening it')),
+        3: ('i_ficha', 0, 0, '#D9643A', '#FFFFFF', 2, ('Precio y garantía,<br>a mano', 'Y aviso un mes antes'), ('Price and warranty<br>at hand', 'And a reminder a month ahead'))},
+    'mascotas': {
+        0: ('i_inicio', 0, 0, '#6A5AE0', '#FFFFFF', -2, ('Sus cuidados,<br>siempre a tiempo', 'Vacunas, pipetas y veterinario'), ('Pet care,<br>right on time', 'Vaccines, flea drops and vet')),
+        1: ('i_ficha', 0, 0, '#FFA552', '#2A2A5C', 2, ('Toda su ficha<br>en el bolsillo', 'Chip, veterinario y alergias'), ('Their full profile<br>in your pocket', 'Chip, vet and allergies')),
+        2: ('i_peso', 0, (0, 0, 1240), '#1F8A70', '#FFFFFF', -2, ('¿Está en<br>su peso?', 'La gráfica, con Premium'), ('Are they at<br>a good weight?', 'Chart included in Premium')),
+        3: ('i_ficha', 1900, 1, '#FFD9E3', '#2A2A5C', 2, ('Que no falte<br>el pienso', 'Aviso una semana antes'), ('Never run out<br>of food', 'A reminder a week ahead'))},
+    'turnos': {
+        0: ('1_inicio', 0, {'es': (664, 1302), 'en': (664, 1302)}, '#FFB627', '#14213D', -2, ('Tu mes de turnos,<br>de un vistazo', 'Mañanas, tardes, noches y libres'), ('Your month of shifts<br>at a glance', 'Mornings, afternoons, nights, off')),
+        3: ('6_resumen', 0, 0, '#E76F51', '#FFFFFF', 2, ('Tus horas,<br>ya sumadas', 'Noches, festivos y horas extra'), ('Your hours,<br>added up', 'Nights, holidays and overtime')),
+        2: ('i_hoy', 0, 0, '#14213D', '#FFFFFF', -2, ('Tu día,<br>lo primero', 'Ficha y apunta las horas extra'), ('Your day<br>comes first', 'Clock in and log overtime')),
+        4: ('i_calendario', 0, 1, '#A8DCD1', '#14213D', -2, ('Tus turnos en<br>tu calendario', 'Y se actualizan solos'), ('Your shifts in<br>your calendar', 'And they update themselves'))},
+    'wifi': {
+        0: ('i_inicio', 0, 0, '#3DDC97', '#12324A', -2, ('¿Dónde falla<br>tu wifi?', 'Habitación por habitación'), ('Where does your<br>wifi fail?', 'Room by room')),
+        1: ('i_midiendo', 0, 1, '#12324A', '#FFFFFF', 2, ('Mide en<br>15 segundos', 'Velocidad y latencia'), ('Test it in<br>15 seconds', 'Speed and latency')),
+        2: ('i_plano', 0, 0, '#6C4BD8', '#FFFFFF', -2, ('El wifi, en el<br>plano de casa', 'Y dónde poner un repetidor'), ('Your wifi on<br>a home plan', 'And where to put a repeater')),
+        3: ('i_habitacion', 0, 1, '#FFB627', '#12324A', 2, ('Cada habitación,<br>con su nota', 'Y qué hacer para mejorarla'), ('Every room<br>gets a score', 'And how to improve it')),
+        4: ('i_resultado', 0, -1, '#FF6B57', '#12324A', -2, ('¿Para qué<br>te da?', 'Series, videollamadas o juegos'), ('What is it<br>good for?', 'Series, video calls or games'))},
+}
+# el texto de debajo de la tarjeta nombra otra plataforma
+IOS_CUT = {('wifi', 1)}
+IPHONE = 'iphone' in sys.argv
 
 
 def uri(im):
@@ -167,15 +199,50 @@ def make(app):
 <div data-fit=500 style='margin-top:44px;width:500px;font-weight:800;font-size:72px;line-height:1.06;white-space:nowrap'>{a['hero'][l]}</div></div>""", out / lang / 'grafico-destacado.png')
 
 
+def make_ios(app):
+    """App Store: iPhone de 6,9" (1320 x 2868) e iPad de 13" (2048 x 2732)."""
+    a = APPS[app]; shots = [IOS.get(app, {}).get(i, s) for i, s in enumerate(a['shots'])]
+    font = lambda w: base64.b64encode((WORK / a['repo'] / f"iosApp/{a['font']}/display-{w}.ttf").read_bytes()).decode()
+    css = ''.join(f'@font-face{{font-family:G;font-weight:{w};src:url(data:font/ttf;base64,{font(w)})}}' for w in (600, 800)) + '*{margin:0;padding:0;box-sizing:border-box}'
+    for l, lang in enumerate(('es', 'en')):
+        for i, (name, top, which, bg, ink, tilt, *copy) in enumerate(shots):
+            im = screen(app, lang, name); title, sub = copy[l]
+            if top: im = im.crop((0, top, im.width, im.height))
+            pop, center = piece(im, which, lang)
+            if (app, i) in IOS_CUT: im = im.crop((0, 0, im.width, int(center + pop.height / 2)))
+            W, H, y, inner = 1320, 2868, 760, 1068
+            tall = 1230 * pop.height / pop.width
+            lift = max(y + 150, min(y + 50 + center * inner / im.width - tall / 2, H - 90 - tall))
+            paper = '#%02x%02x%02x' % im.getpixel((10, 60)); r = 1230 / pop.width
+            page(css, W, H, f"""<div style='position:absolute;inset:0;background:{bg}'></div>{motif(a['motif'], W, H, ink)}
+<div style='position:absolute;left:88px;top:150px;color:{ink}'>
+<div data-fit=1144 style='font-weight:800;font-size:158px;line-height:1.04;letter-spacing:-1px;white-space:nowrap;width:1144px'>{title}</div>
+<div data-fit=1144 style='font-weight:600;font-size:64px;margin-top:34px;white-space:nowrap;width:1144px'>{sub}</div></div>
+<div style='position:absolute;left:106px;top:{y}px;width:1108px;height:2300px;border-radius:96px 96px 0 0;background:#0B0F18;padding:20px 20px 0;box-shadow:0 0 70px rgba(0,0,0,.25)'>
+<div style='border-radius:76px 76px 0 0;overflow:hidden;height:100%;background:{paper};padding-top:30px'><img src='{uri(im.crop((0, 0, im.width, min(im.height, 2500))))}' style='width:100%;display:block'></div></div>
+<img src='{uri(pop)}' style='position:absolute;left:45px;width:1230px;top:{lift:.0f}px;transform:rotate({tilt}deg);border-radius:{RADIUS[app] * r:.0f}px;box-shadow:0 30px 70px rgba(8,12,24,.5),0 0 0 6px {a['dark']}'>""",
+                 STORE / app / lang / f'iphone-{i + 1}.png')
+        pads = (('p_1', shots[0], shots[0][6 + l]), ('p_2', shots[1], ('Y en modo<br>oscuro', 'El mismo inicio, de noche') if l == 0 else ('And in<br>dark mode', 'The same home, at night')))
+        for i, (name, (_, _, _, bg, ink, *_), (title, sub)) in enumerate(pads):
+            im = screen(app, lang, name); paper = '#%02x%02x%02x' % im.getpixel((10, 60)); W, H = 2048, 2732
+            page(css, W, H, f"""<div style='position:absolute;inset:0;background:{bg}'></div>{motif(a['motif'], W, H, ink)}
+<div style='position:absolute;left:150px;top:160px;color:{ink}'>
+<div data-fit=1748 style='font-weight:800;font-size:220px;line-height:1.04;letter-spacing:-2px;white-space:nowrap;width:1748px'>{title}</div>
+<div data-fit=1748 style='font-weight:600;font-size:92px;margin-top:40px;white-space:nowrap;width:1748px'>{sub}</div></div>
+<div style='position:absolute;left:150px;top:900px;width:1748px;height:2400px;border-radius:80px 80px 0 0;background:#0B0F18;padding:36px 36px 0;box-shadow:0 0 90px rgba(0,0,0,.25)'>
+<div style='border-radius:46px 46px 0 0;overflow:hidden;height:100%;background:{paper}'><img src='{uri(im)}' style='width:100%;display:block'></div></div>""",
+                 STORE / app / lang / f'ipad-{i + 1}.png')
+
+
 RADIUS = {'caduca': 14, 'cumple': 66, 'desaparecidos': 12, 'inventario': 12, 'mascotas': 72, 'turnos': 30, 'wifi': 60}
 apps = sys.argv[2].split(',') if len(sys.argv) > 2 else list(APPS)
 if 'cartas' in sys.argv:
     for app in apps:
         for lang in ('es', 'en'):
-            for s in APPS[app]['shots']:
+            for s in ([IOS.get(app, {}).get(i, s) for i, s in enumerate(APPS[app]['shots'])] if IPHONE else APPS[app]['shots']):
                 im = screen(app, lang, s[0]); print(app, lang, s[0], im.size, [(p, q) for p, q in cards(im.crop((0, s[1], im.width, im.height)))])
     sys.exit()
-for app in apps: make(app)
+for app in apps: (make_ios if IPHONE else make)(app)
 (TMP / 'jobs.json').write_text(json.dumps(jobs))
 subprocess.run(['node', '-e', f"""const{{chromium}}=require('playwright');const jobs=require('{TMP}/jobs.json');(async()=>{{const b=await chromium.launch();
 await Promise.all([0,1,2,3].map(async k=>{{const p=await b.newPage();for(let i=k;i<jobs.length;i+=4){{const[h,o,w,t]=jobs[i];await p.setViewportSize({{width:w,height:t}});await p.goto('file://'+h);
