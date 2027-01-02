@@ -3,18 +3,15 @@
 try {
   const JSJoda = await import('@js-joda/core');
   globalThis.JSJoda = JSJoda;
-  await import('./js-joda-timezone.min.js?v=1fbd884f9d');
+  await import('./js-joda-timezone.min.js?v=de38cd0cc1');
   console.log('boot: tz ok');
-  await import('./signo.mjs?v=1fbd884f9d');
+  await import('./signo.mjs?v=de38cd0cc1');
   console.log('boot: app module ok');
   if (location.search.indexOf('debug') >= 0) {
-    const skiko = await import('./skiko.mjs?v=1fbd884f9d');
+    const skiko = await import('./skiko.mjs?v=de38cd0cc1');
     console.log('boot: skiko patched ' + String(skiko.skia_memGetChar).includes('finally'));
   }
 } catch (error) {
   console.error(error);
-  document.getElementById('splash')?.remove();
-  const old = document.getElementById('old');
-  old.style.display = 'flex';
-  document.getElementById('why').textContent = String(error && error.message || error).slice(0, 200);
+  bootFailed(error);
 }

@@ -32,11 +32,12 @@
   #old { display: none; position: fixed; inset: 0; align-items: center; justify-content: center; flex-direction: column;
          color: #fff; text-align: center; padding: 32px; font: 16px system-ui, sans-serif; }
   #old small { opacity: .5; margin-top: 16px; font-size: 12px; }
+  #retry { display: none; margin-top: 20px; min-height: 48px; padding: 0 24px; border: 0; border-radius: 12px; background: #fff; color: #111; font: 600 16px system-ui, sans-serif; cursor: pointer; }
 </style>
 </head>
 <body>
 <div id="splash"><img src="icon-192.png" alt=""><div>Mascotas</div><div class="dot"></div></div>
-<div id="old"><div>Tu navegador no puede abrir Mascotas. Actualízalo o usa la app en tu móvil.</div><small id="why"></small></div>
+<div id="old"><div id="oldText">Tu navegador no puede abrir Mascotas. Actualízalo o usa la app en tu móvil.</div><button id="retry" onclick="location.reload()">Reintentar</button><small id="why"></small></div>
 <script>
   // Diagnostics, only with ?debug in the address: what the browser supports and what failed, on screen.
   if (location.search.indexOf('debug') >= 0) (function () {
@@ -94,7 +95,34 @@
 <script>
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
 </script>
+<script>
+  // Why the app didn't start: a lost connection, which trying again fixes, or a browser that can't run it.
+  window.bootFailed = function (error, lost) {
+    var words = {
+      es: ['No se ha podido cargar Mascotas. Comprueba tu conexión y vuelve a intentarlo.', 'Reintentar'],
+      en: ['Mascotas couldn’t load. Check your connection and try again.', 'Try again'],
+      pt: ['Não foi possível carregar Mascotas. Confira sua conexão e tente de novo.', 'Tentar de novo'],
+      fr: ['Impossible de charger Mascotas. Vérifiez votre connexion et réessayez.', 'Réessayer'],
+      de: ['Mascotas konnte nicht geladen werden. Prüfe deine Verbindung und versuche es noch einmal.', 'Nochmal versuchen'],
+      it: ['Impossibile caricare Mascotas. Controlla la connessione e riprova.', 'Riprova'],
+      nl: ['Mascotas kon niet laden. Controleer je verbinding en probeer het opnieuw.', 'Opnieuw proberen'],
+      tr: ['Mascotas yüklenemedi. Bağlantını kontrol edip tekrar dene.', 'Tekrar dene'],
+      id: ['Mascotas tidak dapat dimuat. Periksa koneksimu lalu coba lagi.', 'Coba lagi'],
+    };
+    var message = String(error && error.message || error || '');
+    var gc = typeof WebAssembly === 'object' && WebAssembly.validate(new Uint8Array([0, 97, 115, 109, 1, 0, 0, 0, 1, 5, 1, 95, 1, 120, 0]));
+    var splash = document.getElementById('splash');
+    if (splash) splash.remove();
+    document.getElementById('old').style.display = 'flex';
+    if (lost || navigator.onLine === false || (gc && /fetch|import|load|network|abort/i.test(message))) {
+      var say = words[(navigator.language || 'es').slice(0, 2).toLowerCase()] || words.en;
+      document.getElementById('oldText').textContent = say[0];
+      document.getElementById('retry').textContent = say[1];
+      document.getElementById('retry').style.display = 'block';
+    } else document.getElementById('why').textContent = message.slice(0, 200);
+  };
+</script>
 <script type="importmap">{ "imports": { "@js-joda/core": "./js-joda.esm.js" } }</script>
-<script type="module" src="boot.mjs?v=c6de38e909"></script>
+<script type="module" src="boot.mjs?v=a45c644e7a" onerror="bootFailed('', true)"></script>
 </body>
 </html>
